@@ -35,7 +35,8 @@ struct SessionPanel: View {
                 .accessibilityIdentifier("sessionCount")
                 Spacer()
                 if model.lastSaved != nil {
-                    Button("Annulla", action: model.undo)
+                    // Its own key: "Annulla" alone is Cancel in the alerts, this one is Undo.
+                    Button(String(localized: "scan.undo", defaultValue: "Annulla", comment: "Takes back the copy just saved."), action: model.undo)
                         .buttonStyle(.bordered)
                 }
             }

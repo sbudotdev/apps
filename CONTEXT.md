@@ -173,6 +173,28 @@ _Avoid_: flashcard, nota
 Un gruppo di **Carte** con le sue impostazioni di ripasso; può contenere sottomazzi.
 _Avoid_: collezione, cartella
 
+### Sbu Binder
+
+**Collezione** (_Collection_):
+Un gruppo di carte con un nome, come "Raccoglitore blu" o "Doppioni". Contiene **Voci**. Non è un mazzo da gioco.
+_Avoid_: mazzo, cartella, album
+
+**Voce** (_Entry_):
+Quante copie di una carta una **Collezione** contiene, in una **Finitura** e in una lingua. La stessa carta in foil o in un'altra lingua è un'altra Voce.
+_Avoid_: riga, elemento
+
+**Finitura** (_Finish_):
+Come è stampata una copia: normale o foil. La lettura della riga non la distingue: la sceglie l'utente.
+_Avoid_: versione, variante
+
+**Pack** (_Game pack_):
+Quello che Sbu Binder sa di un gioco: catalogo, dove sta la **Riga identificativa**, come si legge, lingue e finiture. Per ora c'è solo Disney Lorcana.
+_Avoid_: gioco, plugin, espansione
+
+**Riga identificativa** (_Identifying line_):
+La riga in basso sulla carta con numero, lingua e set, come `127/204 • IT • 5`. Numero e set identificano la carta in ogni lingua.
+_Avoid_: codice, seriale, numero di collezione
+
 ### Sbu Noise
 
 **Suono** (_Sound_):
