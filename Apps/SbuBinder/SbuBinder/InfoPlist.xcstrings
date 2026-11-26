@@ -1,0 +1,59 @@
+{
+  "sourceLanguage": "it",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "The app's name under its icon.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbu Binder"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbu Binder"
+          }
+        }
+      }
+    },
+    "CFBundleName": {
+      "comment": "Bundle name",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SbuBinder"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SbuBinder"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "comment": "The camera permission prompt: reading the cards you frame. Nothing leaves the device or is saved.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbu Binder uses the camera to read the cards you frame. The images never leave this iPhone and are not saved."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbu Binder usa la fotocamera per leggere le carte che inquadri. Le immagini non lasciano questo iPhone e non vengono salvate."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
