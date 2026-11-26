@@ -2,7 +2,7 @@ import SbuKit
 import SwiftData
 import SwiftUI
 
-/// Full screen camera: frame a card, confirm it (or let burst mode save it), next card.
+/// Full screen camera: the card goes in the frame, "È questa?" or burst saves it, the strip shows what is in.
 struct ScannerScreen: View {
     @State var model: ScanModel
     @Environment(\.dismiss) private var dismiss
@@ -12,17 +12,27 @@ struct ScannerScreen: View {
         ZStack {
             camera
                 .ignoresSafeArea()
+            if model.state == .running || model.isDemo {
+                CardFrameGuide(aspectRatio: model.library.pack.cardAspectRatio, seesCard: model.seesCard || model.proposal != nil)
+                    .ignoresSafeArea()
+            }
             VStack(spacing: SbuTheme.space3) {
-                controls
+                ScanControls(model: model, close: { dismiss() })
                 Spacer()
                 if let proposal = model.proposal {
-                    ProposalPanel(proposal: proposal, finish: finishName, confirm: model.confirm, reject: model.reject)
+                    ProposalPanel(proposal: proposal, confirm: model.confirm, reject: model.reject)
                 } else {
-                    SessionPanel(model: model, finish: finishName)
+                    if model.isDemo && model.state != .running {
+                        Button("Leggi una carta di prova", action: model.proposeDemoCard)
+                            .buttonStyle(SbuButtonStyle(.primary))
+                            .accessibilityIdentifier("demoRead")
+                    }
+                    ScanTray(model: model)
                 }
             }
             .padding(SbuTheme.space4)
         }
+        .background(SbuTheme.ink)
         .sbuHaptic(.dot, trigger: model.savedCount)
         .task { await model.appear() }
         .onDisappear { model.disappear() }
@@ -40,16 +50,11 @@ struct ScannerScreen: View {
                 }
                 .buttonStyle(SbuButtonStyle(.primary))
             }
-        case .unavailable where model.isDemo:
-            message("Tocca per leggere una carta di prova.") {
-                Button("Leggi la carta", action: model.proposeDemoCard)
-                    .buttonStyle(SbuButtonStyle(.primary))
-                    .accessibilityIdentifier("demoRead")
-            }
-        case .unavailable:
+        case .unavailable where !model.isDemo:
             message("La fotocamera non è disponibile. Puoi aggiungere le carte cercandole per nome.") { EmptyView() }
-        case .idle:
-            SbuTheme.paper
+        case .unavailable, .idle:
+            // The demo camera (screenshots, UI tests) and the moment before the camera starts.
+            SbuTheme.inkMuted
         }
     }
 
@@ -63,34 +68,6 @@ struct ScannerScreen: View {
         .padding(SbuTheme.space6)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .sbuPaper(grid: true)
-    }
-
-    private var controls: some View {
-        HStack(spacing: SbuTheme.space2) {
-            Button("Chiudi", systemImage: "xmark") { dismiss() }
-            Spacer()
-            Picker("Modalità", selection: $model.mode) {
-                Text("Conferma").tag(ScanModel.Mode.confirm)
-                Text("Raffica").tag(ScanModel.Mode.burst)
-            }
-            .pickerStyle(.segmented)
-            .fixedSize()
-            Spacer()
-            Button(model.isTorchOn ? "Spegni la luce" : "Accendi la luce", systemImage: model.isTorchOn ? "flashlight.on.fill" : "flashlight.off.fill") {
-                model.toggleTorch()
-            }
-            .disabled(model.state != .running)
-        }
-        .labelStyle(.iconOnly)
-        .buttonStyle(.bordered)
-        .buttonBorderShape(.circle)
-        .tint(SbuTheme.ink)
-        .padding(SbuTheme.space2)
-        .background(SbuTheme.paper.opacity(0.92), in: .rect(cornerRadius: SbuTheme.radiusCard))
-    }
-
-    private func finishName(_ id: String) -> String {
-        model.library.pack.finishes.first { $0.id == id }.map { String(localized: $0.label) } ?? id
     }
 }
 

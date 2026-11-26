@@ -1,92 +1,27 @@
 {
   "sourceLanguage": "it",
   "strings": {
-    "%@ · %@": {
-      "shouldTranslate": false
-    },
     "%@ · %@ · %@": {
       "shouldTranslate": false
-    },
-    "%@, %lld carte": {
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@, %#@carte@"
-          },
-          "substitutions": {
-            "carte": {
-              "argNum": 2,
-              "formatSpecifier": "lld",
-              "variations": {
-                "plural": {
-                  "one": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg carta"
-                    }
-                  },
-                  "other": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg carte"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@, %#@cards@"
-          },
-          "substitutions": {
-            "cards": {
-              "argNum": 2,
-              "formatSpecifier": "lld",
-              "variations": {
-                "plural": {
-                  "one": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg card"
-                    }
-                  },
-                  "other": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg cards"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      },
-      "comment": "VoiceOver: a collection and its copies."
     },
     "%@/%@": {
       "shouldTranslate": false
     },
-    "%@: %lld di %lld%@": {
+    "%@: %lld di %lld": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@: %lld of %lld%@"
+            "value": "%@: %lld of %lld"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@: %lld di %lld%@"
+            "value": "%@: %lld di %lld"
           }
         }
-      },
-      "comment": "VoiceOver: a set, cards owned of its total, then ', completo' when complete."
+      }
     },
     "%lld carte diverse": {
       "localizations": {
@@ -128,107 +63,7 @@
         }
       }
     },
-    "%lld carte in %lld collezioni": {
-      "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%#@carte@ in %#@collezioni@"
-          },
-          "substitutions": {
-            "carte": {
-              "argNum": 1,
-              "formatSpecifier": "lld",
-              "variations": {
-                "plural": {
-                  "one": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg carta"
-                    }
-                  },
-                  "other": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg carte"
-                    }
-                  }
-                }
-              }
-            },
-            "collezioni": {
-              "argNum": 2,
-              "formatSpecifier": "lld",
-              "variations": {
-                "plural": {
-                  "one": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg collezione"
-                    }
-                  },
-                  "other": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg collezioni"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%#@cards@ in %#@collections@"
-          },
-          "substitutions": {
-            "cards": {
-              "argNum": 1,
-              "formatSpecifier": "lld",
-              "variations": {
-                "plural": {
-                  "one": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg card"
-                    }
-                  },
-                  "other": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg cards"
-                    }
-                  }
-                }
-              }
-            },
-            "collections": {
-              "argNum": 2,
-              "formatSpecifier": "lld",
-              "variations": {
-                "plural": {
-                  "one": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg collection"
-                    }
-                  },
-                  "other": {
-                    "stringUnit": {
-                      "state": "translated",
-                      "value": "%arg collections"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "%lld collezioni": {
+    "%lld copie": {
       "localizations": {
         "it": {
           "variations": {
@@ -236,13 +71,13 @@
               "one": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "%lld collezione"
+                  "value": "%lld copia"
                 }
               },
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "%lld collezioni"
+                  "value": "%lld copie"
                 }
               }
             }
@@ -254,13 +89,13 @@
               "one": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "%lld collection"
+                  "value": "%lld copy"
                 }
               },
               "other": {
                 "stringUnit": {
                   "state": "translated",
-                  "value": "%lld collections"
+                  "value": "%lld copies"
                 }
               }
             }
@@ -449,38 +284,6 @@
         }
       }
     },
-    "%lld × %@": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld × %@"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld × %@"
-          }
-        }
-      }
-    },
-    ", completo": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": ", complete"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": ", completo"
-          }
-        }
-      }
-    },
     "Accendi la luce": {
       "localizations": {
         "en": {
@@ -509,22 +312,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aggiunge una copia"
-          }
-        }
-      }
-    },
-    "Aggiungi una copia": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add a copy"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aggiungi una copia"
           }
         }
       }
@@ -577,6 +364,38 @@
         }
       }
     },
+    "Cambia, crea, rinomina o elimina una collezione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch, create, rename or delete a collection"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambia, crea, rinomina o elimina una collezione"
+          }
+        }
+      }
+    },
+    "Cerca un'altra carta": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Look for another card"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca un'altra carta"
+          }
+        }
+      }
+    },
     "Cerca una carta": {
       "localizations": {
         "en": {
@@ -625,18 +444,18 @@
         }
       }
     },
-    "Collezioni": {
+    "Collezione: %@": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collections"
+            "value": "Collection: %@"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collezioni"
+            "value": "Collezione: %@"
           }
         }
       }
@@ -659,22 +478,6 @@
         }
       }
     },
-    "Conferma": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Confirm"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Conferma"
-          }
-        }
-      }
-    },
     "Crea": {
       "localizations": {
         "en": {
@@ -687,38 +490,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Crea"
-          }
-        }
-      }
-    },
-    "Crea la tua prima collezione, poi inquadra le carte.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Create your first collection, then frame your cards."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Crea la tua prima collezione, poi inquadra le carte."
-          }
-        }
-      }
-    },
-    "Crea una collezione": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Create a collection"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Crea una collezione"
           }
         }
       }
@@ -938,34 +709,18 @@
         }
       }
     },
-    "Inquadra una carta intera, con la riga in basso a fuoco.": {
+    "Inquadra la prima carta: Sbu Binder legge la riga in basso e la mette qui.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frame a whole card, with the bottom line in focus."
+            "value": "Frame your first card: Sbu Binder reads its bottom line and puts it here."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inquadra una carta intera, con la riga in basso a fuoco."
-          }
-        }
-      }
-    },
-    "Inquadra una carta: Sbu Binder legge la riga in basso e te la propone.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Frame a card: Sbu Binder reads its bottom line and shows it to you."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Inquadra una carta: Sbu Binder legge la riga in basso e te la propone."
+            "value": "Inquadra la prima carta: Sbu Binder legge la riga in basso e la mette qui."
           }
         }
       }
@@ -982,6 +737,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "La fotocamera non è disponibile. Puoi aggiungere le carte cercandole per nome."
+          }
+        }
+      }
+    },
+    "La mia collezione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My collection"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mia collezione"
           }
         }
       }
@@ -1020,18 +791,18 @@
         }
       }
     },
-    "Leggi la carta": {
+    "Leggi una carta di prova": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read the card"
+            "value": "Read a sample card"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leggi la carta"
+            "value": "Leggi una carta di prova"
           }
         }
       }
@@ -1052,18 +823,18 @@
         }
       }
     },
-    "Modalità": {
+    "Metti la carta nella cornice, con la riga in basso a fuoco.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mode"
+            "value": "Put the card in the frame, with the bottom line in focus."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modalità"
+            "value": "Metti la carta nella cornice, con la riga in basso a fuoco."
           }
         }
       }
@@ -1100,18 +871,18 @@
         }
       }
     },
-    "No, un'altra": {
+    "No": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "No, another one"
+            "value": "No"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "No, un'altra"
+            "value": "No"
           }
         }
       }
@@ -1176,22 +947,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nuova collezione"
-          }
-        }
-      }
-    },
-    "Per set": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "By set"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Per set"
           }
         }
       }
@@ -1342,18 +1097,18 @@
         }
       }
     },
-    "Salvata: %@": {
+    "Salvata: %@. Avanti con la prossima.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved: %@"
+            "value": "Saved: %@. On to the next one."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvata: %@"
+            "value": "Salvata: %@. Avanti con la prossima."
           }
         }
       }
@@ -1526,38 +1281,6 @@
         }
       }
     },
-    "Tocca per leggere una carta di prova.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap to read a sample card."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tocca per leggere una carta di prova."
-          }
-        }
-      }
-    },
-    "Ultime aggiunte": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Latest"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ultime aggiunte"
-          }
-        }
-      }
-    },
     "Uncommon": {
       "comment": "A card rarity, as the catalog stores it.",
       "extractionState": "manual",
@@ -1572,6 +1295,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Non comune"
+          }
+        }
+      }
+    },
+    "foil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "foil"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "foil"
           }
         }
       }
@@ -1609,7 +1348,7 @@
         }
       }
     },
-    "× %@": {
+    "×%@": {
       "shouldTranslate": false
     }
   },

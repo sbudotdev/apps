@@ -8,7 +8,7 @@ struct RootView: View {
 
     var body: some View {
         SbuAppShell("Sbu Binder", slug: "binder", accent: .binder, appIcon: Image(.appIconArtwork)) {
-            CollectionsScreen()
+            BinderHome()
         } settings: {
             Section("Informazioni") {
                 Text(UnofficialNotice.text)

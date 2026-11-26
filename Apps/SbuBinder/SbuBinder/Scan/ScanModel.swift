@@ -20,6 +20,16 @@ final class ScanModel {
     /// The last copy saved, until the next one: what "Annulla" takes back.
     private(set) var lastSaved: CollectionEntry?
     private(set) var savedCount = 0
+    /// The cards saved in this session, latest first, for the strip under the frame.
+    private(set) var sessionSaves: [String] = []
+    var isFoil: Bool {
+        get { finish != library.pack.finishes.first?.id }
+        set {
+            let ids = library.pack.finishes.map(\.id)
+            if let id = newValue ? ids.dropFirst().first : ids.first { finish = id }
+        }
+    }
+
     /// Whether the last frame had a card in it, for the hint under the frame.
     private(set) var seesCard = false
     private(set) var isTorchOn = false
@@ -103,6 +113,7 @@ final class ScanModel {
         store.remove(oneOf: lastSaved)
         self.lastSaved = nil
         savedCount = max(0, savedCount - 1)
+        if !sessionSaves.isEmpty { sessionSaves.removeFirst() }
     }
 
     /// Screenshots and UI tests: no camera, so a tap stands for a card read on its line.
@@ -133,5 +144,6 @@ final class ScanModel {
         let copy = CopyKey(game: library.pack.id, cardID: cardID, language: language, finish: finish)
         lastSaved = store.add(copy, to: collection)
         savedCount += 1
+        sessionSaves.insert(cardID, at: 0)
     }
 }

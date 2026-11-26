@@ -1,6 +1,6 @@
 import XCTest
 
-/// Drives the app like a person: first collection, a card read by the (demo) camera, its page.
+/// Drives the app like a person: the binder at first launch, a card read by the (demo) camera, its page, search.
 final class BinderFlowTests: XCTestCase {
     static let shots = ProcessInfo.processInfo.environment["SBU_SHOTS_DIR"]
 
@@ -9,34 +9,36 @@ final class BinderFlowTests: XCTestCase {
     }
 
     @MainActor
-    func testFirstCollection() throws {
+    func testFirstLaunchOpensAnEmptyBinderReadyToScan() throws {
         let app = XCUIApplication.binder(.empty)
-        XCTAssertTrue(app.element("createFirst").waitForExistence(timeout: 5))
+        XCTAssertTrue(app.element("scan").waitForExistence(timeout: 5))
+        XCTAssertTrue(app.element("collectionMenu").label.contains("La mia collezione"), app.element("collectionMenu").label)
         try app.audit()
-        shot(app, "1-empty")
-        app.element("createFirst").tapWhenReady()
+        shot(app, "1-first-launch")
+
+        app.element("collectionMenu").tapWhenReady()
+        app.buttons["Nuova collezione"].tapWhenReady()
         let name = app.alerts.textFields.firstMatch
         XCTAssertTrue(name.waitForExistence(timeout: 5))
         name.typeText("Doppioni")
         app.alerts.buttons["Crea"].tap()
-        XCTAssertTrue(app.element("scan").waitForExistence(timeout: 5))
+        let menu = app.element("collectionMenu")
+        XCTAssertTrue(menu.waitForExistence(timeout: 5))
+        XCTAssertTrue(menu.label.contains("Doppioni"), menu.label)
         try app.audit()
-        shot(app, "2-new-collection")
     }
 
     @MainActor
     func testScanSavesACard() throws {
         let app = XCUIApplication.binder(.sample)
-        let collection = app.element("collection-Raccoglitore blu")
-        XCTAssertTrue(collection.waitForExistence(timeout: 5))
-        collection.tapWhenReady()
-        XCTAssertTrue(app.element("scan").waitForExistence(timeout: 5))
-        shot(app, "3-collection")
+        XCTAssertTrue(app.element("card-1").waitForExistence(timeout: 5))
         try app.audit()
+        shot(app, "2-binder")
 
         app.element("scan").tapWhenReady()
         XCTAssertTrue(app.element("demoRead").waitForExistence(timeout: 5))
         try app.audit()
+        shot(app, "3-scanner")
         app.element("demoRead").tap()
         XCTAssertTrue(app.staticTexts["È questa?"].waitForExistence(timeout: 5))
         try app.audit()
@@ -45,18 +47,15 @@ final class BinderFlowTests: XCTestCase {
         let count = app.element("sessionCount")
         XCTAssertTrue(count.waitForExistence(timeout: 5))
         XCTAssertTrue(count.label.contains("1"), count.label)
-        XCTAssertTrue(app.buttons["Annulla"].exists)
+        XCTAssertTrue(app.element("undo").exists)
         try app.audit()
         shot(app, "5-saved")
 
         app.buttons["Chiudi"].tap()
-        let entry = app.element("entry-1-normal-it")
-        XCTAssertTrue(entry.waitForExistence(timeout: 5))
-        for _ in 0..<4 where !entry.isHittable { app.swipeUp() }
-        entry.tapWhenReady()
-        _ = app.element("inCollection").waitForExistence(timeout: 5)
-        shot(app, "6-card")
-        XCTAssertTrue(app.element("inCollection").exists)
+        let card = app.element("card-1")
+        XCTAssertTrue(card.waitForExistence(timeout: 5))
+        card.tapWhenReady()
+        XCTAssertTrue(app.element("inCollection").waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["Ariel"].exists)
         try app.audit()
         shot(app, "6-card")
@@ -65,8 +64,6 @@ final class BinderFlowTests: XCTestCase {
     @MainActor
     func testManualSearchAddsACard() throws {
         let app = XCUIApplication.binder(.sample)
-        app.element("collection-Raccoglitore blu").tapWhenReady()
-        XCTAssertTrue(app.element("search").waitForExistence(timeout: 5))
         app.element("search").tapWhenReady()
         let field = app.searchFields.firstMatch
         XCTAssertTrue(field.waitForExistence(timeout: 5))
