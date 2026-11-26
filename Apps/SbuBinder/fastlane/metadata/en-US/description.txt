@@ -7,7 +7,7 @@ Sbu Binder catalogs your Disney Lorcana cards: frame a card, the app reads its b
 - When a card can't be read (sleeve, glare, wear), find it by name in the catalog and add it by hand.
 - The whole catalog is inside the app: it works offline too.
 
-Sbu Binder is an unofficial, free app made by a fan: it is not published, approved or endorsed by Disney or Ravensburger. Disney Lorcana, card names and card images belong to their respective owners. Card data from LorcanaJSON.
+Sbu Binder is an unofficial, free app made by a fan: it is not published, approved or endorsed by Disney or Ravensburger. Disney Lorcana © Disney. Card names and card images belong to Disney and Ravensburger. Card data from LorcanaJSON.
 
 Sbu does one thing: it keeps count of your cards.
 

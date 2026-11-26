@@ -1377,18 +1377,18 @@
         }
       }
     },
-    "Sbu Binder è un'app non ufficiale, gratuita e fatta da un fan: non è pubblicata, approvata né sostenuta da Disney o Ravensburger. Disney Lorcana, i nomi e le immagini delle carte appartengono ai rispettivi proprietari.": {
+    "Sbu Binder è un'app non ufficiale, gratuita e fatta da un fan: non è pubblicata, approvata né sostenuta da Disney o Ravensburger. Disney Lorcana © Disney. I nomi e le immagini delle carte appartengono a Disney e Ravensburger.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sbu Binder is an unofficial, free app made by a fan: it is not published, approved or endorsed by Disney or Ravensburger. Disney Lorcana, card names and card images belong to their respective owners."
+            "value": "Sbu Binder is an unofficial, free app made by a fan: it is not published, approved or endorsed by Disney or Ravensburger. Disney Lorcana © Disney. Card names and card images belong to Disney and Ravensburger."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sbu Binder è un'app non ufficiale, gratuita e fatta da un fan: non è pubblicata, approvata né sostenuta da Disney o Ravensburger. Disney Lorcana, i nomi e le immagini delle carte appartengono ai rispettivi proprietari."
+            "value": "Sbu Binder è un'app non ufficiale, gratuita e fatta da un fan: non è pubblicata, approvata né sostenuta da Disney o Ravensburger. Disney Lorcana © Disney. I nomi e le immagini delle carte appartengono a Disney e Ravensburger."
           }
         }
       }
