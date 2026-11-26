@@ -19,3 +19,8 @@ research/*/screenshots/
 # App Review contact: personal data, kept only on this Mac (fastlane deliver reads it from disk)
 **/fastlane/metadata/review_information/phone_number.txt
 **/fastlane/metadata/review_information/email_address.txt
+
+# Sbu Binder: the card catalog holds Disney Lorcana card images, and test photos show copyrighted art. Built by Tools/cards/build_lorcana.py.
+Tools/cards/.cache/
+Apps/SbuBinder/SbuBinder/Packs/Lorcana/lorcana.sqlite
+Apps/SbuBinder/SbuBinderTests/Photos/
