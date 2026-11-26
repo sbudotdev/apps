@@ -1,13 +1,14 @@
 Sbu Squares è un block puzzle su una griglia 8 per 8: trascini i pezzi, completi righe e colonne, e le righe complete si cancellano. Senza pubblicità, senza acquisti, senza attese.
 
-- La Partita del giorno: gli stessi pezzi per tutti, un tentativo al giorno, da confrontare con chi vuoi
-- Partite libere, quante vuoi, senza vite né energia da ricaricare
+- Partite quante vuoi, senza vite né energia da ricaricare
 - Il pezzo segue il dito, sopra il dito: vedi dove cade e quali righe completa prima di lasciarlo
-- Righe e colonne insieme valgono di più: due righe in una mossa fanno quattro volte i punti
+- Più righe in una mossa e più mosse di fila valgono di più: la combo si legge sotto il punteggio
+- Svuoti la griglia e prendi un bonus
+- Quando un pezzo non entra più, puoi rifare le ultime mosse e cercare un'altra strada
 - Il record resta sull'iPhone, e il punto fermo si colora quando lo superi
 - La partita si salva a ogni mossa: chiudi l'app quando vuoi e riprendi da lì
-- I pezzi vengono da un generatore con seme: nessuno li sceglie per farti perdere o tornare
 - Si gioca anche senza trascinare: tocca un pezzo, poi una casella. Funziona con VoiceOver
+- A dicembre i pezzi si vestono per le feste, e dal 24 al 26 c'è una partita speciale
 - Tema chiaro e scuro, testo dinamico, offline
 
 Sbu fa una cosa sola: un block puzzle da giocare senza interruzioni.
