@@ -1,22 +1,39 @@
 import SbuKit
 import SwiftUI
 
-/// The app inside the standard Sbu shell.
+/// The app inside the standard Sbu shell, with the not-official notice once at first launch.
 struct RootView: View {
+    @Environment(Library.self) private var library
+    @AppStorage("hasSeenUnofficialNotice") private var hasSeenNotice = false
+
     var body: some View {
-        SbuAppShell("Sbu Binder", slug: "binder", accent: SbuTheme.accentBinder, appIcon: Image(.appIconArtwork)) {
-            MainView()
+        SbuAppShell("Sbu Binder", slug: "binder", accent: .binder, appIcon: Image(.appIconArtwork)) {
+            CollectionsScreen()
         } settings: {
-            EmptyView()
+            Section("Informazioni") {
+                Text(UnofficialNotice.text)
+                Text(UnofficialNotice.source)
+            }
+            .font(.footnote)
         }
+        .alert("App non ufficiale", isPresented: .constant(!hasSeenNotice && !LaunchMode.isDemo)) {
+            Button("Ho capito") { hasSeenNotice = true }
+        } message: {
+            Text(UnofficialNotice.text)
+        }
+        .task { await library.load() }
     }
 }
 
 #Preview("Light") {
     RootView()
+        .modelContainer(.preview)
+        .environment(Library())
 }
 
 #Preview("Dark") {
     RootView()
+        .modelContainer(.preview)
+        .environment(Library())
         .preferredColorScheme(.dark)
 }

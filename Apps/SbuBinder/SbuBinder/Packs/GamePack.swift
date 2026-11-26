@@ -24,6 +24,8 @@ nonisolated struct GamePack: Sendable, Identifiable {
     let readLine: @Sendable (String) -> LineReading?
     /// Other keys OCR could have meant for a key the catalog lacks, most likely first.
     let keyAlternatives: @Sendable (String) -> [String]
+    /// The languages copies are printed in, lowercased ISO 639-1, for adding a card by hand.
+    let languages: [String]
     /// The ways a copy can be printed; the first is the default.
     let finishes: [Finish]
 }

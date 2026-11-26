@@ -1,0 +1,45 @@
+import Foundation
+import Observation
+
+/// The pack the app works with, its catalog and the identifier built on them, shared by every screen.
+@Observable
+final class Library {
+    let pack: GamePack
+    /// `nil` only when the catalog file is missing from the bundle (a build without the catalog step).
+    let catalog: CardCatalog?
+    private(set) var sets: [CardSet] = []
+    private(set) var setOfCard: [String: String] = [:]
+    /// Ready once the illustration index is loaded; until then the identifier reads lines only.
+    private(set) var identifier: CardIdentifier?
+
+    init(pack: GamePack = .lorcana, catalog: CardCatalog? = nil) {
+        self.pack = pack
+        self.catalog = catalog ?? CardCatalog.bundled(pack)
+        if let catalog = self.catalog {
+            identifier = CardIdentifier(pack: pack, catalog: catalog, prints: nil)
+        }
+    }
+
+    /// Sets and the illustration index, off the main actor; called once at launch.
+    func load() async {
+        guard let catalog, sets.isEmpty else { return }
+        sets = catalog.sets()
+        setOfCard = catalog.setCodes()
+        let prints = await PrintIndexLoader.load(catalog: catalog, pack: pack)
+        identifier = CardIdentifier(pack: pack, catalog: catalog, prints: prints)
+    }
+
+    func card(_ id: String) -> CatalogCard? {
+        catalog?.card(id: id)
+    }
+
+    func setName(_ code: String) -> String {
+        sets.first { $0.code == code }?.name ?? code
+    }
+
+    /// The language a copy added by hand starts in: the app's, when copies come in it.
+    var defaultLanguage: String {
+        let app = Bundle.main.preferredLocalizations.first ?? "en"
+        return pack.languages.contains(app) ? app : "en"
+    }
+}

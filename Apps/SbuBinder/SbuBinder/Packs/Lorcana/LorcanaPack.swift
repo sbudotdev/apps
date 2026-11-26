@@ -17,6 +17,7 @@ extension GamePack {
         artRegion: CGRect(x: 0.04, y: 0.04, width: 0.92, height: 0.48),
         readLine: LorcanaLine.read,
         keyAlternatives: { LorcanaLine.alternatives(of: $0) },
+        languages: ["it", "en", "fr", "de", "ja", "zh"],
         finishes: [
             Finish(id: "normal", label: "Normale"),
             Finish(id: "foil", label: "Foil"),
