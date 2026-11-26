@@ -3,6 +3,8 @@ nonisolated struct Identification: Sendable, Hashable {
     let foundCard: Bool
     let line: LineReading?
     let candidates: [Candidate]
+    /// Where the card is in the picture, to draw around it.
+    var outline: CardOutline? = nil
 
     static let noCard = Identification(foundCard: false, line: nil, candidates: [])
 

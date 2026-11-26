@@ -3,13 +3,18 @@ import SwiftData
 import SwiftUI
 
 /// One card: its picture large, what it is, and how many copies the collection holds. Copies are counted
-/// per finish in one language at a time; the other languages held are listed under.
+/// per finish in one language at a time, picked on a row of pills that shows the copies in each.
 struct CardDetailScreen: View {
     let cardID: String
     let collection: CardCollection
     @Environment(Library.self) private var library
     @Environment(\.modelContext) private var context
-    @State private var language = ""
+    /// The language picked on the pills; until then the one held most, or the app's.
+    @State private var chosenLanguage: String?
+
+    private var language: String {
+        chosenLanguage ?? copies.max { $0.quantity < $1.quantity }?.language ?? library.defaultLanguage
+    }
 
     private var store: CollectionStore { CollectionStore(context: context) }
 
@@ -39,9 +44,7 @@ struct CardDetailScreen: View {
                 .listRowInsets(EdgeInsets())
             }
             Section {
-                Picker("Lingua", selection: $language) {
-                    ForEach(library.pack.languages, id: \.self) { Text(LanguageName.of($0)).tag($0) }
-                }
+                languages
                 ForEach(library.pack.finishes) { finish in
                     let count = quantity(finish: finish.id)
                     Stepper(value: Binding { count } set: { setQuantity($0, finish: finish.id) }, in: 0...999) {
@@ -55,14 +58,6 @@ struct CardDetailScreen: View {
                     }
                     .sbuHaptic(.tick, trigger: count)
                     .accessibilityIdentifier("stepper-\(finish.id)")
-                }
-                ForEach(otherLanguages, id: \.self) { other in
-                    Button { language = other } label: {
-                        LabeledContent(LanguageName.of(other)) {
-                            Text("\(copies.filter { $0.language == other }.reduce(0) { $0 + $1.quantity }) copie")
-                        }
-                    }
-                    .tint(SbuTheme.ink)
                 }
             } header: {
                 Text("Nella collezione")
@@ -83,16 +78,38 @@ struct CardDetailScreen: View {
         .background(SbuTheme.paper)
         .navigationTitle(card?.name ?? "")
         .navigationBarTitleDisplayMode(.inline)
-        .onAppear {
-            if language.isEmpty {
-                language = copies.max { $0.quantity < $1.quantity }?.language ?? library.defaultLanguage
-            }
-        }
     }
 
-    /// Languages other than the one shown that the collection holds copies in.
-    private var otherLanguages: [String] {
-        Array(Set(copies.map(\.language))).filter { $0 != language }.sorted()
+    /// One pill per language, with the copies held in it: tapping one shows its finishes.
+    private var languages: some View {
+        ScrollView(.horizontal) {
+            HStack(spacing: SbuTheme.space2) {
+                ForEach(library.pack.languages, id: \.self) { code in
+                    let count = copies(in: code)
+                    let label = count > 0 ? "\(code.uppercased()) \(count.formatted())" : code.uppercased()
+                    if code == language {
+                        Button(label) {}
+                            .buttonStyle(.borderedProminent)
+                            .accessibilityLabel(LanguageName.of(code))
+                            .accessibilityValue(Text("\(count) copie"))
+                            .accessibilityAddTraits(.isSelected)
+                    } else {
+                        Button(label) { chosenLanguage = code }
+                            .buttonStyle(.bordered)
+                            .accessibilityLabel(LanguageName.of(code))
+                            .accessibilityValue(Text("\(count) copie"))
+                    }
+                }
+            }
+            .monospacedDigit()
+            .tint(SbuTheme.ink)
+        }
+        .scrollIndicators(.hidden)
+        .accessibilityIdentifier("languages")
+    }
+
+    private func copies(in code: String) -> Int {
+        copies.filter { $0.language == code }.reduce(0) { $0 + $1.quantity }
     }
 
     private func quantity(finish: String) -> Int {
@@ -100,6 +117,8 @@ struct CardDetailScreen: View {
     }
 
     private func setQuantity(_ value: Int, finish: String) {
+        // Stay on this language even when its last copy goes.
+        chosenLanguage = language
         if let entry = copies.first(where: { $0.finish == finish && $0.language == language }) {
             store.setQuantity(value, of: entry)
         } else if value > 0 {

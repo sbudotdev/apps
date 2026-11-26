@@ -10,11 +10,9 @@ struct CardFrameGuide: View {
 
     var body: some View {
         GeometryReader { proxy in
-            let width = min(proxy.size.width * 0.74, proxy.size.height * 0.62 * aspectRatio)
-            let size = CGSize(width: width, height: width / aspectRatio)
-            let window = CGRect(x: (proxy.size.width - size.width) / 2, y: (proxy.size.height - size.height) / 2 - SbuTheme.space8,
-                                width: size.width, height: size.height)
-            let corner = width * 0.045
+            let window = Self.window(in: proxy.size, aspectRatio: aspectRatio)
+            let size = window.size
+            let corner = size.width * 0.045
             ZStack {
                 // The scrim dims the table, not the card: the window is cut out with even-odd fill.
                 Path { path in
@@ -31,6 +29,13 @@ struct CardFrameGuide: View {
         }
         .allowsHitTesting(false)
         .accessibilityHidden(true)
+    }
+
+    /// The card-shaped window, a little above the middle to leave room for the panel under it.
+    static func window(in size: CGSize, aspectRatio: CGFloat) -> CGRect {
+        let width = min(size.width * 0.74, size.height * 0.62 * aspectRatio)
+        let height = width / aspectRatio
+        return CGRect(x: (size.width - width) / 2, y: (size.height - height) / 2 - SbuTheme.space8, width: width, height: height)
     }
 }
 

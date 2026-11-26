@@ -8,6 +8,13 @@ struct ScannerScreen: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(\.openURL) private var openURL
 
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// The camera's own outline of the card, while it is looking; the frame takes over for "È questa?".
+    private var outline: CardOutline? {
+        model.proposal == nil ? model.outline : nil
+    }
+
     var body: some View {
         ZStack {
             camera
@@ -15,16 +22,28 @@ struct ScannerScreen: View {
             if model.state == .running || model.isDemo {
                 CardFrameGuide(aspectRatio: model.library.pack.cardAspectRatio, seesCard: model.seesCard || model.proposal != nil)
                     .ignoresSafeArea()
+                    .opacity(outline == nil ? 1 : 0)
+                    .animation(SbuMotion.animation(SbuMotion.short, reduceMotion: reduceMotion), value: outline == nil)
+            }
+            if let flight = model.flight {
+                GeometryReader { proxy in
+                    FlyingCard(cardID: flight.cardID,
+                               from: CardFrameGuide.window(in: proxy.size, aspectRatio: model.library.pack.cardAspectRatio),
+                               to: CGPoint(x: SbuTheme.space8 * 2, y: proxy.size.height - SbuTheme.space8 * 3))
+                }
+                .ignoresSafeArea()
+                .id(flight.number)
             }
             VStack(spacing: SbuTheme.space3) {
                 ScanControls(model: model, close: { dismiss() })
                 Spacer()
                 if let proposal = model.proposal {
-                    ProposalPanel(proposal: proposal, confirm: model.confirm, reject: model.reject)
+                    ProposalPanel(proposal: proposal, isFoil: $model.isProposalFoil, confirm: model.confirm, reject: model.reject)
                 } else {
                     if model.isDemo && model.state != .running {
                         Button("Leggi una carta di prova", action: model.proposeDemoCard)
                             .buttonStyle(SbuButtonStyle(.primary))
+                            .fixedSize(horizontal: false, vertical: true)
                             .accessibilityIdentifier("demoRead")
                     }
                     ScanTray(model: model)
@@ -33,7 +52,7 @@ struct ScannerScreen: View {
             .padding(SbuTheme.space4)
         }
         .background(SbuTheme.ink)
-        .sbuHaptic(.dot, trigger: model.savedCount)
+        .sbuHaptic(.dot, trigger: model.flight?.number)
         .task { await model.appear() }
         .onDisappear { model.disappear() }
     }
@@ -42,7 +61,7 @@ struct ScannerScreen: View {
     private var camera: some View {
         switch model.state {
         case .running:
-            CameraPreview(session: model.session)
+            CameraPreview(session: model.session, outline: outline)
         case .denied:
             message("Sbu Binder non può usare la fotocamera. Puoi permetterlo nelle Impostazioni.") {
                 Button("Apri Impostazioni") {

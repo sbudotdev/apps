@@ -9,10 +9,7 @@ struct CollectionStore {
     /// One more copy; the entry it went into, to undo it.
     @discardableResult
     func add(_ copy: CopyKey, to collection: CardCollection) -> CollectionEntry {
-        let entry = (collection.entries ?? []).first {
-            $0.game == copy.game && $0.cardID == copy.cardID && $0.language == copy.language && $0.finish == copy.finish
-        }
-        if let entry {
+        if let entry = entry(copy, in: collection) {
             entry.quantity += 1
             entry.updatedAt = .now
             save()
@@ -22,6 +19,13 @@ struct CollectionStore {
         context.insert(new)
         save()
         return new
+    }
+
+    /// Where the collection keeps this copy, if it holds one.
+    func entry(_ copy: CopyKey, in collection: CardCollection) -> CollectionEntry? {
+        (collection.entries ?? []).first {
+            $0.game == copy.game && $0.cardID == copy.cardID && $0.language == copy.language && $0.finish == copy.finish
+        }
     }
 
     /// One copy fewer; the entry goes when none are left.

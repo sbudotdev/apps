@@ -17,26 +17,40 @@ final class ScanModel {
     var finish: String
     /// The card waiting for "È questa?" in confirm mode; frames are ignored meanwhile.
     private(set) var proposal: Proposal?
-    /// The last copy saved, until the next one: what "Annulla" takes back.
-    private(set) var lastSaved: CollectionEntry?
-    private(set) var savedCount = 0
-    /// The cards saved in this session, latest first, for the strip under the frame.
-    private(set) var sessionSaves: [String] = []
+    /// What this session saved, latest first: the counter, the list and what "Annulla" takes back.
+    private(set) var log = SessionLog()
+    /// The last card saved, flying from the frame to the counter; a new value for every save.
+    private(set) var flight: Flight?
     var isFoil: Bool {
-        get { finish != library.pack.finishes.first?.id }
-        set {
-            let ids = library.pack.finishes.map(\.id)
-            if let id = newValue ? ids.dropFirst().first : ids.first { finish = id }
-        }
+        get { isFoil(finish) }
+        set { finish = finish(foil: newValue) }
     }
+
+    /// The proposed card's finish, as its own Foil toggle shows it.
+    var isProposalFoil: Bool {
+        get { proposal.map { isFoil($0.finish) } ?? false }
+        set { proposal?.finish = finish(foil: newValue) }
+    }
+
+    var savedCount: Int { log.count }
+    var lastSaved: CopyKey? { log.latest }
 
     /// Whether the last frame had a card in it, for the hint under the frame.
     private(set) var seesCard = false
+    /// Where the card is in the last frame, to draw around it.
+    private(set) var outline: CardOutline?
     private(set) var isTorchOn = false
 
     struct Proposal: Equatable {
         let candidates: [String]
         let language: String
+        /// Starts as the Foil toggle says; the panel can change it for this card only.
+        var finish: String
+    }
+
+    struct Flight: Equatable {
+        let number: Int
+        let cardID: String
     }
 
     let library: Library
@@ -85,6 +99,7 @@ final class ScanModel {
     func disappear() {
         isVisible = false
         isTorchOn = false
+        outline = nil
         engine.setTorch(false)
         engine.stop()
     }
@@ -97,7 +112,7 @@ final class ScanModel {
     /// Saves the proposed card, or the one picked among several.
     func confirm(_ cardID: String) {
         guard let proposal else { return }
-        save(cardID, language: proposal.language)
+        save(CopyKey(game: library.pack.id, cardID: cardID, language: proposal.language, finish: proposal.finish))
         self.proposal = nil
         proposer = FrameVoter(framesNeeded: 2)
     }
@@ -108,18 +123,41 @@ final class ScanModel {
         proposer = FrameVoter(framesNeeded: 2)
     }
 
+    /// Takes back the last copy saved; again for the one before.
     func undo() {
+        if let lastSaved { removeOne(lastSaved) }
+    }
+
+    /// One copy of this kind fewer, in the collection and in the session.
+    func removeOne(_ copy: CopyKey) {
+        if let entry = store.entry(copy, in: collection) { store.remove(oneOf: entry) }
+        log.removeOne(copy)
+    }
+
+    /// The last copy saved was foil after all, or was not: it moves to the other finish.
+    func switchLastFinish() {
         guard let lastSaved else { return }
-        store.remove(oneOf: lastSaved)
-        self.lastSaved = nil
-        savedCount = max(0, savedCount - 1)
-        if !sessionSaves.isEmpty { sessionSaves.removeFirst() }
+        let switched = CopyKey(game: lastSaved.game, cardID: lastSaved.cardID, language: lastSaved.language,
+                               finish: finish(foil: !isFoil(lastSaved.finish)))
+        if let entry = store.entry(lastSaved, in: collection) { store.remove(oneOf: entry) }
+        store.add(switched, to: collection)
+        log.replaceLatest(with: switched)
+    }
+
+    func isFoil(_ finish: String) -> Bool {
+        finish != library.pack.finishes.first?.id
+    }
+
+    /// The pack's plain finish, or the first special one.
+    private func finish(foil: Bool) -> String {
+        let ids = library.pack.finishes.map(\.id)
+        return (foil ? ids.dropFirst().first : ids.first) ?? finish
     }
 
     /// Screenshots and UI tests: no camera, so a tap stands for a card read on its line.
     func proposeDemoCard() {
         guard isDemo, proposal == nil else { return }
-        proposal = Proposal(candidates: ["1"], language: library.defaultLanguage)
+        proposal = Proposal(candidates: ["1"], language: library.defaultLanguage, finish: finish)
     }
 
     private func handle(_ frame: CIImage) async {
@@ -127,23 +165,23 @@ final class ScanModel {
         guard isVisible, proposal == nil, let identifier = library.identifier else { return }
         let result = await identifier.identify(frame)
         seesCard = result.foundCard
+        outline = result.outline
         let language = result.line?.language ?? library.defaultLanguage
         switch mode {
         case .burst:
             let vote: FrameVoter.Frame = result.foundCard ? (result.sureCardID.map { .card($0) } ?? .unknown) : .noCard
-            if let id = voter.add(vote) { save(id, language: language) }
+            if let id = voter.add(vote) { save(CopyKey(game: library.pack.id, cardID: id, language: language, finish: finish)) }
         case .confirm:
             let top: FrameVoter.Frame = result.foundCard ? (result.candidates.first.map { .card($0.cardID) } ?? .unknown) : .noCard
             if proposer.add(top) != nil {
-                proposal = Proposal(candidates: result.candidates.map(\.cardID), language: language)
+                proposal = Proposal(candidates: result.candidates.map(\.cardID), language: language, finish: finish)
             }
         }
     }
 
-    private func save(_ cardID: String, language: String) {
-        let copy = CopyKey(game: library.pack.id, cardID: cardID, language: language, finish: finish)
-        lastSaved = store.add(copy, to: collection)
-        savedCount += 1
-        sessionSaves.insert(cardID, at: 0)
+    private func save(_ copy: CopyKey) {
+        store.add(copy, to: collection)
+        log.add(copy)
+        flight = Flight(number: (flight?.number ?? 0) + 1, cardID: copy.cardID)
     }
 }

@@ -9,12 +9,16 @@ nonisolated enum CardStraightener {
 
     /// The ways the picture can hold the card, most likely first: the largest card-shaped rectangle
     /// flattened, then the whole picture when it already has a card's shape (a scan, a tight crop, a
-    /// render whose edges are the card's). Empty when there is no card.
-    static func straighten(_ image: CIImage, aspectRatio: CGFloat) -> [CIImage] {
+    /// render whose edges are the card's). Empty when there is no card. The outline is the rectangle
+    /// found, when one was.
+    static func straighten(_ image: CIImage, aspectRatio: CGFloat) -> (cards: [CIImage], outline: CardOutline?) {
         let extent = image.extent
-        guard extent.width > 0, extent.height > 0 else { return [] }
+        guard extent.width > 0, extent.height > 0 else { return ([], nil) }
         var cards: [CIImage] = []
-        if let quad = rectangle(in: image, aspectRatio: aspectRatio) {
+        var outline: CardOutline?
+        if let found = rectangle(in: image, aspectRatio: aspectRatio) {
+            outline = CardOutline(found)
+            let quad = pixels(found, in: extent)
             let flat = image.applyingFilter("CIPerspectiveCorrection", parameters: [
                 "inputTopLeft": CIVector(cgPoint: quad.topLeft),
                 "inputTopRight": CIVector(cgPoint: quad.topRight),
@@ -27,7 +31,7 @@ nonisolated enum CardStraightener {
         if abs(shape - aspectRatio) < 0.03 {
             cards.append(canonical(image, aspectRatio: aspectRatio))
         }
-        return cards
+        return (cards, outline)
     }
 
     /// Portrait, origin at zero, `canonicalHeight` tall.
@@ -40,8 +44,8 @@ nonisolated enum CardStraightener {
         return card.transformed(by: CGAffineTransform(scaleX: scaleX, y: scaleY))
     }
 
-    /// The largest card-shaped rectangle, in the image's pixel coordinates.
-    private static func rectangle(in image: CIImage, aspectRatio: CGFloat) -> (topLeft: CGPoint, topRight: CGPoint, bottomLeft: CGPoint, bottomRight: CGPoint)? {
+    /// The largest card-shaped rectangle, normalized to the picture.
+    private static func rectangle(in image: CIImage, aspectRatio: CGFloat) -> VNRectangleObservation? {
         let request = VNDetectRectanglesRequest()
         request.minimumAspectRatio = VNAspectRatio(aspectRatio - 0.1)
         request.maximumAspectRatio = VNAspectRatio(min(aspectRatio + 0.1, 1))
@@ -49,13 +53,16 @@ nonisolated enum CardStraightener {
         request.quadratureTolerance = 25
         request.minimumConfidence = 0.5
         request.maximumObservations = 4
-        guard (try? VNImageRequestHandler(ciImage: image).perform([request])) != nil,
-              let best = request.results?.max(by: { area($0) < area($1) }) else { return nil }
-        let extent = image.extent
+        guard (try? VNImageRequestHandler(ciImage: image).perform([request])) != nil else { return nil }
+        return request.results?.max { area($0) < area($1) }
+    }
+
+    /// The rectangle's corners in the picture's pixel coordinates.
+    private static func pixels(_ found: VNRectangleObservation, in extent: CGRect) -> (topLeft: CGPoint, topRight: CGPoint, bottomLeft: CGPoint, bottomRight: CGPoint) {
         func point(_ normalized: CGPoint) -> CGPoint {
             CGPoint(x: extent.minX + normalized.x * extent.width, y: extent.minY + normalized.y * extent.height)
         }
-        return (point(best.topLeft), point(best.topRight), point(best.bottomLeft), point(best.bottomRight))
+        return (point(found.topLeft), point(found.topRight), point(found.bottomLeft), point(found.bottomRight))
     }
 
     private static func area(_ rectangle: VNRectangleObservation) -> CGFloat {

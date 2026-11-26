@@ -4,6 +4,12 @@
     "%@ · %@ · %@": {
       "shouldTranslate": false
     },
+    "%@, %@": {
+      "shouldTranslate": false
+    },
+    "%@, %@, foil": {
+      "shouldTranslate": false
+    },
     "%@/%@": {
       "shouldTranslate": false
     },
@@ -839,6 +845,38 @@
         }
       }
     },
+    "Mostra l'elenco": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shows the list"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra l'elenco"
+          }
+        }
+      }
+    },
+    "Nasconde l'elenco": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hides the list"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nasconde l'elenco"
+          }
+        }
+      }
+    },
     "Nella collezione": {
       "localizations": {
         "en": {
@@ -1097,18 +1135,18 @@
         }
       }
     },
-    "Salvata: %@. Avanti con la prossima.": {
+    "Salvata: %@, %@": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved: %@. On to the next one."
+            "value": "Saved: %1$@, %2$@"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvata: %@. Avanti con la prossima."
+            "value": "Salvata: %1$@, %2$@"
           }
         }
       }
@@ -1277,6 +1315,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tieni ferma la carta: si salva da sola."
+          }
+        }
+      }
+    },
+    "Togli una copia di %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove one copy of %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Togli una copia di %@"
           }
         }
       }

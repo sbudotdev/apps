@@ -1,9 +1,10 @@
 import AVFoundation
 import SwiftUI
 
-/// What the camera sees, filling its frame.
+/// What the camera sees, filling its frame, with the card it found outlined.
 struct CameraPreview: UIViewRepresentable {
     let session: AVCaptureSession
+    var outline: CardOutline?
 
     func makeUIView(context: Context) -> PreviewView {
         let view = PreviewView()
@@ -12,5 +13,7 @@ struct CameraPreview: UIViewRepresentable {
         return view
     }
 
-    func updateUIView(_ view: PreviewView, context: Context) {}
+    func updateUIView(_ view: PreviewView, context: Context) {
+        view.show(outline, reduceMotion: context.environment.accessibilityReduceMotion)
+    }
 }

@@ -51,12 +51,26 @@ final class BinderFlowTests: XCTestCase {
         try app.audit()
         shot(app, "5-saved")
 
+        // Foil after the fact, then the session's list with the copy in it.
+        let foil = app.element("lastFoil")
+        XCTAssertEqual(foil.value as? String, "0")
+        foil.tap()
+        XCTAssertEqual(app.element("lastFoil").value as? String, "1")
+        count.tap()
+        let removeOne = app.buttons["Togli una copia di Ariel"]
+        XCTAssertTrue(removeOne.waitForExistence(timeout: 5))
+        try app.audit()
+        shot(app, "5b-session")
+
         app.buttons["Chiudi"].tap()
         let card = app.element("card-1")
         XCTAssertTrue(card.waitForExistence(timeout: 5))
         card.tapWhenReady()
         XCTAssertTrue(app.element("inCollection").waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["Ariel"].exists)
+        XCTAssertTrue(app.element("languages").exists)
+        // The language held opens with its copies: the foil one just saved is there.
+        XCTAssertEqual(app.element("stepper-foil").value as? String, "1")
         try app.audit()
         shot(app, "6-card")
     }

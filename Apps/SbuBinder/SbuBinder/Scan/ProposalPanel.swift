@@ -2,9 +2,10 @@ import SbuKit
 import SwiftUI
 
 /// "È questa?": the card read, to save with a tap, or up to three when the line or the illustration
-/// leave a doubt.
+/// leave a doubt. Foil changes the finish of this card only.
 struct ProposalPanel: View {
     let proposal: ScanModel.Proposal
+    @Binding var isFoil: Bool
     let confirm: (String) -> Void
     let reject: () -> Void
     @Environment(Library.self) private var library
@@ -12,9 +13,18 @@ struct ProposalPanel: View {
     var body: some View {
         let cards = library.catalog?.cards(ids: proposal.candidates.prefix(3)) ?? []
         VStack(alignment: .leading, spacing: SbuTheme.space3) {
-            Text(cards.count > 1 ? "Quale di queste?" : "È questa?")
-                .font(.headline)
-                .accessibilityAddTraits(.isHeader)
+            HStack(alignment: .firstTextBaseline) {
+                Text(cards.count > 1 ? "Quale di queste?" : "È questa?")
+                    .font(.headline)
+                    .accessibilityAddTraits(.isHeader)
+                Spacer()
+                Toggle("Foil", isOn: $isFoil)
+                    .toggleStyle(.button)
+                    .buttonStyle(.bordered)
+                    .tint(SbuTheme.ink)
+                    .fixedSize()
+                    .accessibilityIdentifier("proposalFoil")
+            }
             ForEach(cards) { card in
                 Button { confirm(card.id) } label: {
                     HStack(spacing: SbuTheme.space3) {
@@ -61,13 +71,13 @@ struct ProposalPanel: View {
 }
 
 #Preview("Light") {
-    ProposalPanel(proposal: .init(candidates: ["1"], language: "it"), confirm: { _ in }, reject: {})
+    ProposalPanel(proposal: .init(candidates: ["1"], language: "it", finish: "normal"), isFoil: .constant(false), confirm: { _ in }, reject: {})
         .padding()
         .environment(Library())
 }
 
 #Preview("Dark") {
-    ProposalPanel(proposal: .init(candidates: ["1433", "1663"], language: "en"), confirm: { _ in }, reject: {})
+    ProposalPanel(proposal: .init(candidates: ["1433", "1663"], language: "en", finish: "foil"), isFoil: .constant(true), confirm: { _ in }, reject: {})
         .padding()
         .environment(Library())
         .preferredColorScheme(.dark)
