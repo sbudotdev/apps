@@ -66,6 +66,67 @@ struct PhotoRecognitionTests {
         #expect(lines > 0)
     }
 
+    /// The official renders turned into camera frames: the card tilted in perspective on a table, slightly
+    /// blurred and JPEG-compressed. Harder than the flat renders, softer than a real foil under a lamp:
+    /// it checks rectangle detection and the small print, not glare. The app films in 4K (2160 high).
+    ///
+    /// Known limit: on a small card the variant letter of 4a…4e/204 reads as a digit (4a → 42), a real line
+    /// of another card. Only those five cards, and only far from the lens.
+    @Test(.enabled(if: !samples.isEmpty, "No pictures in SbuBinderTests/Photos"), arguments: [
+        (frameHeight: 2160.0, cardHeight: 0.45, tilt: 0.08, minimum: 0.9),
+        (frameHeight: 2160.0, cardHeight: 0.8, tilt: 0.12, minimum: 0.9),
+        (frameHeight: 1080.0, cardHeight: 0.85, tilt: 0.06, minimum: 0.9),
+        (frameHeight: 1080.0, cardHeight: 0.55, tilt: 0.04, minimum: 0.6),
+    ])
+    func recognitionRateOnSimulatedCameraFrames(frameHeight: Double, cardHeight: Double, tilt: Double, minimum: Double) async throws {
+        let catalog = try #require(CardCatalog.bundled(.lorcana))
+        let identifier = CardIdentifier(pack: .lorcana, catalog: catalog, prints: nil)
+        let samples = Self.samples.filter { $0.url.path.contains("/official/") }
+        var hits = 0
+        var misses: [String] = []
+        for sample in samples {
+            let render = try #require(CIImage(contentsOf: sample.url))
+            let frame = try #require(Self.cameraFrame(of: render, frameHeight: frameHeight, cardHeight: cardHeight, tilt: tilt))
+            let result = await identifier.identify(frame)
+            if result.candidates.contains(where: { $0.cardID == sample.cardID }) {
+                hits += 1
+            } else {
+                misses.append("\(sample.url.lastPathComponent): found=\(result.foundCard) line=\(result.line?.key ?? "-")")
+            }
+        }
+        let report = "simulated frames \(Int(frameHeight)) high, card \(cardHeight) of the height, tilt \(tilt): \(hits)/\(samples.count) (\(percent(hits, samples.count)))\n\(misses.joined(separator: "\n"))"
+        print(report)
+        Attachment.record(report, named: "simulated-\(Int(frameHeight))-\(cardHeight).txt")
+        #expect(Double(hits) >= Double(samples.count) * minimum)
+    }
+
+    /// A 16:9 landscape frame, as the back camera gives it, with the card lying on a dark table.
+    nonisolated static func cameraFrame(of render: CIImage, frameHeight: Double, cardHeight: Double, tilt: Double) -> CIImage? {
+        let frame = CGRect(x: 0, y: 0, width: frameHeight * 16 / 9, height: frameHeight)
+        let height = frame.height * cardHeight
+        let width = height * render.extent.width / render.extent.height
+        let center = CGPoint(x: frame.midX, y: frame.midY)
+        // A trapezoid: the far edge narrower, the whole card a little turned.
+        let shrink = width * tilt
+        let points = [
+            CGPoint(x: center.x - width / 2 + shrink, y: center.y + height / 2),
+            CGPoint(x: center.x + width / 2 - shrink * 0.5, y: center.y + height / 2 - height * tilt * 0.3),
+            CGPoint(x: center.x - width / 2, y: center.y - height / 2 + height * tilt * 0.2),
+            CGPoint(x: center.x + width / 2, y: center.y - height / 2),
+        ]
+        let card = render.applyingFilter("CIPerspectiveTransform", parameters: [
+            "inputTopLeft": CIVector(cgPoint: points[0]), "inputTopRight": CIVector(cgPoint: points[1]),
+            "inputBottomLeft": CIVector(cgPoint: points[2]), "inputBottomRight": CIVector(cgPoint: points[3]),
+        ])
+        let table = CIImage(color: CIColor(red: 0.42, green: 0.36, blue: 0.3)).cropped(to: frame)
+        let blurred = card.composited(over: table).applyingGaussianBlur(sigma: 0.8).cropped(to: frame)
+        // Through JPEG, as compression artefacts are part of what OCR meets.
+        let context = CIContext()
+        guard let jpeg = context.jpegRepresentation(of: blurred, colorSpace: CGColorSpace(name: CGColorSpace.sRGB)!,
+                                                    options: [CIImageRepresentationOption(rawValue: kCGImageDestinationLossyCompressionQuality as String): 0.7]) else { return nil }
+        return CIImage(data: jpeg)
+    }
+
     private func percent(_ part: Int, _ whole: Int) -> String {
         (Double(part) / Double(max(whole, 1))).formatted(.percent.precision(.fractionLength(0)))
     }

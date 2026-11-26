@@ -7,11 +7,13 @@ nonisolated enum CardStraightener {
     /// The size official renders have, so regions line up with the catalog's.
     static let canonicalHeight: CGFloat = 2048
 
-    /// The card flattened; `nil` when no card-shaped rectangle is in the picture. A picture that is
-    /// already just the card (a scan, a crop) is taken as it is.
-    static func straighten(_ image: CIImage, aspectRatio: CGFloat) -> CIImage? {
+    /// The ways the picture can hold the card, most likely first: the largest card-shaped rectangle
+    /// flattened, then the whole picture when it already has a card's shape (a scan, a tight crop, a
+    /// render whose edges are the card's). Empty when there is no card.
+    static func straighten(_ image: CIImage, aspectRatio: CGFloat) -> [CIImage] {
         let extent = image.extent
-        guard extent.width > 0, extent.height > 0 else { return nil }
+        guard extent.width > 0, extent.height > 0 else { return [] }
+        var cards: [CIImage] = []
         if let quad = rectangle(in: image, aspectRatio: aspectRatio) {
             let flat = image.applyingFilter("CIPerspectiveCorrection", parameters: [
                 "inputTopLeft": CIVector(cgPoint: quad.topLeft),
@@ -19,10 +21,13 @@ nonisolated enum CardStraightener {
                 "inputBottomLeft": CIVector(cgPoint: quad.bottomLeft),
                 "inputBottomRight": CIVector(cgPoint: quad.bottomRight),
             ])
-            return canonical(flat, aspectRatio: aspectRatio)
+            cards.append(canonical(flat, aspectRatio: aspectRatio))
         }
         let shape = min(extent.width, extent.height) / max(extent.width, extent.height)
-        return abs(shape - aspectRatio) < 0.03 ? canonical(image, aspectRatio: aspectRatio) : nil
+        if abs(shape - aspectRatio) < 0.03 {
+            cards.append(canonical(image, aspectRatio: aspectRatio))
+        }
+        return cards
     }
 
     /// Portrait, origin at zero, `canonicalHeight` tall.

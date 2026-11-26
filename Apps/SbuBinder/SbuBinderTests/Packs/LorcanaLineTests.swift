@@ -24,11 +24,17 @@ struct LorcanaLineTests {
         ("1/204 . EN . 1", "1/204|1"),
         ("1/204 EN 1", "1/204|1"),
         ("l/2O4 - IT - 3", "1/204|3"),
+        ("12/204 • |T • 1", "12/204|1"),
         ("Matthew Robert Davies 32/204 • EN • 3", "32/204|3"),
         ("32 / 204 • EN • 3 Disney Lorcana ©Disney", "32/204|3"),
     ])
     func toleratesWhatOCRDoesToSmallPrint(text: String, key: String) {
         #expect(LorcanaLine.read(text)?.key == key)
+    }
+
+    @Test func readsAMisreadItalianAsItalian() {
+        #expect(LorcanaLine.read("12/204 • |T • 1")?.language == "it")
+        #expect(LorcanaLine.read("12/204 • lT • 1")?.language == "it")
     }
 
     @Test(arguments: ["EN • Q3", "Matthew Robert Davies", "Storyborn • Hero • Princess", ""])

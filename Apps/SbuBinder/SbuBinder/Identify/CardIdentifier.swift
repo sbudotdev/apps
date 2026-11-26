@@ -25,15 +25,18 @@ nonisolated struct CardIdentifier: Sendable {
     }
 
     func identifySynchronously(_ image: CIImage) -> Identification {
-        guard let card = CardStraightener.straighten(image, aspectRatio: pack.cardAspectRatio) else { return .noCard }
-        let line = LineReader.read(card: card, pack: pack, context: context)?.reading
-        if let line {
-            let ids = lookUp(line.key)
+        let cards = CardStraightener.straighten(image, aspectRatio: pack.cardAspectRatio)
+        guard let first = cards.first else { return .noCard }
+        var line: LineReading?
+        for card in cards {
+            guard let reading = LineReader.read(card: card, pack: pack, context: context)?.reading else { continue }
+            line = line ?? reading
+            let ids = lookUp(reading.key)
             if !ids.isEmpty {
-                return Identification(foundCard: true, line: line, candidates: ids.map { Candidate(cardID: $0, source: .line, confidence: 1) })
+                return Identification(foundCard: true, line: reading, candidates: ids.map { Candidate(cardID: $0, source: .line, confidence: 1) })
             }
         }
-        return Identification(foundCard: true, line: line, candidates: artCandidates(card))
+        return Identification(foundCard: true, line: line, candidates: artCandidates(first))
     }
 
     /// The cards with this key, or with the closest key OCR could have meant.

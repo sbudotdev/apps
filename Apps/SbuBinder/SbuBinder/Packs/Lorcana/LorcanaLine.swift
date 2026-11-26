@@ -10,13 +10,15 @@ nonisolated enum LorcanaLine {
 
     // Lenient on what OCR does to small print: bullets read as dots, dashes or nothing, l and O for 1 and 0.
     // ponytail: a Regex literal is never mutated after creation; Swift just does not mark Regex Sendable.
-    nonisolated(unsafe) private static let pattern = /(?<left>[0-9OoIl|]{1,3}[a-eA-B]?\s*\/\s*[A-Z0-9OIl]{1,4}|[0-9OIl]{1,2}\s*TFC)[^A-Za-z0-9\/]*(?<language>EN|IT|FR|DE|JA|ZH)[^A-Za-z0-9\/]*(?<right>[0-9OIl]{1,2}\s*\/\s*P[0-9Il]|Q[0-9Il]|[0-9OIl]{1,2})(?![0-9])/
+    nonisolated(unsafe) private static let pattern = /(?<left>[0-9OoIl|]{1,3}[a-eA-B]?\s*\/\s*[A-Z0-9OIl]{1,4}|[0-9OIl]{1,2}\s*TFC)[^A-Za-z0-9\/]*(?<language>EN|[I|l1]T|FR|DE|JA|ZH)[^A-Za-z0-9\/]*(?<right>[0-9OIl]{1,2}\s*\/\s*P[0-9Il]|Q[0-9Il]|[0-9OIl]{1,2})(?![0-9])/
 
     static func read(_ text: String) -> LineReading? {
         guard let match = text.firstMatch(of: pattern) else { return nil }
         let left = canonical(String(match.left))
         let right = canonical(String(match.right))
-        return LineReading(key: "\(left)|\(right)", language: String(match.language).lowercased())
+        // OCR reads the I of IT as | or l; no other language ends in T.
+        let language = match.language.hasSuffix("T") ? "it" : String(match.language).lowercased()
+        return LineReading(key: "\(left)|\(right)", language: language)
     }
 
     /// Uppercased, without spaces, with the confusions no catalog key contains undone (O, L and | are never in one).
