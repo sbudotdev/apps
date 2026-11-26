@@ -1,13 +1,14 @@
 Sbu Squares is a block puzzle on an 8 by 8 grid: drag the pieces, complete rows and columns, and full lines clear. No ads, no purchases, no waiting.
 
-- The daily game: the same pieces for everyone, one try a day, to compare with anyone you like
-- Free games, as many as you want, with no lives or energy to refill
+- Play as many games as you want, with no lives or energy to refill
 - The piece follows your finger, above it: you see where it lands and which lines it completes before you let go
-- Rows and columns together are worth more: two lines in one move score four times the points
+- More lines in one move and more moves in a row score more: the combo shows under the score
+- Clear the whole grid for a bonus
+- When a piece no longer fits, you can redo your last moves and look for another way
 - Your best stays on your iPhone, and the full stop turns to color when you beat it
 - The game saves after every move: close the app whenever you like and pick up from there
-- Pieces come from a seeded generator: nobody picks them to make you lose or come back
 - You can play without dragging too: tap a piece, then a cell. It works with VoiceOver
+- In December the pieces dress up for the holidays, with a special game from the 24th to the 26th
 - Light and dark, Dynamic Type, offline
 
 Sbu does one thing: a block puzzle you play without interruptions.
