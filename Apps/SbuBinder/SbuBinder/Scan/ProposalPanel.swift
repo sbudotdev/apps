@@ -35,6 +35,8 @@ struct ProposalPanel: View {
                             if let version = card.version {
                                 Text(version)
                             }
+                            Text(LocalizedStringKey(card.rarity))
+                                .font(.footnote.weight(.semibold))
                             Text("\(library.setName(card.setCode)) · \(card.number.formatted()) · \(LanguageName.of(proposal.language))")
                                 .font(.footnote)
                                 .foregroundStyle(SbuTheme.inkMuted)

@@ -31,6 +31,7 @@ struct CatalogSearchSheet: View {
                             cardID: card.id,
                             name: card.name,
                             detail: [card.version, "\(library.setName(card.setCode)) \(card.number)"].compactMap { $0 }.joined(separator: " · "),
+                            rarity: card.rarity,
                             count: store.entry(copy(card), in: collection)?.quantity ?? 0,
                             total: (collection.entries ?? []).filter { $0.game == library.pack.id && $0.cardID == card.id }.reduce(0) { $0 + $1.quantity },
                             add: { add(card) },

@@ -7,6 +7,8 @@ struct SearchResultRow: View {
     let cardID: String
     let name: String
     let detail: String
+    /// The catalog's rarity word, so a card's Enchanted or Epic print is told from the plain one.
+    let rarity: String
     /// Copies in the picked finish and language: what − and + change.
     let count: Int
     /// Copies of this card in every finish and language.
@@ -23,6 +25,8 @@ struct SearchResultRow: View {
                     Text(detail)
                         .font(.subheadline)
                         .foregroundStyle(SbuTheme.inkMuted)
+                    Text(LocalizedStringKey(rarity))
+                        .font(.footnote.weight(.semibold))
                     if total > 0 {
                         Text("Nella collezione: \(total)")
                             .font(.footnote)
@@ -61,15 +65,15 @@ struct SearchResultRow: View {
 
 #Preview("Light") {
     List {
-        SearchResultRow(cardID: "1", name: "Ariel", detail: "Sirena curiosa · Il primo capitolo 1", count: 2, total: 3, add: {}, remove: {})
-        SearchResultRow(cardID: "2", name: "Stitch", detail: "Sperimentatore · Il primo capitolo 23", count: 0, total: 0, add: {}, remove: {})
+        SearchResultRow(cardID: "1", name: "Ariel", detail: "Sirena curiosa · Il primo capitolo 1", rarity: "Enchanted", count: 2, total: 3, add: {}, remove: {})
+        SearchResultRow(cardID: "2", name: "Stitch", detail: "Sperimentatore · Il primo capitolo 23", rarity: "Common", count: 0, total: 0, add: {}, remove: {})
     }
     .environment(Library())
 }
 
 #Preview("Dark") {
     List {
-        SearchResultRow(cardID: "1", name: "Ariel", detail: "Sirena curiosa · Il primo capitolo 1", count: 2, total: 3, add: {}, remove: {})
+        SearchResultRow(cardID: "1", name: "Ariel", detail: "Sirena curiosa · Il primo capitolo 1", rarity: "Enchanted", count: 2, total: 3, add: {}, remove: {})
     }
     .environment(Library())
     .preferredColorScheme(.dark)
