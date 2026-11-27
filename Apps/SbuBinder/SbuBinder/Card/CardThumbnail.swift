@@ -1,7 +1,7 @@
 import SbuKit
 import SwiftUI
 
-/// A card's picture from the catalog, decoded off the main actor, with the card's rounded corners.
+/// A card's picture from the catalog, decoded off the main actor one at a time, with the card's rounded corners.
 struct CardThumbnail: View {
     let cardID: String
     var width: CGFloat = 56
@@ -27,13 +27,13 @@ struct CardThumbnail: View {
         .accessibilityAddTraits(.isImage)
         .accessibilityHidden(accessibilityName == nil)
         .task(id: cardID) {
-            image = await Self.decode(library.catalog?.thumbnail(id: cardID))
+            let decoder = ThumbnailDecoder.shared
+            if let cached = await decoder.cached(cardID) {
+                image = cached
+            } else {
+                image = await decoder.decode(cardID, data: library.catalog?.thumbnail(id: cardID))
+            }
         }
-    }
-
-    @concurrent
-    private static func decode(_ data: Data?) async -> UIImage? {
-        data.flatMap(UIImage.init(data:))?.preparingForDisplay()
     }
 }
 

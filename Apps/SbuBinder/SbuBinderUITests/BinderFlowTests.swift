@@ -103,6 +103,26 @@ final class BinderFlowTests: XCTestCase {
     }
 
     @MainActor
+    func testASetShowsTheCardsMissing() throws {
+        let app = XCUIApplication.binder(.sample)
+        app.element("set-1").tapWhenReady()
+        let filter = app.element("setFilter")
+        XCTAssertTrue(filter.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.element("set-card-1").exists)
+        try app.audit()
+        shot(app, "8-set")
+
+        app.buttons["Mancanti"].tap()
+        XCTAssertFalse(app.element("set-card-1").exists, "Ariel is held: not missing")
+        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label ENDSWITH ', manca'")).firstMatch.waitForExistence(timeout: 5))
+        try app.audit()
+
+        app.buttons["Possedute"].tap()
+        app.element("set-card-1").tapWhenReady()
+        XCTAssertTrue(app.element("inCollection").waitForExistence(timeout: 5))
+    }
+
+    @MainActor
     private func shot(_ app: XCUIApplication, _ name: String) {
         guard let dir = Self.shots else { return }
         try? app.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(name).png"))

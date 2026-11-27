@@ -33,6 +33,18 @@ struct CardCatalogTests {
         #expect(card.setCode == "1")
     }
 
+    @Test func aSetListsEveryCardInNumberOrder() throws {
+        let cards = catalog.cards(inSet: "1")
+        let set = try #require(catalog.sets().first { $0.code == "1" })
+        let main = catalog.mainCardIDs()
+        // The First Chapter: 204 cards and 12 Enchanted; its promos (P1, D23, 1TFC…) are filed apart.
+        #expect(set.cardCount == 216)
+        #expect(cards.filter { main.contains($0.id) }.count == set.cardCount)
+        #expect(cards.count > set.cardCount)
+        #expect(cards.first?.name == "Ariel")
+        #expect(cards.map(\.number) == cards.map(\.number).sorted())
+    }
+
     @Test func aPromoFindsItsCardByTheLinePrintedInEitherLanguage() {
         #expect(catalog.cardIDs(lineKey: "11/P3|9") == catalog.cardIDs(lineKey: "11/P3|1"))
         #expect(catalog.cardIDs(lineKey: "11/P3|9").count == 1)

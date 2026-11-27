@@ -51,6 +51,11 @@ nonisolated final class CardCatalog: Sendable {
         ids.compactMap(card(id:))
     }
 
+    /// Every card of a set, by number: the set's checklist.
+    func cards(inSet code: String) -> [CatalogCard] {
+        (try? reader.rows("\(cardSelect) WHERE c.set_code = ? ORDER BY c.number, c.id", [.text(code)], card)) ?? []
+    }
+
     /// The cards printed with this line key in any language. Usually one; a few promos share a line.
     func cardIDs(lineKey: String) -> [String] {
         (try? reader.rows("SELECT DISTINCT card_id FROM card_text WHERE line_key = ? ORDER BY card_id", [.text(lineKey)]) { String($0.integer(0)) }) ?? []
@@ -67,16 +72,34 @@ nonisolated final class CardCatalog: Sendable {
         return (try? reader.rows(sql, [.text(words.joined(separator: " ")), .integer(limit)], card)) ?? []
     }
 
-    /// Every set, in release order, with its name in the shown language.
+    /// The cards that make up their set, Enchanted included; promos and event cards filed under the same set
+    /// are left out. A set's own cards share the total printed on their line (`/204`), the most common in it.
+    func mainCardIDs() -> Set<String> {
+        let sql = """
+            WITH k AS (SELECT c.id, c.set_code s,
+                (SELECT line_key FROM card_text WHERE card_id = c.id AND line_key IS NOT NULL ORDER BY lang = 'en' DESC LIMIT 1) lk FROM card c),
+            t AS (SELECT id, s, CASE WHEN instr(lk, '/') > 0 AND instr(lk, '|') > instr(lk, '/')
+                THEN substr(lk, instr(lk, '/') + 1, instr(lk, '|') - instr(lk, '/') - 1) ELSE '' END tot FROM k),
+            m AS (SELECT s, tot, count(*) n FROM t GROUP BY s, tot),
+            main AS (SELECT s, tot FROM m WHERE n = (SELECT max(n) FROM m m2 WHERE m2.s = m.s))
+            SELECT id FROM t WHERE EXISTS (SELECT 1 FROM main WHERE main.s = t.s AND main.tot = t.tot)
+            """
+        return Set((try? reader.rows(sql) { String($0.integer(0)) }) ?? [])
+    }
+
+    /// Every set, in release order, with its name in the shown language and its own cards counted.
     func sets() -> [CardSet] {
         let order = languages.enumerated().map { "WHEN '\($0.element)' THEN \($0.offset)" }.joined(separator: " ")
         let sql = """
-            SELECT s.code, s.name, (SELECT count(*) FROM card WHERE set_code = s.code)
+            SELECT s.code, s.name
             FROM card_set s
             WHERE s.lang = (SELECT lang FROM card_set WHERE code = s.code ORDER BY CASE lang \(order) ELSE 99 END, lang LIMIT 1)
             ORDER BY s.code GLOB 'Q*', s.code + 0, s.code
             """
-        return (try? reader.rows(sql) { CardSet(code: $0.text(0) ?? "", name: $0.text(1) ?? "", cardCount: $0.integer(2)) }) ?? []
+        let rows = (try? reader.rows(sql) { ($0.text(0) ?? "", $0.text(1) ?? "") }) ?? []
+        let main = mainCardIDs()
+        let counts = Dictionary(setCodes().filter { main.contains($0.key) }.map { ($0.value, 1) }, uniquingKeysWith: +)
+        return rows.map { CardSet(code: $0.0, name: $0.1, cardCount: counts[$0.0] ?? 0) }
     }
 
     /// Every card's set code, by card id, for the completion of a collection.

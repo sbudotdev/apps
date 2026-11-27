@@ -16,6 +16,7 @@ struct BinderHome: View {
     @State private var name = ""
     @State private var isConfirmingDelete = false
     @State private var openedCard: String?
+    @State private var openedSet: CardSet?
 
     private enum Naming: Identifiable {
         case new, rename
@@ -43,6 +44,9 @@ struct BinderHome: View {
         .navigationDestination(item: $openedCard) { id in
             if let collection { CardDetailScreen(cardID: id, collection: collection) }
         }
+        .navigationDestination(item: $openedSet) { set in
+            if let collection { SetScreen(set: set, collection: collection) }
+        }
         .fullScreenCover(isPresented: $isScanning) {
             if let collection {
                 ScannerScreen(model: ScanModel(library: library, collection: collection, store: CollectionStore(context: context)))
@@ -69,7 +73,7 @@ struct BinderHome: View {
     }
 
     private func content(_ collection: CardCollection) -> some View {
-        let owned = ownedCards(collection)
+        let owned = library.ownedCards(in: collection)
         return VStack(alignment: .leading, spacing: SbuTheme.space8) {
             VStack(alignment: .leading, spacing: SbuTheme.space6) {
                 switcher(collection)
@@ -127,19 +131,32 @@ struct BinderHome: View {
     }
 
     private func setSection(_ set: CardSet, cards: [OwnedCard]) -> some View {
-        VStack(alignment: .leading, spacing: SbuTheme.space3) {
-            HStack(alignment: .firstTextBaseline) {
-                Text(set.name)
-                    .font(.headline)
-                Spacer()
-                Text("\(cards.count.formatted())/\(set.cardCount.formatted())")
-                    .font(.subheadline)
-                    .monospacedDigit()
-                    .foregroundStyle(SbuTheme.inkMuted)
+        // Completion counts the set's own cards only, as its checklist does; promos still show in the grid.
+        let held = cards.filter { library.mainCards.contains($0.cardID) }.count
+        return VStack(alignment: .leading, spacing: SbuTheme.space3) {
+            // The set's name opens its checklist, missing cards included.
+            Button { openedSet = set } label: {
+                HStack(alignment: .firstTextBaseline) {
+                    Text(set.name)
+                        .font(.headline)
+                    Spacer()
+                    Text("\(held.formatted())/\(set.cardCount.formatted())")
+                        .font(.subheadline)
+                        .monospacedDigit()
+                        .foregroundStyle(SbuTheme.inkMuted)
+                    Image(systemName: "chevron.right")
+                        .font(.subheadline.weight(.medium))
+                        .foregroundStyle(SbuTheme.inkMuted)
+                }
+                .foregroundStyle(SbuTheme.ink)
+                .contentShape(.rect)
             }
+            .buttonStyle(.plain)
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel(Text("\(set.name): \(cards.count) di \(set.cardCount)"))
-            .accessibilityAddTraits(.isHeader)
+            .accessibilityLabel(Text("\(set.name): \(held) di \(set.cardCount)"))
+            .accessibilityHint(Text("Mostra le carte del set, anche quelle che mancano"))
+            .accessibilityAddTraits([.isHeader, .isButton])
+            .accessibilityIdentifier("set-\(set.code)")
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: SbuTheme.space3), count: 3), spacing: SbuTheme.space3) {
                 ForEach(cards) { owned in
                     Button { openedCard = owned.cardID } label: {
@@ -161,20 +178,6 @@ struct BinderHome: View {
             .padding(.vertical, SbuTheme.space2)
             .background(SbuTheme.paper)
             .disabled(collection == nil)
-    }
-
-    private func ownedCards(_ collection: CardCollection) -> [OwnedCard] {
-        let entries = (collection.entries ?? []).filter { $0.game == library.pack.id }
-        let normal = library.pack.finishes.first?.id
-        return Dictionary(grouping: entries, by: \.cardID).map { id, copies in
-            OwnedCard(
-                cardID: id,
-                setCode: library.setOfCard[id] ?? "",
-                number: library.card(id)?.number ?? 0,
-                copies: copies.reduce(0) { $0 + $1.quantity },
-                hasFoil: copies.contains { $0.finish != normal }
-            )
-        }
     }
 
     /// The binder always has a collection open: the first launch makes one, so the first tap can scan.

@@ -7,6 +7,22 @@
     "%@, %@, foil": {
       "shouldTranslate": false
     },
+    "%@, manca": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, missing"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, manca"
+          }
+        }
+      }
+    },
     "%@/%@": {
       "shouldTranslate": false
     },
@@ -202,6 +218,22 @@
                 }
               }
             }
+          }
+        }
+      }
+    },
+    "%lld di %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld of %2$lld"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld di %lld"
           }
         }
       }
@@ -630,6 +662,22 @@
       },
       "comment": "The shiny finish of a card."
     },
+    "Hai tutte le carte di questo set.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have every card in this set."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hai tutte le carte di questo set."
+          }
+        }
+      }
+    },
     "Ho capito": {
       "localizations": {
         "en": {
@@ -826,6 +874,22 @@
         }
       }
     },
+    "Mancanti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Missing"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mancanti"
+          }
+        }
+      }
+    },
     "Metti la carta nella cornice, con la riga in basso a fuoco.": {
       "localizations": {
         "en": {
@@ -842,6 +906,22 @@
         }
       }
     },
+    "Mostra": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra"
+          }
+        }
+      }
+    },
     "Mostra l'elenco": {
       "localizations": {
         "en": {
@@ -854,6 +934,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mostra l'elenco"
+          }
+        }
+      }
+    },
+    "Mostra le carte del set, anche quelle che mancano": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shows the set's cards, the missing ones too"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra le carte del set, anche quelle che mancano"
           }
         }
       }
@@ -918,6 +1014,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nessuna carta con questo nome."
+          }
+        }
+      }
+    },
+    "Nessuna carta di questo set.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No cards from this set yet."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna carta di questo set."
           }
         }
       }
@@ -998,6 +1110,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nuova collezione"
+          }
+        }
+      }
+    },
+    "Possedute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Owned"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Possedute"
+          }
+        }
+      }
+    },
+    "Promo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Promos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Promo"
           }
         }
       }
@@ -1344,6 +1488,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Togli una copia di %@"
+          }
+        }
+      }
+    },
+    "Tutte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutte"
           }
         }
       }

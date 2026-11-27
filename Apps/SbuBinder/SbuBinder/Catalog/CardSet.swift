@@ -3,6 +3,6 @@ nonisolated struct CardSet: Sendable, Hashable, Identifiable {
     var id: String { code }
     let code: String
     let name: String
-    /// Every card the catalog lists in the set, Enchanted and promos included.
+    /// The set's own cards, Enchanted included: what completing it means. Promos filed under it are apart.
     let cardCount: Int
 }

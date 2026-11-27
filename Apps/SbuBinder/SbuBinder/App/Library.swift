@@ -9,6 +9,8 @@ final class Library {
     let catalog: CardCatalog?
     private(set) var sets: [CardSet] = []
     private(set) var setOfCard: [String: String] = [:]
+    /// The cards that make up their set; the rest are promos and event cards filed under it.
+    private(set) var mainCards: Set<String> = []
     /// Ready once the illustration index is loaded; until then the identifier reads lines only.
     private(set) var identifier: CardIdentifier?
 
@@ -25,12 +27,28 @@ final class Library {
         guard let catalog, sets.isEmpty else { return }
         sets = catalog.sets()
         setOfCard = catalog.setCodes()
+        mainCards = catalog.mainCardIDs()
         let prints = await PrintIndexLoader.load(catalog: catalog, pack: pack)
         identifier = CardIdentifier(pack: pack, catalog: catalog, prints: prints)
     }
 
     func card(_ id: String) -> CatalogCard? {
         catalog?.card(id: id)
+    }
+
+    /// The collection's cards of this pack, each with every copy counted, whatever finish or language.
+    func ownedCards(in collection: CardCollection) -> [OwnedCard] {
+        let entries = (collection.entries ?? []).filter { $0.game == pack.id }
+        let normal = pack.finishes.first?.id
+        return Dictionary(grouping: entries, by: \.cardID).map { id, copies in
+            OwnedCard(
+                cardID: id,
+                setCode: setOfCard[id] ?? "",
+                number: card(id)?.number ?? 0,
+                copies: copies.reduce(0) { $0 + $1.quantity },
+                hasFoil: copies.contains { $0.finish != normal }
+            )
+        }
     }
 
     func setName(_ code: String) -> String {
