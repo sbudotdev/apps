@@ -12,7 +12,10 @@ final class ScanModel {
     enum Mode: Hashable { case confirm, burst }
 
     private(set) var state: CameraState = .idle
-    var mode: Mode = .confirm
+    /// Kept between sessions: who scans in bursts does it every time.
+    var mode: Mode = UserDefaults.standard.bool(forKey: "scanInBursts") ? .burst : .confirm {
+        didSet { UserDefaults.standard.set(mode == .burst, forKey: "scanInBursts") }
+    }
     /// The finish saved copies get; stays as set between cards.
     var finish: String
     /// The card waiting for "È questa?" in confirm mode; frames are ignored meanwhile.
@@ -32,6 +35,12 @@ final class ScanModel {
         set { proposal?.finish = finish(foil: newValue) }
     }
 
+    /// The proposed card's language, as its own menu shows it.
+    var proposalLanguage: String {
+        get { proposal?.language ?? library.defaultLanguage }
+        set { proposal?.language = newValue }
+    }
+
     var savedCount: Int { log.count }
     var lastSaved: CopyKey? { log.latest }
 
@@ -43,7 +52,8 @@ final class ScanModel {
 
     struct Proposal: Equatable {
         let candidates: [String]
-        let language: String
+        /// Read on the card's line; when only the illustration matched, the session's last language.
+        var language: String
         /// Starts as the Foil toggle says; the panel can change it for this card only.
         var finish: String
     }
@@ -166,7 +176,8 @@ final class ScanModel {
         let result = await identifier.identify(frame)
         seesCard = result.foundCard
         outline = result.outline
-        let language = result.line?.language ?? library.defaultLanguage
+        // A batch is usually one language: without a line, the last card's beats the app's.
+        let language = result.line?.language ?? log.latest?.language ?? library.defaultLanguage
         switch mode {
         case .burst:
             let vote: FrameVoter.Frame = result.foundCard ? (result.sureCardID.map { .card($0) } ?? .unknown) : .noCard

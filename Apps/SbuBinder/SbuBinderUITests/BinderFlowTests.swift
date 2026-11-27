@@ -43,11 +43,16 @@ final class BinderFlowTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["È questa?"].waitForExistence(timeout: 5))
         try app.audit()
         shot(app, "4-proposal")
+        // The language read can be corrected before saving.
+        app.element("proposalLanguage").tap()
+        app.buttons["Inglese"].tapWhenReady()
+        XCTAssertEqual(app.element("proposalLanguage").value as? String, "Inglese")
         app.element("save").tap()
         let count = app.element("sessionCount")
         XCTAssertTrue(count.waitForExistence(timeout: 5))
         XCTAssertTrue(count.label.contains("1"), count.label)
         XCTAssertTrue(app.element("undo").exists)
+        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Inglese'")).firstMatch.exists)
         try app.audit()
         shot(app, "5-saved")
 
@@ -69,8 +74,8 @@ final class BinderFlowTests: XCTestCase {
         XCTAssertTrue(app.element("inCollection").waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["Ariel"].exists)
         XCTAssertTrue(app.element("languages").exists)
-        // The language held opens with its copies: the foil one just saved is there.
-        XCTAssertEqual(app.element("stepper-foil").value as? String, "1")
+        // English opens, the language held most: the sample's foil copy plus the one just saved.
+        XCTAssertEqual(app.element("stepper-foil").value as? String, "2")
         try app.audit()
         shot(app, "6-card")
     }

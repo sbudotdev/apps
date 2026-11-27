@@ -38,7 +38,7 @@ struct ScannerScreen: View {
                 ScanControls(model: model, close: { dismiss() })
                 Spacer()
                 if let proposal = model.proposal {
-                    ProposalPanel(proposal: proposal, isFoil: $model.isProposalFoil, confirm: model.confirm, reject: model.reject)
+                    ProposalPanel(proposal: proposal, isFoil: $model.isProposalFoil, language: $model.proposalLanguage, confirm: model.confirm, reject: model.reject)
                 } else {
                     if model.isDemo && model.state != .running {
                         Button("Leggi una carta di prova", action: model.proposeDemoCard)

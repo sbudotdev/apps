@@ -10,8 +10,9 @@ struct CatalogSearchSheet: View {
     @Environment(\.dismiss) private var dismiss
     @State private var query = ""
     @State private var results: [CatalogCard] = []
-    @State private var finish = ""
-    @State private var language = ""
+    /// Kept between visits: cards added by hand usually come in batches of one finish and language.
+    @AppStorage("searchFinish") private var finish = ""
+    @AppStorage("searchLanguage") private var language = ""
     @State private var added = 0
 
     var body: some View {
@@ -30,7 +31,7 @@ struct CatalogSearchSheet: View {
                         SearchResultRow(
                             cardID: card.id,
                             name: card.name,
-                            detail: [card.version, "\(library.setName(card.setCode)) \(card.number)"].compactMap { $0 }.joined(separator: " · "),
+                            detail: [card.version, "\(library.setName(card.setCode)) · #\(card.number.formatted())"].compactMap { $0 }.joined(separator: " · "),
                             rarity: card.rarity,
                             count: store.entry(copy(card), in: collection)?.quantity ?? 0,
                             total: (collection.entries ?? []).filter { $0.game == library.pack.id && $0.cardID == card.id }.reduce(0) { $0 + $1.quantity },

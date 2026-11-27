@@ -1,9 +1,6 @@
 {
   "sourceLanguage": "it",
   "strings": {
-    "%@ · %@ · %@": {
-      "shouldTranslate": false
-    },
     "%@, %@": {
       "shouldTranslate": false
     },

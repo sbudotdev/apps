@@ -2,10 +2,12 @@ import SbuKit
 import SwiftUI
 
 /// "È questa?": the card read, to save with a tap, or up to three when the line or the illustration
-/// leave a doubt. Foil changes the finish of this card only.
+/// leave a doubt. Foil and the language menu change this card only: the language starts as read on the
+/// line, or as the last card's when only the illustration matched.
 struct ProposalPanel: View {
     let proposal: ScanModel.Proposal
     @Binding var isFoil: Bool
+    @Binding var language: String
     let confirm: (String) -> Void
     let reject: () -> Void
     @Environment(Library.self) private var library
@@ -18,6 +20,24 @@ struct ProposalPanel: View {
                     .font(.headline)
                     .accessibilityAddTraits(.isHeader)
                 Spacer()
+                Menu {
+                    Picker("Lingua", selection: $language) {
+                        ForEach(library.pack.languages, id: \.self) { Text(LanguageName.of($0)).tag($0) }
+                    }
+                } label: {
+                    Label {
+                        Text(verbatim: language.uppercased())
+                    } icon: {
+                        Image(systemName: "chevron.up.chevron.down")
+                    }
+                    .labelStyle(.titleAndIcon)
+                }
+                .buttonStyle(.bordered)
+                .tint(SbuTheme.ink)
+                .fixedSize()
+                .accessibilityLabel(Text("Lingua"))
+                .accessibilityValue(Text(LanguageName.of(language)))
+                .accessibilityIdentifier("proposalLanguage")
                 Toggle("Foil", isOn: $isFoil)
                     .toggleStyle(.button)
                     .buttonStyle(.bordered)
@@ -37,7 +57,7 @@ struct ProposalPanel: View {
                             }
                             Text(LocalizedStringKey(card.rarity))
                                 .font(.footnote.weight(.semibold))
-                            Text("\(library.setName(card.setCode)) · \(card.number.formatted()) · \(LanguageName.of(proposal.language))")
+                            Text(verbatim: "\(library.setName(card.setCode)) · #\(card.number.formatted())")
                                 .font(.footnote)
                                 .foregroundStyle(SbuTheme.inkMuted)
                         }
@@ -73,13 +93,13 @@ struct ProposalPanel: View {
 }
 
 #Preview("Light") {
-    ProposalPanel(proposal: .init(candidates: ["1"], language: "it", finish: "normal"), isFoil: .constant(false), confirm: { _ in }, reject: {})
+    ProposalPanel(proposal: .init(candidates: ["1"], language: "it", finish: "normal"), isFoil: .constant(false), language: .constant("it"), confirm: { _ in }, reject: {})
         .padding()
         .environment(Library())
 }
 
 #Preview("Dark") {
-    ProposalPanel(proposal: .init(candidates: ["1433", "1663"], language: "en", finish: "foil"), isFoil: .constant(true), confirm: { _ in }, reject: {})
+    ProposalPanel(proposal: .init(candidates: ["1433", "1663"], language: "en", finish: "foil"), isFoil: .constant(true), language: .constant("en"), confirm: { _ in }, reject: {})
         .padding()
         .environment(Library())
         .preferredColorScheme(.dark)
