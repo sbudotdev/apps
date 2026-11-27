@@ -1,8 +1,8 @@
 import SbuKit
 import SwiftUI
 
-/// Adds a card by name, for the ones the camera cannot read: each tap adds one copy in the chosen
-/// finish and language.
+/// Adds a card by name, for the ones the camera cannot read: each row shows the copies held and adds or
+/// takes one in the chosen finish and language.
 struct CatalogSearchSheet: View {
     let collection: CardCollection
     @Environment(Library.self) private var library
@@ -27,22 +27,15 @@ struct CatalogSearchSheet: View {
                 }
                 Section {
                     ForEach(results) { card in
-                        Button { add(card) } label: {
-                            HStack(spacing: SbuTheme.space3) {
-                                CardThumbnail(cardID: card.id, width: 40)
-                                VStack(alignment: .leading) {
-                                    Text(card.name)
-                                    Text([card.version, "\(library.setName(card.setCode)) \(card.number)"].compactMap { $0 }.joined(separator: " · "))
-                                        .font(.subheadline)
-                                        .foregroundStyle(SbuTheme.inkMuted)
-                                }
-                                Spacer()
-                                Image(systemName: "plus.circle")
-                                    .accessibilityHidden(true)
-                            }
-                        }
-                        .tint(SbuTheme.ink)
-                        .accessibilityHint(Text("Aggiunge una copia"))
+                        SearchResultRow(
+                            cardID: card.id,
+                            name: card.name,
+                            detail: [card.version, "\(library.setName(card.setCode)) \(card.number)"].compactMap { $0 }.joined(separator: " · "),
+                            count: store.entry(copy(card), in: collection)?.quantity ?? 0,
+                            total: (collection.entries ?? []).filter { $0.game == library.pack.id && $0.cardID == card.id }.reduce(0) { $0 + $1.quantity },
+                            add: { add(card) },
+                            remove: { remove(card) }
+                        )
                     }
                 } footer: {
                     if !query.isEmpty && results.isEmpty {
@@ -69,8 +62,20 @@ struct CatalogSearchSheet: View {
         }
     }
 
+    private var store: CollectionStore { CollectionStore(context: context) }
+
+    private func copy(_ card: CatalogCard) -> CopyKey {
+        CopyKey(game: library.pack.id, cardID: card.id, language: language, finish: finish)
+    }
+
     private func add(_ card: CatalogCard) {
-        CollectionStore(context: context).add(CopyKey(game: library.pack.id, cardID: card.id, language: language, finish: finish), to: collection)
+        store.add(copy(card), to: collection)
+        added += 1
+    }
+
+    private func remove(_ card: CatalogCard) {
+        guard let entry = store.entry(copy(card), in: collection) else { return }
+        store.remove(oneOf: entry)
         added += 1
     }
 }

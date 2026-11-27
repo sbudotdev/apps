@@ -306,18 +306,18 @@
         }
       }
     },
-    "Aggiunge una copia": {
+    "Aggiungi una copia di %@": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adds a copy"
+            "value": "Add one copy of %@"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiunge una copia"
+            "value": "Aggiungi una copia di %@"
           }
         }
       }
@@ -889,6 +889,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nella collezione"
+          }
+        }
+      }
+    },
+    "Nella collezione: %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In the collection: %lld"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nella collezione: %lld"
           }
         }
       }

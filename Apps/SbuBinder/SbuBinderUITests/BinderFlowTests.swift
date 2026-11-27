@@ -83,8 +83,16 @@ final class BinderFlowTests: XCTestCase {
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         field.tap()
         field.typeText("uncino\n")
-        let result = app.buttons.containing(NSPredicate(format: "label CONTAINS 'Capitan Uncino'")).firstMatch
-        XCTAssertTrue(result.waitForExistence(timeout: 5))
+        let add = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Aggiungi una copia di Capitan Uncino'")).firstMatch
+        XCTAssertTrue(add.waitForExistence(timeout: 5))
+        add.tap()
+        add.tap()
+        XCTAssertEqual(add.value as? String, "2 copie")
+        let remove = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Togli una copia di Capitan Uncino'")).firstMatch
+        XCTAssertTrue(remove.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'Nella collezione'")).firstMatch.exists)
+        remove.tap()
+        XCTAssertEqual(add.value as? String, "1 copia")
         shot(app, "7-search")
         try app.audit()
     }
