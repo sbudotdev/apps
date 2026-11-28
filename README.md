@@ -74,13 +74,13 @@ Specs come only from public App Store data. Nothing here decompiles or extracts 
 | [Sbu Habits](Apps/SbuHabits) | `accent-habits` | Streaks | [App Store](https://apps.apple.com/app/id6821963612) |
 | [Sbu Speed](Apps/SbuSpeed) | `accent-speed` | Speedometer 55 Pro. GPS kit. | Rejected |
 | [Sbu Chats](Apps/SbuChats) | `accent-chats` | The Cringe: Chat Wrapped | [App Store](https://apps.apple.com/app/id6823369633) |
-| [Sbu Fuel](Apps/SbuFuel) | `accent-fuel` | Fuelly: MPG & Service Tracker | Ready for review, week of 30 Nov |
-| [Sbu Inventory](Apps/SbuInventory) | `accent-inventory` | Sortly | Ready for review |
+| [Sbu Fuel](Apps/SbuFuel) | `accent-fuel` | Fuelly: MPG & Service Tracker | Ready for review, week of 7 Dec |
+| [Sbu Inventory](Apps/SbuInventory) | `accent-inventory` | Sortly | Ready for review, week of 14 Dec |
 | [Sbu Shrink](Apps/SbuShrink) | `accent-shrink` | Compress Videos & Resize Video | In development |
 | [Sbu Grid](Apps/SbuGrid) | `accent-grid` | DrawinGrid | In development |
 | [Sbu Tidy](Apps/SbuTidy) | `accent-tidy` | Tody | In development |
 | [Sbu Libretto](Apps/SbuLibretto) | `accent-libretto` | — | In development |
-| [Sbu Squares](Apps/SbuSquares) | `accent-squares` | Block Blast! (game, without its ads) | In development |
+| [Sbu Squares](Apps/SbuSquares) | `accent-squares` | Block Blast! (game, without its ads) | [App Store](https://apps.apple.com/app/id6838484975) |
 | [Sbu Meds](Apps/SbuMeds) | `accent-meds` | Medisafe | In development |
 | [Sbu Remote](Apps/SbuRemote) | `accent-remote` | TV Remote - Universal Control | In development |
 | [Sbu Prompter](Apps/SbuPrompter) | `accent-prompter` | Moody Teleprompter (Mac + iPhone remote) | 1.0.1, [Download .dmg](https://github.com/sbudotdev/apps/releases/download/prompter-1.0.1/SbuPrompter-1.0.1.dmg) |
