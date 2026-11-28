@@ -77,7 +77,7 @@ Un'app nuova a settimana ([SBU-275](/SBU/issues/SBU-275)). **Ogni invio va appro
 - **CI spenta**: il workflow `CI` è disattivato dal 23/11 sera (`gh workflow disable CI`), su richiesta di Matteo. Per riaccenderlo: `gh workflow enable CI -R sbudotdev/apps`. Finché è spenta, prima di ogni merge si lanciano i test in locale.
 - **Ultimo stato della CI su `main`**: rossa su SbuHabits per i timeout dell'audit di accessibilità («Audit failed to complete in time»). [apps#96](https://github.com/sbudotdev/apps/pull/96) aggiunge il riprova per Habits, Moon e Speed (come #92 per Noise), unita ma mai girata su `main`. Restano due test di Moon che non sono timeout: `testToolScreenShowsTheFigureAndPassesTheAccessibilityAudit` e `testPhaseAlertsInSettings` ([SBU-279](/SBU/issues/SBU-279)).
 - **Simulatori di questo Mac**: reinstallati da zero il 23/11 (iOS 27.0, iOS 27.1, watchOS 27.0). iOS 27.1 supporta solo «iPhone Duo»: «Incompatible device» su iPhone 17 con 27.1 è normale. I test (`run_tests(devices: ["iPhone 17"])`) girano su iOS 27.0.
-- **Numeri di build**: `CURRENT_PROJECT_VERSION` in `project.yml` è l'ultima build caricata per Chats, Fuel, Habits, Inventory, Level, Moon, Noise, Speed, Squares. Prompter (`fastlane upload`, [apps#88](https://github.com/sbudotdev/apps/pull/88)) e le app su `fastlane beta` (Clean, Find, Scanner, Subscriptions) prendono il numero da TestFlight e il valore locale non conta: per Prompter la prossima build è la 8.
+- **Numeri di build**: `CURRENT_PROJECT_VERSION` in `project.yml` è l'ultima build caricata per Chats, Fuel, Habits, Inventory, Level, Moon, Noise, Speed, Squares. Prompter (`fastlane upload`, [apps#88](https://github.com/sbudotdev/apps/pull/88)) e le app su `fastlane beta` (Clean, Find, Scanner, Subscriptions) prendono il numero dall'ultima build su App Store Connect e il valore locale non conta: per Prompter la prossima build è la 8.
 - **PR aperte**: [apps#102](https://github.com/sbudotdev/apps/pull/102) (telecomando di Prompter, bozza, [SBU-424](/SBU/issues/SBU-424)), da cui viene la build 7 in revisione. Il 23/11 sera sono state unite [apps#88](https://github.com/sbudotdev/apps/pull/88) (Prompter verso l'App Store: `fastlane upload`, screenshot, note per la review; 88 test Mac e 26 iOS verdi in locale) e [apps#93](https://github.com/sbudotdev/apps/pull/93) (piano di crescita Instagram, QA in [SBU-406](/SBU/issues/SBU-406); il reel di Seasons che contiene è annullato).
 
 ## 6. Gli altri due rami
@@ -95,7 +95,7 @@ Un'app nuova a settimana ([SBU-275](/SBU/issues/SBU-275)). **Ogni invio va appro
 ## 8. Cosa serve da te (Matteo)
 
 1. Il 25/11 alle 9:00: i post di lancio di Sbu Commerce.
-2. Provare Prompter da TestFlight (l'invito è sulla tua email). Squares è in vendita dal 28/11: manca il tuo ok al post di lancio, bozza in `marketing/squares/lancio.md`.
+2. Squares è in vendita dal 28/11: manca il tuo ok al post di lancio, bozza in `marketing/squares/lancio.md`. Prompter si prova dall'invito arrivato sulla tua email.
 3. La telefonata con App Review per Speed ([SBU-263](/SBU/issues/SBU-263)).
 4. L'ok a ogni invio del calendario, uno alla volta.
 5. Il token nuovo `ntfy_token` nei Secrets di Paperclip: finché manca, gli agenti non mandano notifiche (401).
