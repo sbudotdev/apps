@@ -163,7 +163,7 @@ Fonte della coda: [SBU-324](/SBU/issues/SBU-324), che legge gli stati su App Sto
 | 23/11 | Chats 1.0 (5) | build 5 agganciata (SBU-324), invio il 23/11 | kit completo in `chats/lancio.md`: Instagram, Bluesky, Reddit, Show HN (a gennaio), PR open-source-ios-apps, AlternativeTo | 5 framed IT/EN, worktree SBU-304 | demo da simulatore del 18/11 (`~/Desktop/sbu-video/SbuChats.mp4`, 25 s), da ricontrollare sull'interfaccia di oggi | approvazione di Apple; settimana dello Show HN a gennaio |
 | 7/12 | Fuel 1.0 (5) | build 5 agganciata | nessuno: solo la descrizione dello Store | 5 framed IT/EN, worktree SBU-304 | nessuno | kit `fuel/lancio.md` |
 | 26/11, uscita 28/11 | Squares 1.0 (2), primo gioco | `READY_FOR_SALE` dal 28/11, Apple ID 6838484975 | bozza IT/EN in `squares/lancio.md` (G1, G3), da approvare | 2 sullo Store (lookup del 28/11) | demo da simulatore del 18/11 (`SbuSquares.mp4`, 17 s), da ricontrollare sull'interfaccia di oggi | ok di Matteo al post; video di gameplay G3 |
-| 27/11 | Prompter (Mac + iPhone) | 1.0 (7) macOS e iOS, `WAITING_FOR_REVIEW` | solo `prompter/hooks.md` | nessuno | nessuno | build, screenshot, kit |
+| 27/11 | Prompter (Mac + iPhone) | 1.0 (7) macOS e iOS, `WAITING_FOR_REVIEW` | solo `prompter/hooks.md` | nessuno | nessuno | esito di App Review, kit |
 | 14/12 | Inventory 1.0 (4) | build 4 (QA SBU-305) | nessuno | 5 framed IT/EN, worktree SBU-304 | nessuno | kit `inventory/lancio.md` |
 | dopo la telefonata | Speed 1.1, Habits | REJECTED | nessuno | — | Speed: demo del 18/11 | la telefonata con Apple ([SBU-263](/SBU/issues/SBU-263)) |
 
@@ -203,7 +203,7 @@ Cosa si riusa:
 - **Il sito Astro** ospita la vetrina `/games` (niente versione web dei giochi, decisione 18/10).
 - **I profili social** presi in §9 #2 servono anche per i video di gameplay.
 Mancano: un motore di gioco (non serve: SwiftUI `Canvas` + `TimelineView` bastano per una griglia 8×8), una persona che faccia playtest (Matteo + 3 amici), la verifica `originality-check` per un genere saturo.
-Punteggio: invariato (51/85) finché Squares non esce. Squares è uscita il 28/11: da qui si misurano download e retention al giorno 7 (ASC Analytics). I giochi aprono la voce 14 (Lanci) e 4 (ASO) su un pubblico nuovo, ma per ora non c'è niente da misurare.
+Punteggio: invariato (51/85) finché Squares non esce. Squares è uscita il 28/11: da qui si misurano download e retention al giorno 7 (ASC Analytics). I giochi aprono la voce 14 (Lanci) e 4 (ASO) su un pubblico nuovo.
 
 ### Software / Sbu Commerce
 **v0.1.0 pubblica dal 23/11** ([SBU-362](/SBU/issues/SBU-362)): repo https://github.com/sbudotdev/commerce (MIT, un solo commit con il tag), release https://github.com/sbudotdev/commerce/releases/tag/v0.1.0, CI verde sul commit pubblico (run 45165376540). La repo di lavoro resta privata, `commerce-dev`.
@@ -645,7 +645,7 @@ Settimane 10–11 cadono a Natale: niente lanci, solo ritmo fisso e articolo di 
 | G2 | **Squares su main** (una partita senza fine come l'originale, record nel cartiglio), installato sul tuo iPhone; playtest con 3 persone | 3–5 | C → M | Act | **Gioco fatto**; playtest con altre persone da fare |
 | G3 | Prova completa, screenshot Store, record ASC, TestFlight | 1–7 | C → M review | — | **Fatto**: build 2 inviata il 26/11, in vendita dal 28/11 |
 | G4 | `originality-check` + `release-review` + `appstore-review`, metadati e screenshot (§4 G1) | 7 | C → M | Acq | Punteggio di originalità ok |
-| G5 | **Invio ad Apple** (in aggiunta al submit settimanale delle app) | 8 (circa 10 dic) | M | — | In review |
+| G5 | **Invio ad Apple** (in aggiunta al submit settimanale delle app) | 8 (circa 10 dic) | M | — | **Fatto**: inviata il 26/11, in vendita dal 28/11 |
 | G6 | All'approvazione: `sbu.dev/games` (vetrina) + pagina alternativa, video gameplay, r/iosgaming + r/AppHookup, mail TouchArcade/Pocket Gamer | 9–10 | C → M | Acq | Online |
 | G7 | Secondo gioco: scelta (§10) e prototipo iOS | 11–12 | C → M | — | Prototipo giocabile su TestFlight interno |
 
