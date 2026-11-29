@@ -17,19 +17,21 @@ Avvertenza: le schermate interne non sono visibili dai dati pubblici. Il flusso 
 
 | | Splash (leader IT) | Imposter Game - Party Edition (leader US della nicchia) |
 |---|---|---|
-| id | **6744290388** (stesso id IT e US) | **6745120053** (IT: "Trova l'Imposter") |
+| id | **6744290388** (stesso id IT e US) | **6745120053** (IT: "Trova l'Impostore - Party") |
 | Sviluppatore | Cranberry Apps GmbH, Berlino | Sven Vucak (Vucak IT Solutions) |
-| Nome IT / US | Splash: Gioco Impostore / Splash - Impostor Game | Trova l'Imposter / Imposter Game - Party Edition |
+| Nome IT / US | Splash: Gioco Impostore / Splash - Impostor Game | Trova l'Impostore - Party / Imposter Game - Party Edition |
 | Prezzo | Gratis | Gratis |
 | Modello | abbonamento **Splash Plus** (settimanale citato in descrizione, anche annuale secondo le recensioni) + pubblicità | **Premium Access**: $2.99 e $9.99 (le recensioni parlano di "$10 lifetime pass"), nessuna pubblicità |
 | IAP IT (29/11) | 2,99 (x2) / 4,99 / 6,99 (x4) / 19,99 / 29,99 (x2) € | 2,99 / 3,99 / 8,99 / 12,99 € |
 | IAP US (29/11) | $3.99 / $5.99 (x2) / $17.99 / $24.99 (x2) e altri | $2.99 / $3.99 / $9.99 / $12.99 |
 | Valutazioni IT (29/11) | 4,45 su **30.926** (15/10: 30.207) | 4,72 su 750 (15/10: 732) |
-| Valutazioni US (29/11) | 4,69 su 22.576 (15/10: 21.818) | 4,83 su **100.375** (15/10: 93.203) |
+| Valutazioni US (29/11) | 4,69 su 22.576 (15/10: 21.818) | 4,83 su **100.922** (15/10: 93.203) |
 | Età | 12+ | **12+** (15/10: 4+) |
 | iOS minimo | 16.6 | 15.0 (15/10: 12.0) |
 | Versione | **3.0.3** (23/11) | **5.0.0** (25/11, online) |
 | Lingue | 10 (IT inclusa) | 35 (IT inclusa) |
+
+Valutazioni US di Party Edition: la lookup di `Tools/discover.py`, fatta per prima il 29/11, dava 100.375; la scansione della nicchia, fatta dopo con la Search API, 100.922. Non sono due fonti in disaccordo: Apple aggiorna `userRatingCount` durante il giorno, e la sera del 29/11 lookup e Search API danno tutte e due 100.922, il numero usato qui.
 
 Altri nella nicchia (ricerca "impostore" IT / "imposter game" US, numeri del 29/11): Imposter Who? (Sokak, 33.094 US / 1.174 IT), Fakeit (smak apps, 28.647 US / 567 IT), Spia: Gioco dell'Impostore (Kavtorov, 10.149 US / 1.071 IT), Impostore - Gioco della Spia (Cosmicode, 7.436 US / 2.467 IT), Undercover® (Nahnu FZC, 3.270 US / 2.317 IT), Imposter AI - Timer Party Game, Imposter & Party Games - BAM!. Nicchia nata nel 2025 da un trend TikTok e già **satura di cloni** (almeno 8 app con quasi lo stesso nome).
 
@@ -157,7 +159,7 @@ Tutto il gioco è locale: un telefono passato di mano. Nessun permesso, nessun e
 | Impostor: gioco di gruppo | 6816237874 | 0 / – | 7/10/2026, 8/10/2026 | 1 | «senza pubblicità e senza account» |
 | Imposter Game: Spy & Liar | 6791765694 | – / 0 | 29/7/2026, 24/9/2026 | 1 | 300 parole in 10 categorie, offline, senza account né pubblicità |
 
-- La più valutata ha **8 valutazioni**. Splash ne ha 30.926 in Italia, Party Edition 100.375 negli USA.
+- La più valutata ha **8 valutazioni**. Splash ne ha 30.926 in Italia, Party Edition 100.922 negli USA.
 - Tutte hanno **una lingua sola** tranne una, quasi tutte sono ferme da mesi, la più ricca dichiara 300 parole.
 - Le 12 app con almeno 1.000 valutazioni hanno **tutte** acquisti in-app; 9 di queste dichiarano anche dati usati per tracciarti.
 
@@ -221,7 +223,7 @@ Il rischio è la 4.3 per categoria satura (114 app, sezione 0). Le differenze de
 
 1. **Tutto gratis, niente da sbloccare.** Nessun acquisto in-app, nessun abbonamento, nessuna pubblicità, nessun account. Delle 12 app della nicchia con almeno 1.000 valutazioni, nessuna è così.
 2. **Mazzi scritti a mano in italiano e in inglese, con un indizio per ogni parola.** 1.200 parole per lingua, non tradotte, e categorie personalizzate gratis.
-3. **Le parole non tornano** finché il mazzo della categoria non è finito (mazzo mescolato e salvato). È la seconda lamentela di Party Edition («same words keep popping up»).
+3. **Le parole non tornano** finché il mazzo della categoria non è finito (mazzo mescolato e salvato). Lo chiede una recensione di Party Edition: «the same words just keep popping up» (3 menzioni in `pains` della spec).
 4. **Sorteggio equo e dichiarato.** Chi ha appena fatto l'impostore ha meno probabilità di rifarlo subito, senza mai diventare prevedibile; chi parla per primo è estratto a caso e l'app lo dice. Risponde a «picks the same person too many times», «player 3 was always imposter», «fa iniziare l'impostore il 90% delle volte».
 5. **Giocatori facili da gestire:** aggiungi, togli con uno scorrimento, riordina trascinando, gruppi salvati; il minimo di 3 è spiegato sullo schermo. Risponde a «how do you delete the players name?».
 6. **Una cosa sola, offline.** Solo l'Impostore (parola o domanda), niente altri giochi da festa, niente lobby online: funziona in aereo e non chiede la rete.
@@ -244,6 +246,6 @@ Regole: «Sbu …», mai «Impostor» come nome principale, niente marchi altrui
 
 **Raccomandazione: Sbu Intruso.** Sottotitolo IT «Il gioco dell'impostore, gratis»; EN «Impostor word party game». Nessuna delle 114 app della nicchia si chiama così, e non somiglia a «Imposter Game», che è il nome di decine di cloni.
 
-**Accento proposto:** `accent-intruso`, light `#934496`, dark `#e18de4` (OKLCH L 0.52 / 0.76, C 0.15, tinta 326: la famiglia di tutti gli accenti). È il buco più largo tra le tinte esistenti (Chats 318, Clean 334); è un magenta che non usa nessun'altra app. Va in un ticket a parte, perché i token toccano tutte le app e il sito: lì `Tools/sync_tokens.py` verifica il contrasto WCAG e si sceglie l'`accent-on-ink`. Alternativa se il magenta stona: verde, tinta 137 (`#307c1b`), tra Inventory 130 e Habits 145.
+**Accento proposto:** `accent-intruso`, light `#714073`, dark `#bf88c0`: un prugna scuro, OKLCH L 0.45 / 0.70, C 0.10, tinta 326. Esce di proposito dalla famiglia L 0.52 / 0.76: dentro la famiglia nessun colore arriva a ΔE 5 da tutti i 40 accenti (il massimo è 4,3, contro Clean), quindi l'Intruso si distingue anche per luminosità (più scuro) e croma (meno saturo di Chats e Clean, che sono a C 0.15). Distanza ΔE OKLab (×100), light / dark: Cycle 8,0 / 7,2 (la più vicina), Moon 8,3 / 7,5, Knit 8,7 / 7,7, Chats 8,8 / 7,9, Clean 8,8 / 8,0, Fuel 9,4 / 8,8; tutti gli altri accenti sono più lontani. Contrasto: 7,22:1 su `paper` light, 6,99:1 su `paper` dark (serve 4,5); `on-accent` 7,83:1 in light e 7,10:1 in dark. Va in un ticket a parte, perché i token toccano tutte le app e il sito: lì `Tools/sync_tokens.py` ricontrolla il WCAG e si sceglie l'`accent-on-ink`. Alternativa: verde petrolio `#026359` / `#61afa2` (L 0.45 / 0.70, C 0.08, tinta 182), più vicino Find a 8,4 / 7,3, contrasto 6,61:1 e 7,61:1.
 
 **Icona:** lo strumento vero è il **foglietto piegato** del gioco su carta: tre foglietti incisi in inchiostro, uno girato, e il punto fermo quadrato nell'accento in basso a destra. Variante Inversa come sempre.

@@ -22,7 +22,7 @@
       "price_model": "free, Premium Access 2,99-12,99 € unlocks categories and decks; no ads",
       "version": "5.0.0",
       "rating": 4.83,
-      "rating_count": 100375,
+      "rating_count": 100922,
       "rating_country": "us",
       "rating_count_it": 750
     }
@@ -75,7 +75,7 @@
       "name": "No repeated words",
       "description": "Each category keeps a shuffled deck persisted on device; a word comes back only after the whole deck has been played.",
       "priority": "P0",
-      "reason": "'Same words keep popping up', 'way too many repeats', 'not enough words' (4 reviews).",
+      "reason": "'the same words just keep popping up', 'WAY TOO MANY REPEATS' (3 mentions, see pains).",
       "source": "original"
     },
     {
@@ -536,9 +536,9 @@
   ],
   "accent": {
     "token": "accent-intruso",
-    "light": "#934496",
-    "dark": "#e18de4",
-    "oklch": "L 0.52/0.76, C 0.15, h 326",
+    "light": "#714073",
+    "dark": "#bf88c0",
+    "oklch": "L 0.45/0.70, C 0.10, h 326; min ΔE OKLab 7.2 (Cycle dark) from the 40 accents",
     "note": "separate token ticket; sync_tokens.py checks WCAG and on-ink"
   },
   "estimate_days": 5,
