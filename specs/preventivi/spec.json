@@ -119,7 +119,7 @@
     },
     {
       "name": "Sample data",
-      "description": "'Prova con un preventivo di esempio' in the empty state, removable in one tap from Settings.",
+      "description": "'Aggiungi un preventivo di esempio' in Impostazioni (the empty state keeps one native button), removable in one tap; review notes point to it.",
       "priority": "P0",
       "reason": "App Review 2.1 and the first-run rule.",
       "source": "original"
@@ -163,7 +163,7 @@
   "screens": [
     {
       "name": "Preventivi (home)",
-      "purpose": "Tool screen on paper. SbuScreenTitle 'Preventivi' with cartiglio 'SBU · PREVENTIVI · <data>'. One SbuFigure: total of quotes waiting for an answer (Inviata, not expired), with the .set full stop when at least one is waiting, waiting stop otherwise; caption in inkMuted ('3 in attesa'). Then SbuListCard rows by month.",
+      "purpose": "Tool screen on paper. SbuScreenTitle 'Preventivi' with cartiglio 'SBU · PREVENTIVI · <data>'. One SbuFigure: total of quotes waiting for an answer (Inviata, not expired), with the .set full stop when at least one quote is waiting for an answer, waiting stop when there are none (CLAUDE.md: waiting = nothing to count); .set because the figure is a settled count of money on the table, not a process the app is running; caption in inkMuted ('3 in attesa'). Then SbuListCard rows by month.",
       "elements": [
         "SbuFigure total in attesa",
         "search field",
@@ -171,12 +171,12 @@
         "quote rows (client, number, date, total, status word + SbuRowMark)",
         "Nuovo preventivo (filled ink button)",
         "toolbar: Clienti, Catalogo, Impostazioni sheet (ADR-0001, no tab bar)",
-        "SbuEmpty: '0' + 'Scrivi il tuo primo preventivo.' + Nuovo preventivo, secondary 'Prova con un esempio'"
+        "SbuEmpty: '0' + waiting stop + 'Scrivi il tuo primo preventivo.' + one native button, Nuovo preventivo; the sample quote lives in Impostazioni ('Aggiungi un preventivo di esempio') and in the review notes"
       ]
     },
     {
       "name": "Preventivo (editor)",
-      "purpose": "Native Form. The figure here is the quote total (VAT included) at the top on paper; everything else secondary.",
+      "purpose": "Native Form. The quote total (VAT included) as SbuFigure with the full stop absent (the only .set stays on the home), on paper above the Form; no grid under Form rows.",
       "elements": [
         "SbuFigure grand total",
         "number, issue date, valid until",
@@ -252,7 +252,7 @@
     {
       "name": "First run",
       "steps": [
-        "Empty home: '0', waiting stop, 'Scrivi il tuo primo preventivo.'",
+        "Empty home: '0', waiting stop, 'Scrivi il tuo primo preventivo.', one button Nuovo preventivo",
         "Nuovo preventivo opens the editor; no business-data wall first",
         "After the first line, a quiet row 'Aggiungi i dati della tua attività' (logo, firma)",
         "Anteprima shows the PDF with whatever is there"
@@ -718,7 +718,7 @@
     },
     {
       "question": "Accent",
-      "default": "accent-quote #2d7d12 (hue 105, 4.78:1 on paper), in a separate token ticket.",
+      "default": "accent-quote #89518b light / #d698d7 dark (OKLCH L 0.52/0.76, C 0.11, hue 326; farthest point in the OKLab a/b plane from all 40 accents, 0.044 from Clean, Moon and Chats vs a palette median nearest-neighbour of 0.027; 5.36:1 on paper), in a separate token ticket. Replaces #2d7d12, computed in HSL and too close to Habits (QA SBU-512).",
       "owner": "Matteo"
     },
     {

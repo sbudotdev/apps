@@ -8,7 +8,7 @@ Ticket SBU-509, 29/11/2026. Spec: `specs/preventivi/spec.json`. Solo dati pubbli
 
 ## Prezzi dell'originale (scheda IT, 29/11)
 
-Basic 6,99 €/mese o 59,99 €/anno · Standard 14,99 €/mese o 99,99 €/anno · Premium 29,99 €/mese o 229,99 €/anno. L'app si scarica gratis, ma il piano gratuito ha un limite di documenti. Privacy: «Dati collegati a te» (utilizzo, analisi, ID utente, anche per il marketing dello sviluppatore) e «Dati non collegati a te» (nome, email, indirizzo fisico, per il marketing).
+Basic 6,99 €/mese o 59,99 €/anno · Standard 14,99 €/mese o 99,99 €/anno · Premium 29,99 €/mese o 229,99 €/anno. L'app si scarica gratis, ma il piano gratuito ha un limite di documenti. Privacy: **«Dati utilizzati per monitorarti»** (identificativi), poi «Dati collegati a te» (utilizzo, analisi, ID utente, anche per il marketing dello sviluppatore) e «Dati non collegati a te» (nome, email, indirizzo fisico, per il marketing).
 
 ## Cosa fa l'originale (scheda e 7 screenshot)
 
@@ -59,22 +59,22 @@ Ho usato la ricerca dello Store IT (`preventivi`, `preventivo`, `preventivi arti
 | App (id) | Valutazioni IT | Modello | Privacy |
 |---|---|---|---|
 | Fatture in Cloud (1442088141) | 13.807 | servizio cloud con accesso, niente IAP nell'app | dati collegati a te |
-| Billdu (527885754) | 1.533 | IAP 7,99-27,99 €/mese, 119,99 €/anno | — |
-| **Super Preventivi (1608148531)** | **1.368** | IAP 6,99-29,99 €/mese, 59,99-229,99 €/anno | collegati a te, marketing |
-| Invoice Simple (694831622) | 882 | IAP 11,99-19,99 €/mese | — |
-| Invoice2go (540236748) | 462 | IAP | — |
-| Bookipi (1419627421) | 206 | IAP 14,99 €/mese, 149,99 €/anno; 3 documenti gratis | — |
-| Invoice Fly (1606911248) | 196 | IAP 8,99 €/settimana | — |
-| Fattura e preventivo, SpeedSolutions (875169014) | 191 | IAP 5,99-16,90 €/mese | — |
-| Preventivi facili (1613196709) | 168 | IAP 5,99 €/settimana, 9,99 €/mese, 69,99 €/anno | — |
-| Zoho Invoice (413017364) | 72 | IAP, account Zoho | — |
-| Stym (6749853242) | 61 | IAP 9,99 €/mese, 69,99 €/anno | — |
+| Billdu (527885754) | 1.533 | IAP 7,99-27,99 €/mese, 119,99 €/anno | **ti monitora** (contatti), collegati a te |
+| **Super Preventivi (1608148531)** | **1.368** | IAP 6,99-29,99 €/mese, 59,99-229,99 €/anno | **ti monitora** (identificativi), collegati a te, marketing |
+| Invoice Simple (694831622) | 882 | IAP 11,99-19,99 €/mese | **ti monitora** (identificativi), collegati a te |
+| Invoice2go (540236748) | 462 | IAP | collegati a te |
+| Bookipi (1419627421) | 206 | IAP 14,99 €/mese, 149,99 €/anno; 3 documenti gratis | **ti monitora** (contatti, identificativi), collegati a te |
+| Invoice Fly (1606911248) | 196 | IAP 8,99 €/settimana | **ti monitora** (identificativi) |
+| Fattura e preventivo, SpeedSolutions (875169014) | 191 | IAP 5,99-16,90 €/mese | dati non raccolti |
+| Preventivi facili (1613196709) | 168 | IAP 5,99 €/settimana, 9,99 €/mese, 69,99 €/anno | collegati a te |
+| Zoho Invoice (413017364) | 72 | IAP, account Zoho | collegati a te |
+| Stym (6749853242) | 61 | IAP 9,99 €/mese, 69,99 €/anno | dati non raccolti |
 | Ernesto (1130447324) | 75 | niente IAP, ma è un marketplace di professionisti, non uno strumento | collegati a te, posizione |
 | BillWiz (1571296372) | 12 | **a pagamento, 3,99 €**, sincronizzazione | collegati a te |
 | Edy, Preventivi Edili (6817002912) | **7** | niente IAP | non collegati a te |
 | Quotly (6756433966) | 4 | niente IAP | collegati a te, analisi |
 
-Tutte le app generaliste con un pubblico vero (da 61 a 13.807 valutazioni) vendono un abbonamento o chiedono un account cloud. La più vicina a «pulita» è Edy: niente acquisti in-app, dati non collegati all'utente, ma ha **7 valutazioni** ed è solo per l'edilizia (prezzari regionali). Non esiste un'app di preventivi gratis, senza account e senza abbonamento, con più di 7 valutazioni in Italia. Nessuna delle 21 schede lette mostra «Dati usati per tracciarti».
+Tutte le app generaliste con un pubblico vero (da 61 a 13.807 valutazioni) vendono un abbonamento o chiedono un account cloud. La più vicina a «pulita» è Edy: niente acquisti in-app, dati non collegati all'utente, ma ha **7 valutazioni** ed è solo per l'edilizia (prezzari regionali). Non esiste un'app di preventivi gratis, senza account e senza abbonamento, con più di 7 valutazioni in Italia. Sullo Store IT la voce del tracciamento si chiama «Dati utilizzati per monitorarti». Ce l'hanno 6 delle 21 schede lette: l'originale, Invoice Simple, Invoice Fly, Bookipi, Billdu e Fattura Elettronica Preventivi (6462679827). Le app più scaricate della nicchia, oltre all'abbonamento, ti tracciano. (Corretto dopo il QA in SBU-512: la prima versione cercava l'etichetta sbagliata.)
 
 ## Nome e accento
 
@@ -86,7 +86,11 @@ Tutte le app generaliste con un pubblico vero (da 61 a 13.807 valutazioni) vendo
 
 **Raccomandazione: Sbu Quote.** Nome sull'App Store IT «Sbu Quote: preventivi in PDF», sottotitolo «Clienti, voci, IVA, firma». In EN «Sbu Quote: estimates in PDF». La parola cercata in Italia sta nel nome della scheda e tiene il peso ASO, mentre il nome dell'app resta corto come le altre Sbu. Da verificare su App Store Connect al momento di creare l'app: il nome deve essere libero.
 
-**Accento:** l'unico spazio libero tra le tinte degli accenti è tra Inventory (82°) e Habits (129°): 47°, il più largo. Candidato `accent-quote` **#2d7d12**, verde «carta copiativa» a 105°, contrasto 4,78:1 su `paper` (#f6f6f2), sopra la soglia di 4,5:1. Il valore `dark` e `accent-on-ink` li calcola `sync_tokens.py` quando l'app entra; il controllo WCAG lo fa lo script. È una modifica ai token: va in un ticket a parte e Matteo lo deve sapere.
+**Accento:** gli accenti sono una famiglia OKLCH (L 0,52 light e 0,76 dark, C ≤ 0,15), quindi lo spazio libero si cerca in OKLCH, non in HSL. Ho cercato il punto, su L 0,52, più lontano da tutti i 40 accenti di `tokens.json` (distanza nel piano a/b di OKLab), tra quelli che restano nel gamut sRGB sia light sia dark. Il risultato è **tinta 326°, C 0,11**:
+- `accent-quote` **#89518b** (light), malva «timbro a inchiostro»: contrasto 5,36:1 su `paper` (#f6f6f2);
+- `dark` **#d698d7** (L 0,76).
+
+I vicini più prossimi sono Clean, Moon e Chats, a 0,044. Nella palette di oggi la distanza mediana dal vicino più prossimo è 0,027: questo accento è più staccato della media. Anche il buco di tinta più largo, 15,8° tra Chats (318°) e Clean (334°), porta a 326°. Il buco Tags-Authenticator non c'è, perché Subscriptions sta a 250°. `accent-on-ink` e il controllo WCAG li fa `sync_tokens.py`. È una modifica ai token: va in un ticket a parte e Matteo lo deve sapere. (Corretto dopo il QA in SBU-512: la prima proposta, #2d7d12, era calcolata in HSL e in OKLCH cadeva su Habits.)
 
 ## Stima: **6-8 giorni** (confermo la tua forbice, ma parto da 6, non da 5)
 
