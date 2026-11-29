@@ -58,11 +58,13 @@ Ogni app è su `main`, tranne ZTL. "Prossimo passo" è l'unica cosa che sblocca 
 
 ### Pianificate, non iniziate
 
-Cycle, Cast, Image, Gif, Tags, Knit, Chores, Reader, Exposure.
+Cycle, Knit, Cast, Image, Gif, Tags, Chores, Reader.
+
+**Preventivi**: spec approvata, codice quando la coda si accorcia ([SBU-500](/SBU/issues/SBU-500), approvato in [SBU-504](/SBU/issues/SBU-504)).
 
 ## 4. Calendario degli invii
 
-Un'app nuova a settimana ([SBU-275](/SBU/issues/SBU-275)). **Ogni invio va approvato a parte.** Aggiornato il 28/11 dal Lead ([SBU-490](/SBU/issues/SBU-490)): Squares è uscita prima e Prompter è già in revisione, quindi il 7/12 va a Sbu Fuel e Sbu Inventory sale al 14/12.
+Un'app nuova a settimana ([SBU-275](/SBU/issues/SBU-275)). **Ogni invio va approvato a parte.** Aggiornato il 28/11 dal Lead ([SBU-490](/SBU/issues/SBU-490)): Squares è uscita prima e Prompter è già in revisione, quindi il 7/12 va a Sbu Fuel e Sbu Inventory sale al 14/12. Dopo Inventory l'ordine viene dalla ricerca del 29/11 ([SBU-500](/SBU/issues/SBU-500)), approvato da Matteo in [SBU-504](/SBU/issues/SBU-504). Remote resta fuori calendario finché non c'è il permesso multicast.
 
 | Settimana | App |
 |---|---|
@@ -70,7 +72,12 @@ Un'app nuova a settimana ([SBU-275](/SBU/issues/SBU-275)). **Ogni invio va appro
 | 30/11 | Sbu Prompter (inviata in anticipo il 27/11, in revisione) |
 | 7/12 | Sbu Fuel |
 | 14/12 | Sbu Inventory |
-| poi | Shrink, Grid, Tidy, Libretto, Meds |
+| 21/12 | Sbu Grid |
+| 28/12 | Sbu Libretto |
+| 4/1 | Sbu Meds |
+| 11/1 | Sbu Tidy |
+| 18/1 | Sbu Shrink |
+| quando arriva il permesso multicast | Sbu Remote |
 
 ## 5. Repo, CI e strumenti
 
@@ -82,7 +89,7 @@ Un'app nuova a settimana ([SBU-275](/SBU/issues/SBU-275)). **Ogni invio va appro
 
 ## 6. Gli altri due rami
 
-- **Giochi**: ADR-0015. Squares 1.0 (build 2) in vendita dal 28/11, gratis: [App Store](https://apps.apple.com/it/app/sbu-squares/id6838484975). Uno al mese dopo Squares: Tiles, Sudoku, Arrows, Sort, Solitaire, Words.
+- **Giochi**: ADR-0015. Squares 1.0 (build 2) in vendita dal 28/11, gratis: [App Store](https://apps.apple.com/it/app/sbu-squares/id6838484975). Uno al mese dopo Squares: Tiles, Sudoku, «canta al contrario», Impostore, Arrows, Sort, Solitaire, Words (nomi dei due nuovi provvisori, [SBU-500](/SBU/issues/SBU-500)). Prima «canta al contrario», perché è una moda e può passare.
 - **Software**: ADR-0016. **Sbu Commerce v0.1.0** pubblicata il 23/11 in [sbudotdev/commerce](https://github.com/sbudotdev/commerce) (MIT, CI verde): catalogo, ricerca, carrello anonimo e storefront di riferimento con `docker compose`. Il lavoro continua nella privata `commerce-dev` ([SBU-358](/SBU/issues/SBU-358)). Sul sito `/software/commerce` dice ancora «In costruzione»: la correzione è [site#16](https://github.com/sbudotdev/site/pull/16).
 
 ## 7. Marketing
@@ -104,7 +111,7 @@ Un'app nuova a settimana ([SBU-275](/SBU/issues/SBU-275)). **Ogni invio va appro
 
 ## 9. Cosa NON fare adesso
 
-- Nessuna app nuova (Cycle e le pianificate restano ferme) finché la coda "pronte su ASC" non si svuota.
+- Nessuna app nuova (Cycle e le pianificate restano ferme) finché la coda "pronte su ASC" non si svuota. Eccezione approvata il 29/11 ([SBU-504](/SBU/issues/SBU-504)): le tre spec (Preventivi, «canta al contrario», Impostore) e la funzione «espelli l'acqua» in Sbu Noise, che come aggiornamento non occupa lo slot.
 - Un invio a settimana: la regola tiene lontano il 4.3.
 - Niente merge senza test locali verdi finché la CI è spenta.
 
