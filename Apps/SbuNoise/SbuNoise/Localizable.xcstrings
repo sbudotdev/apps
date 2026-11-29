@@ -1870,6 +1870,86 @@
           }
         }
       }
+    },
+    "Espelli l'acqua" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eject water"
+          }
+        }
+      }
+    },
+    "Sbu · Rumore · Acqua" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sbu · Noise · Water"
+          }
+        }
+      }
+    },
+    "secondi di tono a 165 Hz" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "seconds of tone at 165 Hz"
+          }
+        }
+      }
+    },
+    "secondi alla fine del tono" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "seconds until the tone ends"
+          }
+        }
+      }
+    },
+    "Finito" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finished"
+          }
+        }
+      }
+    },
+    "Avvia" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start"
+          }
+        }
+      }
+    },
+    "Metti l'iPhone con l'altoparlante verso il basso e alza il volume. Il tono aiuta a spingere fuori l'acqua dalla griglia dell'altoparlante; non asciuga il telefono." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lay iPhone with the speaker facing down and turn the volume up. The tone helps push water out of the speaker grille; it does not dry the phone."
+          }
+        }
+      }
+    },
+    "Scollega le cuffie: il tono deve uscire dall'altoparlante." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disconnect your headphones: the tone has to come out of the speaker."
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
