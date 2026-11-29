@@ -1,0 +1,552 @@
+{
+  "name": "Sbu Intruso (provisional, name to be approved by Matteo)",
+  "slug": "impostore",
+  "in_repo": null,
+  "branch": "Giochi (ADR-0015)",
+  "replaces": [
+    {
+      "name": "Splash: Gioco Impostore / Splash - Impostor Game",
+      "app_store_id": "6744290388",
+      "role": "originale",
+      "price_model": "free download, Splash Plus auto-renewing subscription (weekly offered at launch with free trial) plus ads",
+      "version": "3.0.3",
+      "rating": 4.45,
+      "rating_count": 30926,
+      "rating_country": "it",
+      "rating_count_us": 22576
+    },
+    {
+      "name": "Trova l'Impostore - Party / Imposter Game - Party Edition",
+      "app_store_id": "6745120053",
+      "role": "riferimento per la Cosa sola (fa solo l'Impostore)",
+      "price_model": "free, Premium Access 2,99-12,99 € unlocks categories and decks; no ads",
+      "version": "5.0.0",
+      "rating": 4.83,
+      "rating_count": 100375,
+      "rating_country": "us",
+      "rating_count_it": 750
+    }
+  ],
+  "one_thing": "Sbu Intruso deals one secret word to everyone but one player, on one iPhone passed around the table, and closes the round with the reveal.",
+  "features": [
+    {
+      "name": "Players and saved groups",
+      "description": "3 to 20 named players; add, delete with swipe, reorder by drag; save a group with its settings and pick it next time. The 3-player minimum is explained on screen.",
+      "priority": "P0",
+      "reason": "Core setup; reviews of the reference app are confused about adding, deleting and reordering names (3 reviews) and about the minimum player count (4 reviews).",
+      "source": "original"
+    },
+    {
+      "name": "Word mode",
+      "description": "Everyone sees the same secret word from the chosen categories; the impostor(s) see only that they are the impostor, plus the hint if enabled.",
+      "priority": "P0",
+      "reason": "The game.",
+      "source": "original"
+    },
+    {
+      "name": "Question mode",
+      "description": "Everyone answers the same question; the impostor gets a different question whose answer has the same type (a number, a place, a name). Answers are said aloud, then the group votes.",
+      "priority": "P0",
+      "reason": "The reference app's second mode; 'two different games' in 4-5 star reviews.",
+      "source": "original"
+    },
+    {
+      "name": "Hand-written hint for the impostor",
+      "description": "Optional (on by default): one hint per word, written by us, a nearby word that lets the impostor bluff. With several impostors each gets a different hint when the deck has more than one; 1.0 has one hint per word, so all impostors share it and the setting says so.",
+      "priority": "P0",
+      "reason": "'The hints suck', 'hint gives away', 'the hint word was browsing' (4 reviews).",
+      "source": "original"
+    },
+    {
+      "name": "Categories, all free",
+      "description": "24 bundled categories per language, 50 words each, IT and EN written separately (see research/niches/impostore.md §8). Select one, several or all.",
+      "priority": "P0",
+      "reason": "What the competitors sell.",
+      "source": "original"
+    },
+    {
+      "name": "Custom categories",
+      "description": "Create a category with your own words (and optional hints); local, free.",
+      "priority": "P0",
+      "reason": "Paid in the reference app ('I'd love if the custom categories were free').",
+      "source": "original"
+    },
+    {
+      "name": "No repeated words",
+      "description": "Each category keeps a shuffled deck persisted on device; a word comes back only after the whole deck has been played.",
+      "priority": "P0",
+      "reason": "'Same words keep popping up', 'way too many repeats', 'not enough words' (4 reviews).",
+      "source": "original"
+    },
+    {
+      "name": "Fair, declared draw",
+      "description": "Impostor draw weighted by rounds since each player was last impostor (never zero, never deterministic); first speaker uniform among all players and labelled 'estratto a caso'. Pure logic with tests including a statistical test over many rounds.",
+      "priority": "P0",
+      "reason": "'Picks the same person too many times', 'player 3 was always imposter', 'fa iniziare l'impostore il 90% delle volte' (5 reviews).",
+      "source": "original"
+    },
+    {
+      "name": "Number of impostors",
+      "description": "1 to max(1, players/3) impostors; the setup says how many, never who.",
+      "priority": "P0",
+      "reason": "Standard setting.",
+      "source": "original"
+    },
+    {
+      "name": "Role reveal by press and hold",
+      "description": "Each player sees their name, presses and holds to see the word (or 'Sei l'intruso' + hint), releases to hide, passes the phone. VoiceOver reads the word only during the hold.",
+      "priority": "P0",
+      "reason": "The core interaction.",
+      "source": "original"
+    },
+    {
+      "name": "Discussion timer",
+      "description": "Optional countdown (1-10 min) shown as the screen figure; haptic at the end.",
+      "priority": "P1",
+      "reason": "Common setting; optional in the reference app.",
+      "source": "original"
+    },
+    {
+      "name": "Vote and reveal",
+      "description": "The group votes aloud and taps the accused; the app reveals the impostor(s) and the word. A caught impostor gets one guess at the word to steal the round.",
+      "priority": "P0",
+      "reason": "Closes the round; 'last chance' is in the reference app 5.0.",
+      "source": "original"
+    },
+    {
+      "name": "Next round in one tap",
+      "description": "Same players and settings, new word, new draw.",
+      "priority": "P0",
+      "reason": "'Every round you have to restart' (1 review).",
+      "source": "original"
+    },
+    {
+      "name": "Language of the deck",
+      "description": "Deck language follows the app language by default, switchable in settings (IT/EN).",
+      "priority": "P1",
+      "reason": "Mixed-language groups.",
+      "source": "original"
+    },
+    {
+      "name": "Online lobby (each player on own phone)",
+      "description": "Skipped in 1.0: server needed. A same-room multi-phone mode over MultipeerConnectivity (ADR-0007) can come in 1.1.",
+      "priority": "skip",
+      "reason": "Server; the brief says no network multiplayer in 1.0.",
+      "source": "competitor"
+    },
+    {
+      "name": "Other party games (Werewolf, mime, truth or dare, song games)",
+      "description": "Skipped: not the one thing; some use licensed content.",
+      "priority": "skip",
+      "reason": "One thing only.",
+      "source": "competitor"
+    },
+    {
+      "name": "AI-generated hints or words",
+      "description": "Skipped: cloud. Foundation Models is iOS 26, target is iOS 17.",
+      "priority": "skip",
+      "reason": "No network, iOS 17.",
+      "source": "competitor"
+    }
+  ],
+  "screens": [
+    {
+      "name": "Preparation",
+      "purpose": "Players, mode, categories, impostors; the figure is the number of players.",
+      "elements": [
+        "SbuScreenTitle 'Intruso' with cartiglio",
+        "SbuFigure: players count",
+        "Player list in SbuListCard (swipe to delete, drag to reorder, add field)",
+        "Mode picker Parola / Domanda",
+        "Categories row (count selected)",
+        "Impostors stepper, Hint toggle (SbuToggleStyle), Timer",
+        "SbuButton 'Distribuisci'",
+        "Settings sheet via SbuAppShell"
+      ]
+    },
+    {
+      "name": "Categories",
+      "purpose": "Choose bundled and custom categories.",
+      "elements": [
+        "List .insetGrouped with checkbox rows (SbuCheckboxStyle)",
+        "Section 'Le tue categorie' with add/edit",
+        "Select all"
+      ]
+    },
+    {
+      "name": "Custom category editor",
+      "purpose": "Name and words of one custom category.",
+      "elements": [
+        "Form: name, words with optional hint",
+        "Delete as danger with confirm"
+      ]
+    },
+    {
+      "name": "Hand-off",
+      "purpose": "Pass the phone to the named player.",
+      "elements": [
+        "Player name large",
+        "'Passa il telefono a …'",
+        "Press-and-hold area"
+      ]
+    },
+    {
+      "name": "Role",
+      "purpose": "Shown only while held: the word or the impostor message.",
+      "elements": [
+        "Word in Bricolage on the paper grid (one VoiceOver element)",
+        "Or 'Sei l'intruso' plus hint",
+        "Release to hide"
+      ]
+    },
+    {
+      "name": "Discussion",
+      "purpose": "Who starts and the optional timer.",
+      "elements": [
+        "'Inizia <nome>, estratto a caso'",
+        "SbuFigure: remaining time",
+        "'Vota' button"
+      ]
+    },
+    {
+      "name": "Vote",
+      "purpose": "Tap the accused.",
+      "elements": [
+        "Player list, single selection",
+        "'Rivela'"
+      ]
+    },
+    {
+      "name": "Reveal",
+      "purpose": "Impostor(s) and the word; impostor's last guess; closure.",
+      "elements": [
+        "Impostor names, the word as the figure",
+        "'L'intruso indovina' (Indovinata / Sbagliata)",
+        "Closure 'Scoperto.' when the group wins (at most once per round)",
+        "'Nuovo round'"
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "name": "First launch",
+      "steps": [
+        "Preparation opens with SbuEmpty: '0' with waiting stop, 'Aggiungi i giocatori per iniziare.', button 'Aggiungi'",
+        "No onboarding, no permission prompts"
+      ]
+    },
+    {
+      "name": "Round",
+      "steps": [
+        "Preparation -> Distribuisci",
+        "For each player in list order: Hand-off -> hold -> Role -> release",
+        "Discussion: random first speaker, optional timer",
+        "Vote -> Reveal -> impostor guess if caught",
+        "Nuovo round keeps players and settings, draws a new word from the deck"
+      ]
+    },
+    {
+      "name": "Saved group",
+      "steps": [
+        "Preparation -> Salva gruppo (name)",
+        "Next time: pick the group, players and settings restored"
+      ]
+    },
+    {
+      "name": "Custom category",
+      "steps": [
+        "Categories -> Nuova categoria -> name + at least 10 words -> Salva",
+        "Appears in 'Le tue categorie', selectable like bundled ones"
+      ]
+    }
+  ],
+  "data_model": {
+    "entities": [
+      {
+        "name": "Category (bundled, read-only)",
+        "fields": [
+          {
+            "name": "id",
+            "type": "String",
+            "note": "same id in IT and EN"
+          },
+          {
+            "name": "title",
+            "type": "String",
+            "note": "per language"
+          },
+          {
+            "name": "symbol",
+            "type": "String",
+            "note": "SF Symbol"
+          },
+          {
+            "name": "words",
+            "type": "[Word]",
+            "note": "50 per category in 1.0"
+          }
+        ]
+      },
+      {
+        "name": "Word",
+        "fields": [
+          {
+            "name": "word",
+            "type": "String",
+            "note": "max 24 characters"
+          },
+          {
+            "name": "hint",
+            "type": "String",
+            "note": "never contains the word, never the category name"
+          }
+        ]
+      },
+      {
+        "name": "QuestionPair (bundled)",
+        "fields": [
+          {
+            "name": "id",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "crew",
+            "type": "String",
+            "note": "question for everyone"
+          },
+          {
+            "name": "impostor",
+            "type": "String",
+            "note": "different question, same answer type"
+          }
+        ]
+      },
+      {
+        "name": "CustomCategory (SwiftData)",
+        "fields": [
+          {
+            "name": "id",
+            "type": "UUID",
+            "note": ""
+          },
+          {
+            "name": "name",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "words",
+            "type": "[Word]",
+            "note": "Codable array, min 10"
+          }
+        ]
+      },
+      {
+        "name": "PlayerGroup (SwiftData)",
+        "fields": [
+          {
+            "name": "name",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "players",
+            "type": "[String]",
+            "note": "ordered"
+          },
+          {
+            "name": "settings",
+            "type": "RoundSettings",
+            "note": "Codable: mode, categories, impostors, hint, timer"
+          },
+          {
+            "name": "impostorHistory",
+            "type": "[String: Int]",
+            "note": "rounds since last impostor, for the weighted draw"
+          }
+        ]
+      },
+      {
+        "name": "DeckState (SwiftData)",
+        "fields": [
+          {
+            "name": "categoryID",
+            "type": "String",
+            "note": "bundled id or custom UUID"
+          },
+          {
+            "name": "language",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "remaining",
+            "type": "[Int]",
+            "note": "shuffled indices still to play"
+          }
+        ]
+      }
+    ],
+    "storage": "Bundled JSON (one file per category and language, one file of question pairs per language); SwiftData for groups, custom categories and deck state. No network, no iCloud in 1.0."
+  },
+  "monetization": {
+    "model": "Splash: free with Splash Plus subscription (weekly offered with free trial at launch) and ads. Party Edition: free with Premium Access one-off purchases, no ads.",
+    "price": "Splash Plus IT 2,99-29,99 € (10 tiers), US $3.99-$24.99. Party Edition IT 2,99 / 3,99 / 8,99 / 12,99 €, US $2.99-$12.99.",
+    "paywalled_features": [
+      "Splash: unlimited plays, all games, all Werewolf characters, no ads",
+      "Party Edition: most categories and question decks, custom categories"
+    ],
+    "notes": "What is sold is a word list. Sbu: everything free."
+  },
+  "pains": [
+    {
+      "pain": "Paywall or forced trial, everything paid",
+      "mentions": 26,
+      "evidence": "Splash IT 1★ 'lo apro e mi obbliga a fare la prova gratuita'; 'per giocare a tutto ciò che vuoi bisogna pagare'",
+      "becomes": "skip: free, nothing to unlock"
+    },
+    {
+      "pain": "Subscription that cannot be cancelled in the app",
+      "mentions": 5,
+      "evidence": "'non mi ha dato la possibilità di annullare l'abbonamento'; 'If you take the free trial. You will be stuck'",
+      "becomes": "skip: no subscription"
+    },
+    {
+      "pain": "Ads",
+      "mentions": 4,
+      "evidence": "'Troppe pubblicità'; 'good but many ads'",
+      "becomes": "skip: no ads"
+    },
+    {
+      "pain": "Repeated words, too few words",
+      "mentions": 3,
+      "evidence": "'WAY TOO MANY REPEATS'; 'not enough words'",
+      "becomes": "P0 No repeated words + 1,200 words per language"
+    },
+    {
+      "pain": "Bad or revealing hints",
+      "mentions": 4,
+      "evidence": "'The hints suck'; 'hint features gives away'; 'multiple imposters get the same hint'",
+      "becomes": "P0 Hand-written hint"
+    },
+    {
+      "pain": "Unfair draw",
+      "mentions": 5,
+      "evidence": "'Picks the same person too many times'; 'player 3 was always imposter'; 'fa iniziare l'impostore il 90% delle volte'",
+      "becomes": "P0 Fair, declared draw"
+    },
+    {
+      "pain": "Lost lifetime purchase",
+      "mentions": 4,
+      "evidence": "'I bought the $10 lifetime pass... lost'",
+      "becomes": "skip: nothing to buy"
+    },
+    {
+      "pain": "Confusing player management and 3-player minimum",
+      "mentions": 7,
+      "evidence": "'How do you delete the players name?'; 'won't let me only do 2 players'",
+      "becomes": "P0 Players and saved groups"
+    },
+    {
+      "pain": "Weird or confusing words",
+      "mentions": 2,
+      "evidence": "'Put such weird words'; 'the most confusing words in history'",
+      "becomes": "writing rule: common words a 10-year-old knows"
+    },
+    {
+      "pain": "Age rating raised to 12+",
+      "mentions": 1,
+      "evidence": "'it was for 4 years... then 13'",
+      "becomes": "4+ content"
+    }
+  ],
+  "skipped": [
+    {
+      "feature": "Online lobby and Splash Party",
+      "reason": "Server; no network multiplayer in 1.0. Same-room MultipeerConnectivity is a 1.1 candidate (ADR-0007)."
+    },
+    {
+      "feature": "Other party games",
+      "reason": "One thing only."
+    },
+    {
+      "feature": "Difficulty levels per word",
+      "reason": "Not needed for 1.0; all words are common. Can come with new categories."
+    },
+    {
+      "feature": "Themes, neon, characters",
+      "reason": "Design system Quaderno."
+    }
+  ],
+  "system_frameworks": [
+    {
+      "name": "SwiftUI",
+      "min_ios": "17.0",
+      "use": "All screens, press-and-hold gesture, sensoryFeedback"
+    },
+    {
+      "name": "SwiftData",
+      "min_ios": "17.0",
+      "use": "Groups, custom categories, deck state"
+    },
+    {
+      "name": "Foundation",
+      "min_ios": "17.0",
+      "use": "JSON decoding, SystemRandomNumberGenerator, Duration.formatted"
+    }
+  ],
+  "dependencies": [],
+  "content_plan": "research/niches/impostore.md §8: 24 categories x 50 words + 100 question pairs, IT and EN written separately by us; style guide and validator test by the iOS Engineer, batches by Mac Engineer A (IT) and B (EN), QA reads all, Matteo approves a sample.",
+  "review_risks": [
+    {
+      "rule": "4.3(b) saturated category",
+      "risk": "High: 114 apps in the niche, 12 with 1,000+ ratings, dozens named 'Imposter Game'; account has 4.3 history (14/10).",
+      "mitigation": "Visible differences in screens and review notes (research/niches/impostore.md §9); name not 'Imposter'; submit only after clean 4.3 submissions."
+    },
+    {
+      "rule": "4.2 minimum functionality",
+      "risk": "Low with two modes, categories, groups, custom categories.",
+      "mitigation": "Ship all P0."
+    },
+    {
+      "rule": "5.2.5 / trademarks",
+      "risk": "Medium if names or keywords use Among Us, Splash, Undercover®, Spyfall, Clue.",
+      "mitigation": "None of them in name, subtitle, keywords or words."
+    },
+    {
+      "rule": "5.1 privacy",
+      "risk": "Low: player names stay on device.",
+      "mitigation": "Privacy label 'Data Not Collected'; age 4+; not in Kids category."
+    }
+  ],
+  "name_proposals": [
+    {
+      "name": "Sbu Intruso",
+      "recommended": true
+    },
+    {
+      "name": "Sbu Mole",
+      "recommended": false
+    },
+    {
+      "name": "Sbu Decoy",
+      "recommended": false
+    }
+  ],
+  "accent": {
+    "token": "accent-intruso",
+    "light": "#934496",
+    "dark": "#e18de4",
+    "oklch": "L 0.52/0.76, C 0.15, h 326",
+    "note": "separate token ticket; sync_tokens.py checks WCAG and on-ink"
+  },
+  "estimate_days": 5,
+  "source": {
+    "listing": "research/6744290388/meta.json, research/6745120053/meta.json (Tools/discover.py, 29/11/2026)",
+    "reviews": "research/6744290388/reviews.json (60, IT 38 + US 22), research/6745120053/reviews.json (65, US 63 + IT 2), 1-3 stars, all read; mentions counted by hand over those 125 reviews",
+    "niche_scan": "research/niches/impostore-store-2026-11-29.json (114 apps)",
+    "fetched": "2026-11-29",
+    "note": "Tools/spec.py could not run (no ANTHROPIC_API_KEY and no anthropic SDK in this environment); this spec was written by the iOS Engineer from the same inputs spec.py uses: listing, screenshots, 1-3 star reviews."
+  }
+}

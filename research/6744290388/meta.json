@@ -1,0 +1,36 @@
+{
+  "id": "6744290388",
+  "name": "Splash: Gioco Impostore",
+  "developer": "Cranberry Apps",
+  "bundle_id": "app.cranberry.splash",
+  "store_country": "it",
+  "ranks": {},
+  "price": 0.0,
+  "formatted_price": "Gratis",
+  "currency": "EUR",
+  "genre": "Entertainment",
+  "genres": [
+    "Intrattenimento",
+    "Stili e tendenze"
+  ],
+  "description": "Ciao, siamo Hannes & Jeremy.\n\nCi siamo passati anche noi: ogni serata di giochi inizia cercando le regole su Google, prendendo carta e penna o provando app a caso. Ma non esiste davvero una buona app per giochi di festa. Così abbiamo deciso di crearne una.\n\nIl nostro obiettivo? Riunire i migliori e più virali giochi di festa in un unico posto. Ad esempio: Chi è l’impostore? – probabilmente lo avete già visto su TikTok o Instagram.\n\nFacile da imparare. Veloce da giocare. Perfetto per 3 fino a 20 persone.\n\nIdeale per feste in casa, compleanni o la vostra prossima serata tra amici. Radunate il vostro gruppo… e divertitevi.\n\nL’app è gratuita per divertirvi con gli amici! Per funzioni extra, Splash Plus vi offre l’accesso completo con un abbonamento settimanale. Potete consultare i nostri Termini, l’EULA e l’Informativa sulla privacy qui: https://cranberry.app/terms.\n\nNota: questa app non è pensata per essere usata come gioco alcolico e non contiene alcun contenuto relativo all’alcol. È adatta a tutti coloro che cercano un’esperienza di gioco sociale e divertente.\n\nDivertitevi con l’app!",
+  "release_notes": "Nuova settimana, nuovo gioco! '$20 Draft' è ora disponibile su Splash!\n\nCome sempre, stiamo già lavorando sodo al prossimo gioco e ci piacerebbe ricevere le vostre idee. Cosa manca? Cosa vorreste assolutamente vedere in Splash? Scriveteci, leggiamo tutto!",
+  "version": "3.0.3",
+  "current_version_release_date": "2026-11-23T07:09:10Z",
+  "rating": 4.44813,
+  "rating_count": 30926,
+  "minimum_os": "16.6",
+  "url": "https://apps.apple.com/it/app/splash-gioco-impostore/id6744290388?uo=4",
+  "screenshot_urls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/6c/82/5d6c823f-321f-fcae-6dc0-9b5694d69596/IT_-_iPhone_6_U002c9__-_1.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/e0/dd/a4e0ddd1-8a13-870e-5b7e-2b7cbd33a6f8/IT_-_iPhone_6_U002c9__-_2.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/3f/ce/843fce61-d8aa-dd8c-e253-efdca520c5c4/IT_-_iPhone_6_U002c9__-_3.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/d2/66/ccd26698-8ad6-eb3c-b375-8d22de53c685/IT_-_iPhone_6_U002c9__-_4.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/07/0b/1e070b2b-3dd7-3a67-702e-0a9b57bb7cd7/IT_-_iPhone_6_U002c9__-_5.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/67/bb/7767bb32-1256-954d-48fe-79c2ddaf95ff/IT_-_iPhone_6_U002c9__-_6.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/77/18/bf771890-e743-98f6-70b4-37b4d34e11bd/IT_-_iPhone_6_U002c9__-_7.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/67/90/5f679080-8812-be68-ba01-ca7506a4c238/IT_-_iPhone_6_U002c9__-_8.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/e0/d3/4ee0d34a-8094-7cf4-92d8-f65a2a33b361/IT_-_iPhone_6_U002c9__-_9.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/6c/3d/576c3dd5-556e-bc50-399b-dc979097642a/IT_-_iPhone_6_U002c9__-_10.jpg/320x480bb.jpg"
+  ]
+}
