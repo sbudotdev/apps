@@ -6,6 +6,7 @@ Scegli un suono e dormi: pioggia, mare, ventilatore, rumore bianco. Suona anche 
 - Timer di spegnimento con dissolvenza, anche ripetuti nei giorni che scegli
 - Sveglia che entra piano, con il suono che vuoi e Rimanda
 - Orologio da comodino con luminosità regolabile
+- Espelli l'acqua: un tono basso di 30 secondi aiuta a spingere l'acqua fuori dalla griglia dell'altoparlante
 - Suona in background, con AirPlay e i comandi delle cuffie
 - Widget e Centro di Controllo per avviare e fermare, Comandi rapidi e Siri
 - Modalità chiara e scura, Dynamic Type, VoiceOver

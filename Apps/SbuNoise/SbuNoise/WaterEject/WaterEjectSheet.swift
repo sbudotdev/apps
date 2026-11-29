@@ -20,35 +20,11 @@ struct WaterEjectSheet: View {
 
     var body: some View {
         NavigationStack {
-            VStack(alignment: .leading, spacing: SbuTheme.space4) {
-                SbuScreenTitle("Espelli l'acqua", cartiglio: String(localized: "Sbu · Rumore · Acqua"))
-                Spacer(minLength: 0)
-                TimelineView(.periodic(from: .now, by: 0.25)) { context in
-                    figure(at: context.date)
-                }
-                .sbuClosure($isClosing, word: "Finito")
-                Spacer(minLength: 0)
-                Text("Metti l'iPhone con l'altoparlante verso il basso e alza il volume. Il tono aiuta a spingere fuori l'acqua dalla griglia dell'altoparlante; non asciuga il telefono.")
-                    .font(SbuTheme.body)
-                    .foregroundStyle(SbuTheme.inkMuted)
-                    .fixedSize(horizontal: false, vertical: true)
-                if isInHeadphones {
-                    Label("Scollega le cuffie: il tono deve uscire dall'altoparlante.", systemImage: "headphones")
-                        .font(SbuTheme.body)
-                        .foregroundStyle(SbuTheme.ink)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                SystemVolumeSlider()
-                    .frame(height: 44)
-                    .accessibilityLabel("Volume")
-                if eject.isPlaying {
-                    SbuButton("Ferma", kind: .secondary, action: eject.stop)
-                } else {
-                    SbuButton("Avvia", action: eject.start)
-                }
+            // Scrolls only when it does not fit, as at the accessibility sizes.
+            ViewThatFits(in: .vertical) {
+                content
+                ScrollView { content }
             }
-            .padding(.horizontal, SbuTheme.space4)
-            .padding(.bottom, SbuTheme.space6)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
             .sbuPaper(grid: true)
             .toolbar {
@@ -64,6 +40,39 @@ struct WaterEjectSheet: View {
             isInHeadphones = Self.headphonesConnected
         }
         .onDisappear(perform: eject.stop)
+    }
+
+    private var content: some View {
+        VStack(alignment: .leading, spacing: SbuTheme.space4) {
+            SbuScreenTitle("Espelli l'acqua", cartiglio: String(localized: "Sbu · Rumore · Acqua"))
+                .fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 0)
+            TimelineView(.periodic(from: .now, by: 0.25)) { context in
+                figure(at: context.date)
+            }
+            .sbuClosure($isClosing, word: "Finito")
+            Spacer(minLength: 0)
+            Text("Metti l'iPhone con l'altoparlante verso il basso e alza il volume. Il tono aiuta a spingere fuori l'acqua dalla griglia dell'altoparlante; non asciuga il telefono.")
+                .font(SbuTheme.body)
+                .foregroundStyle(SbuTheme.inkMuted)
+                .fixedSize(horizontal: false, vertical: true)
+            if isInHeadphones {
+                Label("Scollega le cuffie: il tono deve uscire dall'altoparlante.", systemImage: "headphones")
+                    .font(SbuTheme.body)
+                    .foregroundStyle(SbuTheme.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            SystemVolumeSlider()
+                .frame(height: 44)
+                .accessibilityLabel("Volume")
+            if eject.isPlaying {
+                SbuButton("Ferma", kind: .secondary, action: eject.stop)
+            } else {
+                SbuButton("Avvia", action: eject.start)
+            }
+        }
+        .padding(.horizontal, SbuTheme.space4)
+        .padding(.bottom, SbuTheme.space6)
     }
 
     private func figure(at date: Date) -> some View {
