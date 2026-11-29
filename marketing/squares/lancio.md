@@ -1,6 +1,6 @@
 # Lancio di Sbu Squares: bozza
 
-Stato il 28/11/2026: **1.0 (2) in vendita**, gratis (`READY_FOR_SALE`, API ASC e lookup pubblico `itunes.apple.com/lookup?id=6838484975&country=it` del 28/11). Apple ID 6838484975, `apps.apple.com/app/id6838484975`. La pagina `sbu.dev/games/squares` oggi risponde 404 (28/11): finché non c'è, i post portano al link dello Store.
+Stato il 28/11/2026: **1.0 (2) in vendita**, gratis (`READY_FOR_SALE`, API ASC e lookup pubblico `itunes.apple.com/lookup?id=6838484975&country=it` del 28/11). Apple ID 6838484975, `apps.apple.com/app/id6838484975`. La pagina del gioco è `sbu.dev/apps/squares`, online dal 28/11. Testo approvato da Matteo il 29/11 ([SBU-498](/SBU/issues/SBU-498)): lo pubblica lui su Instagram @sbu_dev e Bluesky.
 
 **Bozza, non pubblicata.** La pubblica Matteo dopo il suo ok ([SBU-492](/SBU/issues/SBU-492), poi SBU-307). Mosse del piano: G1 (la promessa "senza pubblicità") e G3 (video di gameplay), `marketing/plan.md` § Giochi.
 
