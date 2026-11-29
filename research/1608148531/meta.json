@@ -1,0 +1,33 @@
+{
+  "id": "1608148531",
+  "name": "Super Preventivi App",
+  "developer": "Estimate Maker s. r. o.",
+  "bundle_id": "com.hdk.quotemaker",
+  "store_country": "it",
+  "ranks": {},
+  "price": 0.0,
+  "formatted_price": "Gratis",
+  "currency": "EUR",
+  "genre": "Finance",
+  "genres": [
+    "Finanza",
+    "Economia"
+  ],
+  "description": "Crea e invia preventivi ai tuoi clienti dal tuo telefono cellulare o tablet con l'app per preventivi più efficiente. Crea preventivi, inviali via e-mail e segui l'intero processo dal tuo telefono per mantenere le tue finanze organizzate.\n\nLa nostra app per preventivi è una delle applicazioni più semplici che ti permette di creare preventivi rapidamente. È un'app intuitiva, funzionale ed efficiente per piccole e grandi aziende, imprenditori, appaltatori e liberi professionisti che desiderano avere tutti i loro preventivi in un unico posto. È un'app facile da usare che può essere utilizzata ovunque da chiunque abbia bisogno di una soluzione rapida per la creazione di preventivi.\n\nPERCHÉ UTILIZZARE LA NOSTRA APP PER PREVENTIVI?\n- Facile da capire\n- Interfaccia intuitiva\n- Intuitiva\n- Funzionale\n- Fa risparmiare tempo\n\nFUNZIONALITÀ PRINCIPALI DELLA NOSTRA APP PER PREVENTIVI:\n- Crea e invia preventivi professionali ai clienti in modo semplice e veloce\n- Salva i dettagli di prodotti o servizi per creare preventivi più rapidamente in futuro\n- Aggiungi uno sconto ai singoli articoli o all'importo totale\n- Calcolo automatico delle imposte\n- Aggiungi il tuo logo e la tua firma, modifica i colori e scegli un modello\n- Sincronizza i tuoi dati e crea backup\n- Condividi come PDF, invia come messaggio, stampa o salva un file PDF\n- Tieni sotto controllo pagamenti e debiti con statistiche complete\n\nCrea preventivi aggiungendo i dati della tua azienda, quelli del cliente, i dettagli del preventivo, la descrizione e il prezzo degli articoli, oltre a eventuali informazioni aggiuntive come note o immagini. La nostra app per preventivi calcola automaticamente l'importo e le imposte.\n\nInizia gratis, con piani premium disponibili con abbonamento mensile o annuale.\nOltre ai preventivi, l'app gestisce anche fatture e documenti di trasporto, con solleciti e ricevute di pagamento.\n\nIl piano, l'utilizzo, le funzionalità e l'eventuale prova gratuita applicabili al tuo caso sono indicati nell'app prima della sottoscrizione — passa a un piano superiore in qualsiasi momento per aumentare i limiti dei documenti e sbloccare funzionalità avanzate.\n\nInformativa sulla privacy:\nhttps://www.estimate-maker.app/privacy\nTermini di utilizzo:\nhttps://www.estimate-maker.app/terms",
+  "release_notes": "Novità:\n\n• Il design del modello direttamente dal documento: scegli modello e colore, oppure imposta un colore personalizzato.\n• Ogni documento mantiene il proprio modello e colore.\n• Un nuovo look per preventivi, fatture e schermate degli abbonamenti.\n• iPhone Duo: elenco e dettaglio affiancati quando è aperto.\n• Correzioni di bug e miglioramenti delle prestazioni.",
+  "version": "26.11.10",
+  "current_version_release_date": "2026-11-23T07:52:16Z",
+  "rating": 4.81798,
+  "rating_count": 1368,
+  "minimum_os": "17.0",
+  "url": "https://apps.apple.com/it/app/super-preventivi-app/id1608148531?uo=4",
+  "screenshot_urls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/81/4a/69814a22-e32a-7b4e-1ae2-9c9145f0bdcb/1.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/5a/0a/d55a0a14-a05d-adae-abdd-9f1d8a9a1324/2.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/72/c4/3372c494-324e-1d40-6248-07792352dedc/3.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/91/fc/0291fc0f-d282-4013-ad71-d357cdd2b6e5/4.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/db/22/cedb22f1-3701-de63-718e-802b014b5084/5.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/09/a9/4e09a9c4-6945-d5a0-c44c-d0a9f88d4e45/6.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/64/0d/62640dc0-5fae-ea60-43cc-552286626618/7.png/320x480bb.jpg"
+  ]
+}

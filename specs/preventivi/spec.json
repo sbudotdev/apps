@@ -1,0 +1,748 @@
+{
+  "name": "Sbu Quote (provisional: Sbu Preventivi)",
+  "slug": "quote",
+  "in_repo": null,
+  "replaces": [
+    {
+      "name": "Super Preventivi App",
+      "app_store_id": "1608148531",
+      "role": "originale",
+      "price_model": "free download with a document cap; subscription Basic 6.99 EUR/month or 59.99/year, Standard 14.99/99.99, Premium 29.99/229.99 (IT listing, 29/11/2026)",
+      "version": "26.11.10",
+      "rating": 4.82,
+      "rating_count": 1368
+    },
+    {
+      "name": "Fatture, preventivi e bollette (Bookipi)",
+      "app_store_id": "1419627421",
+      "role": "concorrente",
+      "price_model": "three free documents, then 14.99 EUR/month or 149.99/year; cloud account, online payments",
+      "version": "1.4.88",
+      "rating": 4.88,
+      "rating_count": 206
+    },
+    {
+      "name": "Preventivi facili",
+      "app_store_id": "1613196709",
+      "role": "concorrente",
+      "price_model": "5.99 EUR/week, 9.99/month, 69.99/year",
+      "version": "2.6.36",
+      "rating": 4.7,
+      "rating_count": 168
+    }
+  ],
+  "reference_outside_app_store": null,
+  "one_thing": "Write a quote for a client (lines with price, discount and VAT) and send it as a PDF with your logo and signature. A quote is an offer, never a tax document.",
+  "fiscal_boundary": {
+    "rule": "The quote (preventivo) is not a tax document. No invoice, pro-forma, receipt, credit note or transport document (DDT); no fiscal numbering; no e-invoice (FatturaPA XML, SDI); no withholding tax, INPS rivalsa, cassa, Enasarco or stamp duty in v1.",
+    "numbering": "Quote number like 2026-014, suggested as next in the year, always editable, duplicates allowed with a warning; it exists to find the quote, nothing more.",
+    "pdf_footer": "Fixed line at the bottom of every PDF: 'Questo preventivo non è una fattura.' / 'This quote is not an invoice.'",
+    "risk": "The original, Bookipi and both Sbu Invoice references convert a quote into an invoice. Since 2024 Italian B2B invoices are electronic for almost everyone (forfettari included), so a phone PDF cannot be the invoice and conversion needs a server and an intermediary. Recorded as a review and rating risk, not as a feature; mitigation: first sentence of the listing, empty state and PDF say it; Duplica and 'Esporta voci (CSV)' let the user carry lines into their invoicing software."
+  },
+  "features": [
+    {
+      "name": "Quote list",
+      "description": "Quotes grouped by month, newest first; search by client, number or line text; filter by status. Row: client, number, date, total, status word plus SbuRowMark.",
+      "priority": "P0",
+      "reason": "Original screenshot 1; every competitor.",
+      "source": "original"
+    },
+    {
+      "name": "Quote editor",
+      "description": "Number, issue date, valid-until date (default +30 days, setting), client, lines, discount on total, notes, payment and delivery terms (free text, default from settings), optional photos. Totals update live.",
+      "priority": "P0",
+      "reason": "Original screenshot 7; Preventivi facili screenshot 3.",
+      "source": "original"
+    },
+    {
+      "name": "Lines with price and VAT",
+      "description": "Description (multi-line), quantity (decimal, unit: pz, h, m, m², m³, kg, a corpo, free text), unit price up to 4 decimals, price entered net or VAT-included, VAT rate per line (22, 10, 5, 4, 0, custom; 0 with a free-text reason such as 'esente art. 10' or 'regime forfettario'), discount per line in % or EUR, reorder and delete.",
+      "priority": "P0",
+      "reason": "Matteo's brief; Bookipi review asks for % discount per line; Sbu Invoice reviews ask for multiple rates and 3 decimals.",
+      "source": "original + reviews"
+    },
+    {
+      "name": "Totals",
+      "description": "Pure nonisolated type on Decimal: line net = qty x price - discount, rounded to cent per line; VAT computed per rate on the sum of the nets at that rate (riepilogo IVA), rounded half-up to cent; then total discount spread proportionally before VAT; grand total. Parameterized Swift Testing tests, including VAT-included input and 0% lines.",
+      "priority": "P0",
+      "reason": "The number the client reads; must never be off by a cent.",
+      "source": "original"
+    },
+    {
+      "name": "Clients",
+      "description": "Name or company, P.IVA, codice fiscale, address, email, phone; search; pick from Contacts with CNContactPickerViewController (no permission). The quote keeps a copy of the client fields at creation, so editing or deleting a client never changes a sent quote.",
+      "priority": "P0",
+      "reason": "Brief; Preventivi facili screenshot 2; Sbu Invoice reviews ask for P.IVA/CF and fast client search.",
+      "source": "original + reviews"
+    },
+    {
+      "name": "Catalogue",
+      "description": "Saved lines (description, unit, price, VAT rate) added to a quote in one tap; saving a line from the editor into the catalogue.",
+      "priority": "P0",
+      "reason": "Original description ('salva i dettagli di prodotti o servizi'); Preventivi facili 'Magazzino'.",
+      "source": "original"
+    },
+    {
+      "name": "Your business",
+      "description": "Name, P.IVA, CF, address, contacts, logo (PhotosPicker, PNG transparency kept, downscaled), signature drawn with PencilKit or imported image, default notes and terms, default validity.",
+      "priority": "P0",
+      "reason": "Brief: 'PDF con logo e firma'; original banner 'Completa i dati della tua attività'.",
+      "source": "original"
+    },
+    {
+      "name": "PDF",
+      "description": "A4, generated with UIGraphicsPDFRenderer from current data every time it is shown or shared (fixes the original's stale-PDF bug). Header with logo and business, client block, number and dates, line table with page breaks and repeated header, VAT summary per rate, total, notes and terms, signature, 'accettazione del cliente' blank signature box, fixed non-invoice footer, page x of y. One layout in ink on white; text in SF with tabular figures. PDFKit preview, ShareLink (Mail, Messaggi and any messaging app via the share sheet, AirDrop, File), print with UIPrintInteractionController.",
+      "priority": "P0",
+      "reason": "Original screenshots 3-5; two 1-star reviews on edits not reaching the PDF.",
+      "source": "original"
+    },
+    {
+      "name": "Status",
+      "description": "Bozza, Inviata, Accettata, Rifiutata set by the user; Scaduta derived when valid-until is past and status is Bozza or Inviata. Status always a word plus SbuRowMark, never color alone.",
+      "priority": "P0",
+      "reason": "Original and Preventivi facili ('Accettato? Basta un tocco').",
+      "source": "original"
+    },
+    {
+      "name": "Duplicate",
+      "description": "Copy a quote with a new number, today's date, status Bozza.",
+      "priority": "P0",
+      "reason": "Sbu Invoice reviews; cheap; the honest answer to 'same quote for another client'.",
+      "source": "reviews"
+    },
+    {
+      "name": "Backup",
+      "description": "Export all data to one file (JSON plus images, .sbuquote) with fileExporter; import replaces or merges with a confirmation; numbers that collide are kept and flagged.",
+      "priority": "P0",
+      "reason": "Original sells 'sincronizza e crea backup'; the no-account way to not lose data (Sbu Invoice reviews on lost invoices).",
+      "source": "original"
+    },
+    {
+      "name": "Sample data",
+      "description": "'Prova con un preventivo di esempio' in the empty state, removable in one tap from Settings.",
+      "priority": "P0",
+      "reason": "App Review 2.1 and the first-run rule.",
+      "source": "original"
+    },
+    {
+      "name": "Export lines as CSV",
+      "description": "Lines of one quote as CSV through the share sheet, to paste into an invoicing program.",
+      "priority": "P1",
+      "reason": "Mitigation for the quote-to-invoice risk; Preventivi facili exports Excel.",
+      "source": "original"
+    },
+    {
+      "name": "Photos on the quote",
+      "description": "Up to 6 photos (PhotosPicker or camera) printed on a last page of the PDF.",
+      "priority": "P1",
+      "reason": "Original 'Add photos'.",
+      "source": "original"
+    },
+    {
+      "name": "Expiry reminder",
+      "description": "Local notification N days before valid-until for Inviata quotes, opt-in at the first sent quote, never at launch.",
+      "priority": "P1",
+      "reason": "Follow-up is the reason a quote is tracked; local only.",
+      "source": "original"
+    },
+    {
+      "name": "iCloud sync",
+      "description": "Off by default (ADR-0008).",
+      "priority": "P2",
+      "reason": "Original syncs; only if users ask.",
+      "source": "original"
+    },
+    {
+      "name": "Layouts and colors",
+      "description": "Original offers templates and a custom color per document. v1: one layout in ink. P2: two more layouts in greys only (no invented colors). Conflict with parity rule recorded in decisions_needed.",
+      "priority": "P2",
+      "reason": "Design system: ink, no invented colors.",
+      "source": "original"
+    }
+  ],
+  "screens": [
+    {
+      "name": "Preventivi (home)",
+      "purpose": "Tool screen on paper. SbuScreenTitle 'Preventivi' with cartiglio 'SBU · PREVENTIVI · <data>'. One SbuFigure: total of quotes waiting for an answer (Inviata, not expired), with the .set full stop when at least one is waiting, waiting stop otherwise; caption in inkMuted ('3 in attesa'). Then SbuListCard rows by month.",
+      "elements": [
+        "SbuFigure total in attesa",
+        "search field",
+        "status filter Menu",
+        "quote rows (client, number, date, total, status word + SbuRowMark)",
+        "Nuovo preventivo (filled ink button)",
+        "toolbar: Clienti, Catalogo, Impostazioni sheet (ADR-0001, no tab bar)",
+        "SbuEmpty: '0' + 'Scrivi il tuo primo preventivo.' + Nuovo preventivo, secondary 'Prova con un esempio'"
+      ]
+    },
+    {
+      "name": "Preventivo (editor)",
+      "purpose": "Native Form. The figure here is the quote total (VAT included) at the top on paper; everything else secondary.",
+      "elements": [
+        "SbuFigure grand total",
+        "number, issue date, valid until",
+        "Cliente row (pick, new, from Contacts)",
+        "lines list with onMove/onDelete, Aggiungi voce, Dal catalogo",
+        "discount on total",
+        "VAT summary per rate (inkMuted)",
+        "notes and terms",
+        "photos (P1)",
+        "toolbar: Anteprima, Duplica, Elimina (danger, confirm)"
+      ]
+    },
+    {
+      "name": "Voce (sheet)",
+      "purpose": "Edit one line.",
+      "elements": [
+        "description (multi-line)",
+        "quantity + unit",
+        "unit price, toggle 'Prezzo IVA inclusa'",
+        "VAT rate segmented 22/10/5/4/0/Altra + reason when 0",
+        "discount % or EUR",
+        "line total",
+        "Salva nel catalogo"
+      ]
+    },
+    {
+      "name": "Anteprima",
+      "purpose": "PDFKit PDFView of the freshly generated PDF; status control.",
+      "elements": [
+        "PDFView",
+        "status picker Bozza/Inviata/Accettata/Rifiutata",
+        "ShareLink 'Invia' (sets Inviata after share completes, confirm)",
+        "Stampa",
+        "banner 'Completa i dati della tua attività' if business name missing"
+      ]
+    },
+    {
+      "name": "Clienti",
+      "purpose": "Management List .insetGrouped with search; detail form; quotes of the client.",
+      "elements": [
+        "list A-Z",
+        "Nuovo cliente",
+        "Dalla rubrica",
+        "client form",
+        "client's quotes"
+      ]
+    },
+    {
+      "name": "Catalogo",
+      "purpose": "Management List of saved lines.",
+      "elements": [
+        "list with price and VAT",
+        "Nuova voce",
+        "search"
+      ]
+    },
+    {
+      "name": "Impostazioni (sheet)",
+      "purpose": "SbuAppShell settings.",
+      "elements": [
+        "La tua attività (form, logo, firma)",
+        "default validity, notes, terms",
+        "next number and format",
+        "Esporta backup / Importa",
+        "Rimuovi esempio",
+        "promemoria (P1)",
+        "SbuIconPicker",
+        "Licenze"
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "name": "First run",
+      "steps": [
+        "Empty home: '0', waiting stop, 'Scrivi il tuo primo preventivo.'",
+        "Nuovo preventivo opens the editor; no business-data wall first",
+        "After the first line, a quiet row 'Aggiungi i dati della tua attività' (logo, firma)",
+        "Anteprima shows the PDF with whatever is there"
+      ]
+    },
+    {
+      "name": "Quote on site",
+      "steps": [
+        "Nuovo preventivo",
+        "Cliente > Dalla rubrica",
+        "Aggiungi voce x N (or Dal catalogo)",
+        "Total updates live",
+        "Anteprima > Invia > share sheet (Mail, Messaggi, AirDrop)",
+        "Status becomes Inviata; home figure grows; closure 'Inviato' once"
+      ]
+    },
+    {
+      "name": "Client accepts",
+      "steps": [
+        "Open quote",
+        "Stato > Accettata",
+        "Closure 'Accettato' with the full stop, once",
+        "Home figure decreases"
+      ]
+    },
+    {
+      "name": "Fix and resend",
+      "steps": [
+        "Open sent quote, edit a line",
+        "Anteprima regenerates from current data",
+        "Invia again (same number, status stays Inviata)"
+      ]
+    },
+    {
+      "name": "Same job, other client",
+      "steps": [
+        "Duplica",
+        "Change client",
+        "Anteprima > Invia"
+      ]
+    },
+    {
+      "name": "Move to invoicing",
+      "steps": [
+        "Accepted quote > Esporta voci (CSV)",
+        "Paste in the user's invoicing program (outside the app)"
+      ]
+    },
+    {
+      "name": "New phone",
+      "steps": [
+        "Impostazioni > Esporta backup > File/AirDrop",
+        "On the new phone: Importa, confirm"
+      ]
+    }
+  ],
+  "data_model": {
+    "entities": [
+      {
+        "name": "Business",
+        "fields": [
+          {
+            "name": "name",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "vatNumber",
+            "type": "String?",
+            "note": "P.IVA"
+          },
+          {
+            "name": "taxCode",
+            "type": "String?",
+            "note": "codice fiscale"
+          },
+          {
+            "name": "address",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "email",
+            "type": "String?",
+            "note": ""
+          },
+          {
+            "name": "phone",
+            "type": "String?",
+            "note": ""
+          },
+          {
+            "name": "logo",
+            "type": "Data?",
+            "note": "@Attribute(.externalStorage), downscaled PNG"
+          },
+          {
+            "name": "signature",
+            "type": "Data?",
+            "note": "PNG from PKDrawing"
+          },
+          {
+            "name": "defaultNotes",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "defaultTerms",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "defaultValidityDays",
+            "type": "Int",
+            "note": "30"
+          }
+        ]
+      },
+      {
+        "name": "Client",
+        "fields": [
+          {
+            "name": "id",
+            "type": "UUID",
+            "note": "default value, no .unique (CloudKit-ready)"
+          },
+          {
+            "name": "name",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "vatNumber",
+            "type": "String?",
+            "note": ""
+          },
+          {
+            "name": "taxCode",
+            "type": "String?",
+            "note": ""
+          },
+          {
+            "name": "address",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "email",
+            "type": "String?",
+            "note": ""
+          },
+          {
+            "name": "phone",
+            "type": "String?",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "CatalogItem",
+        "fields": [
+          {
+            "name": "id",
+            "type": "UUID",
+            "note": ""
+          },
+          {
+            "name": "text",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "unit",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "unitPrice",
+            "type": "Decimal",
+            "note": "stored as String or cents-scaled Int64; SwiftData Decimal round-trip to verify in a test"
+          },
+          {
+            "name": "vatRate",
+            "type": "Decimal",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "Quote",
+        "fields": [
+          {
+            "name": "id",
+            "type": "UUID",
+            "note": ""
+          },
+          {
+            "name": "number",
+            "type": "String",
+            "note": "editable, not fiscal"
+          },
+          {
+            "name": "issueDate",
+            "type": "Date",
+            "note": ""
+          },
+          {
+            "name": "validUntil",
+            "type": "Date",
+            "note": ""
+          },
+          {
+            "name": "status",
+            "type": "String",
+            "note": "draft | sent | accepted | declined; expired derived"
+          },
+          {
+            "name": "client",
+            "type": "Client?",
+            "note": "link for navigation, nullify on delete"
+          },
+          {
+            "name": "clientSnapshot",
+            "type": "Data",
+            "note": "Codable copy of client fields at creation"
+          },
+          {
+            "name": "lines",
+            "type": "[QuoteLine]",
+            "note": "cascade, ordered by index"
+          },
+          {
+            "name": "totalDiscount",
+            "type": "Decimal?",
+            "note": ""
+          },
+          {
+            "name": "totalDiscountIsPercent",
+            "type": "Bool",
+            "note": ""
+          },
+          {
+            "name": "notes",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "terms",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "photos",
+            "type": "[Data]",
+            "note": "externalStorage, P1"
+          },
+          {
+            "name": "sentAt",
+            "type": "Date?",
+            "note": ""
+          },
+          {
+            "name": "createdAt",
+            "type": "Date",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "QuoteLine",
+        "fields": [
+          {
+            "name": "index",
+            "type": "Int",
+            "note": ""
+          },
+          {
+            "name": "text",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "quantity",
+            "type": "Decimal",
+            "note": ""
+          },
+          {
+            "name": "unit",
+            "type": "String",
+            "note": ""
+          },
+          {
+            "name": "unitPrice",
+            "type": "Decimal",
+            "note": "net; converted when entered VAT-included"
+          },
+          {
+            "name": "vatRate",
+            "type": "Decimal",
+            "note": ""
+          },
+          {
+            "name": "vatReason",
+            "type": "String?",
+            "note": "only when rate is 0"
+          },
+          {
+            "name": "discount",
+            "type": "Decimal?",
+            "note": ""
+          },
+          {
+            "name": "discountIsPercent",
+            "type": "Bool",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "storage": "SwiftData on device; images external storage; backup file export/import; iCloud off by default (ADR-0008). Totals and PDF layout as pure types tested without SwiftData."
+  },
+  "monetization": {
+    "model": "Free, no IAP, no subscription, no ads, no account.",
+    "price": "0",
+    "paywalled_features": [
+      "Original: document count beyond the free cap, catalogue, discounts, sync and backup, statistics, templates (Basic/Standard/Premium tiers)"
+    ],
+    "notes": "The original went from free to 6.99-29.99 EUR/month in August 2026 (5 of 7 low-star reviews)."
+  },
+  "pains": [
+    {
+      "pain": "Became paid overnight (230 EUR/year, after 3 quotes)",
+      "evidence": "research/1608148531/reviews.json, versions 26.8.10-11",
+      "mentions": 5,
+      "answer": "Everything free, no document cap"
+    },
+    {
+      "pain": "Edits do not reach the PDF or the email",
+      "evidence": "research/1608148531/reviews.json, v2.0.1-2.0.2",
+      "mentions": 2,
+      "answer": "PDF regenerated from current data; regression test"
+    },
+    {
+      "pain": "No % discount per line",
+      "evidence": "research/1419627421/reviews.json",
+      "mentions": 1,
+      "answer": "Per-line discount in % or EUR"
+    },
+    {
+      "pain": "Freezes on a grey screen when adding lines",
+      "evidence": "research/1613196709/reviews.json",
+      "mentions": 1,
+      "answer": "Native SwiftUI; UI test with 30 lines"
+    },
+    {
+      "pain": "Italian fields missing (P.IVA/CF, multiple VAT rates)",
+      "evidence": "research/apps/invoice.md (Sbu Invoice, about invoices)",
+      "mentions": 13,
+      "answer": "P.IVA/CF and VAT per line; withholding and stamp duty out (fiscal boundary)"
+    },
+    {
+      "pain": "Data lost with sync or updates",
+      "evidence": "research/apps/invoice.md",
+      "mentions": 2,
+      "answer": "On device, backup file"
+    }
+  ],
+  "pains_note": "The public IT review feed returned only 7 one-to-three-star reviews for the original (up to 10 pages), 1 for each competitor; themes are completed with the 30 reviews of the archived Sbu Invoice research in the same niche.",
+  "skipped": [
+    {
+      "feature": "Invoices, receipts, DDT, payment reminders, quote-to-invoice",
+      "reason": "Fiscal boundary: the app makes quotes only. Recorded as a risk."
+    },
+    {
+      "feature": "E-invoice (FatturaPA, SDI)",
+      "reason": "Needs network and an intermediary; tax document."
+    },
+    {
+      "feature": "Withholding tax, INPS rivalsa, cassa, Enasarco, stamp duty",
+      "reason": "Invoice-only calculations; out of v1."
+    },
+    {
+      "feature": "Payment and debt statistics",
+      "reason": "About invoices, not quotes; one figure per screen."
+    },
+    {
+      "feature": "Read receipts, online acceptance link, online payments, automatic reminders to the client",
+      "reason": "Server, account, payments."
+    },
+    {
+      "feature": "Account, cloud sync, team, web app",
+      "reason": "No accounts (product rules); iCloud opt-in only."
+    },
+    {
+      "feature": "AI quote from photo or voice",
+      "reason": "Network and cloud AI."
+    },
+    {
+      "feature": "Tab bar (Preventivi, Clienti, Magazzino, Impostazioni)",
+      "reason": "ADR-0001: no tab bar; Clienti and Catalogo from the toolbar."
+    },
+    {
+      "feature": "Custom document colors",
+      "reason": "Design system: no invented colors; ink layout."
+    }
+  ],
+  "system_frameworks": [
+    "SwiftUI",
+    "SwiftData",
+    "UIKit UIGraphicsPDFRenderer (as in Sbu Meds ReportPDF)",
+    "PDFKit PDFView",
+    "PencilKit",
+    "ContactsUI CNContactPickerViewController",
+    "PhotosUI PhotosPicker",
+    "UniformTypeIdentifiers + fileExporter/fileImporter",
+    "UserNotifications (local, P1)",
+    "Foundation Decimal.FormatStyle.Currency"
+  ],
+  "dependencies": [],
+  "dependencies_note": "Apple frameworks and SbuKit only.",
+  "review_risks": [
+    {
+      "rule": "4.3(b) saturated category",
+      "risk": "Invoice and estimate makers are one of the most crowded categories: the IT search for 'preventivi' returns 40+ apps.",
+      "mitigation": "Review notes: free with no IAP or account, Italian VAT per line, on-device; screenshots with real Italian trades; distinct name, icon and opening sentence (rejection of 14/10)."
+    },
+    {
+      "rule": "4.3 / 4.2.6 lot history",
+      "risk": "Several Sbu apps were rejected as a lot on 14/10.",
+      "mitigation": "One submit a week, after the queue; nothing shared with other Sbu apps but the shell."
+    },
+    {
+      "rule": "2.3.1 / 5 legal: misleading",
+      "risk": "A user might take the PDF for an invoice.",
+      "mitigation": "'Non è una fattura' in the listing's first lines, empty state and PDF footer; the word 'fattura' never as a feature in metadata."
+    },
+    {
+      "rule": "2.1 completeness",
+      "risk": "Empty app at review.",
+      "mitigation": "Sample quote in one tap; review notes with steps."
+    },
+    {
+      "rule": "5.1.1 privacy",
+      "risk": "Client personal data (names, P.IVA, addresses).",
+      "mitigation": "On device, Data Not Collected; contact picker without Contacts permission; privacy manifest for file timestamp and UserDefaults APIs."
+    },
+    {
+      "rule": "5.2.1 / 2.3.7 trademarks",
+      "risk": "Third-party app names in metadata.",
+      "mitigation": "Never 'Super Preventivi', 'Bookipi' or others in name, subtitle, keywords or slides."
+    },
+    {
+      "rule": "Ratings",
+      "risk": "Users expecting invoices leave 1 star.",
+      "mitigation": "Say it first; CSV export of lines; FAQ on sbu.dev."
+    }
+  ],
+  "decisions_needed": [
+    {
+      "question": "Name",
+      "default": "Sbu Quote; IT store name 'Sbu Quote: preventivi in PDF'. Alternatives Sbu Preventivi, Sbu Stima.",
+      "owner": "Matteo"
+    },
+    {
+      "question": "Accent",
+      "default": "accent-quote #2d7d12 (hue 105, 4.78:1 on paper), in a separate token ticket.",
+      "owner": "Matteo"
+    },
+    {
+      "question": "Home figure",
+      "default": "Total of quotes waiting for an answer (Inviata, not expired).",
+      "owner": "decided in spec, reversible"
+    },
+    {
+      "question": "Templates and colors (parity with the original vs design system)",
+      "default": "v1 one ink layout; P2 two grey layouts. Custom color skipped.",
+      "owner": "Matteo with the spec"
+    },
+    {
+      "question": "Withholding tax line for professionals",
+      "default": "Out of v1 (fiscal boundary); revisit only if reviews ask for it on quotes.",
+      "owner": "decided in spec, reversible"
+    }
+  ],
+  "estimate_days": "6-8",
+  "estimate_note": "Model and totals with tests 1.5, list/editor/clients/catalogue 1.5, multi-page PDF with logo, signature, preview, share and print 1.5, backup/sample/status/duplicate 0.5, UI tests, accessibility, IT/EN 1, icon, slides, metadata 1-2. Reuses Sbu Meds ReportPDF and Sbu Fuel money fields. Risk: multi-page PDF with long descriptions and the editor at large Dynamic Type.",
+  "source": {
+    "collected": "2026-11-29",
+    "ticket": "SBU-509",
+    "tools": "Tools/discover.py --countries it --ids 1608148531 1419627421 1613196709; review feed via Tools/spec.py low_star_reviews (10 pages); spec written by the agent from listing, 7 screenshots and reviews because no API key was available to run spec.py; IT market check with iTunes Search and public apps.apple.com listings",
+    "research": "research/apps/preventivi.md"
+  }
+}
