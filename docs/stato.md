@@ -95,7 +95,7 @@ Un'app nuova a settimana ([SBU-275](/SBU/issues/SBU-275)). **Ogni invio va appro
 ## 8. Cosa serve da te (Matteo)
 
 1. Il 25/11 alle 9:00: i post di lancio di Sbu Commerce.
-2. Squares è in vendita dal 28/11: manca il tuo ok al post di lancio, bozza in `marketing/squares/lancio.md`. Prompter si prova dall'invito arrivato sulla tua email.
+2. Squares è in vendita dal 28/11: post di lancio approvato il 29/11, lo pubblichi tu (testo in `marketing/squares/lancio.md`). Prompter si prova dall'invito arrivato sulla tua email.
 3. La telefonata con App Review per Speed ([SBU-263](/SBU/issues/SBU-263)).
 4. L'ok a ogni invio del calendario, uno alla volta.
 5. Il token nuovo `ntfy_token` nei Secrets di Paperclip: finché manca, gli agenti non mandano notifiche (401).
