@@ -31,7 +31,7 @@ Problemi nelle recensioni da 1 a 3 stelle (139 tra IT e USA, contate con parole 
 | Solo da 1 a 3 inversioni gratis | 23 |
 | La pubblicità a premio non si carica e l'app resta bloccata | 6 |
 | «Non è un gioco»: niente punteggio, niente sfida | 3 |
-| Volume troppo basso, nessuna spiegazione | 1 ciascuno |
+| Volume troppo basso, nessuna spiegazione, prova gratuita addebitata dopo la disdetta | 1 ciascuno |
 
 Il remake toglie il motore dei soldi e aggiunge la parte che manca, cioè il gioco.
 
@@ -60,18 +60,20 @@ Una schermata con «registra / inverti» è un'utilità minima. Il gioco ha rego
 
 **Partita a turni** (1-6 giocatori, passandosi il telefono)
 1. **Giocatori**: scrivi i nomi, oppure li lasci come «Giocatore 1», «Giocatore 2». Restano per la prossima partita.
-2. **Round**: un giocatore alla volta fa da **Voce**. Registra una frase sua, oppure tocca «Frase a caso» e legge una frase dell'elenco. Ci sono tanti round quanti giocatori, così ognuno fa da Voce una volta. Con un solo giocatore la partita dura 5 frasi a caso.
+2. **Round**: un giocatore alla volta fa da **Voce**. Registra una frase sua, oppure tocca «Frase a caso» e legge una frase dell'elenco. Ci sono tanti round quanti giocatori, così ognuno fa da Voce una volta. Con un solo giocatore non c'è una Voce: la partita dura 5 frasi a caso e l'originale lo legge il telefono (vedi sotto, «Voce del telefono»).
 3. **Turno**: ogni altro giocatore prende il telefono, ascolta la frase al contrario quante volte vuole (loop, Lento) e registra l'imitazione. Può rifarla prima di confermare; conta l'ultima confermata.
 4. **Svelamento**: il gioco suona l'imitazione rigirata, poi l'originale, e mostra il punteggio. Questo è il momento da ridere, e la clip si può condividere.
 5. **Fine**: classifica per somma dei punti. La Voce non prende punti nel suo round: conosce la frase al dritto.
 
 La partita si salva dopo ogni turno e riparte dal turno in corso (ADR-0015, «si chiude quando vuoi tu»).
 
-**Partita del giorno**: la frase viene dall'elenco con la data come seme, ed è la stessa per tutti nella stessa lingua. Si gioca da soli, un tentativo che conta al giorno, nessuna penalità se salti un giorno. Il risultato si condivide come testo, per esempio «Sbu Rewind · 29 nov · 82».
+**Voce del telefono** (partita da soli e Partita del giorno): l'originale non lo registra il giocatore, lo genera il telefono con `AVSpeechSynthesizer.write` dal testo della frase, con la voce di sistema predefinita della lingua (compatta, già sul dispositivo: niente rete, niente permessi in più). Così non sei Voce e imitatore insieme, e il riferimento è lo stesso audio per tutti quelli che hanno la stessa voce di sistema. Se quella voce manca si usa la prima voce installata della lingua, e il punteggio del giorno smette di essere confrontabile: lo dice una riga sotto il risultato. Rischio da tarare: una voce sintetica somiglia meno a una voce umana, quindi le soglie del punteggio (§5) si tarano anche su questo caso.
+
+**Partita del giorno**: la frase viene dall'elenco con la data come seme, ed è la stessa per tutti nella stessa lingua; l'originale è la Voce del telefono. Si gioca da soli, un tentativo che conta al giorno, nessuna penalità se salti un giorno. Il risultato si condivide come testo, per esempio «Sbu Rewind · 29 nov · 82».
 
 **Il Quaderno nel gioco (ADR-0015)**
 - **Cifra**: il punteggio, in `ink`, Bricolage tabulare, wdth 87, tra 72 e 144 pt, una per schermata. Durante il turno è il punteggio dell'ultimo tentativo («0» con il punto in attesa prima di giocare); in classifica è il totale di chi vince.
-- **Record**: il miglior punteggio di un singolo tentativo su questo dispositivo, qualunque giocatore. Un numero solo, facile da battere e da raccontare.
+- **Record**: il miglior punteggio di un singolo tentativo su questo dispositivo, qualunque giocatore. Un numero solo, facile da battere e da raccontare. Scelta: ADR-0015 lega il Record alla partita, ma qui il totale di una partita dipende da quanti giocano, quindi il Record va sul singolo tentativo, che è confrontabile sempre.
 - **Punto fermo**: `waiting` durante la partita; diventa `set` solo quando un tentativo batte il Record.
 - **Chiusura** «Battuto.»: solo quando batti un Record che esisteva già, mai alla prima partita e al massimo una volta per partita.
 - **Aptica**: `tick` all'inizio e alla fine della registrazione, `dot` quando compare il punteggio, `closure` sul Record.
@@ -101,11 +103,13 @@ Va calcolato sul dispositivo, senza rete e senza riconoscimento vocale (`SFSpeec
 Test (Swift Testing, su tipi puri):
 - la stessa clip dà 100;
 - il silenzio dà 0 e l'errore «vuota»;
-- la clip originale non rigirata (chi bara rimandando l'audio al contrario) dà un punteggio basso;
+- un'imitazione sbagliata (la clip originale non rigirata, cioè chi ripete la frase al dritto) dà un punteggio basso;
 - la stessa frase rallentata del 20% dà un punteggio alto;
 - una frase diversa dà un punteggio basso.
 
-I campioni di test si generano una volta con `AVSpeechSynthesizer.write` sul Mac e si salvano come wav nel bundle dei test. Prima del lancio la taratura va provata con voci vere, sul telefono, nella prova insieme a Matteo.
+Non preveniamo chi fa risentire al microfono l'audio già rigirato da un altro telefono: il gioco lo rigira ancora, ritrova l'originale e dà un punteggio alto. Per un gioco da salotto è accettabile: in una partita a turni lo vedono tutti.
+
+I campioni di test si generano una volta con `AVSpeechSynthesizer.write` sul Mac e si salvano come wav nel bundle dei test. Prima del lancio la taratura va provata con voci vere, anche contro la Voce del telefono, sul telefono, nella prova insieme a Matteo.
 
 ## 6. Casi limite
 
@@ -134,7 +138,7 @@ I campioni di test si generano una volta con `AVSpeechSynthesizer.write` sul Mac
 
 Scarto i nomi con «Reverse», «Sing» o «Challenge»: sono le parole dell'originale e un rischio 4.3. Nei metadati non nomino app terze.
 
-**Accento proposto**: magenta, OKLCH H 326, C 0,15, sulla stessa scala di luminosità delle altre app. `accent-rewind` light `#934496`, dark `#dc93dd`; `accent-on-ink-rewind` circa `#cb7ecd` (da ricavare con `sync_tokens.py`). È il buco più largo rimasto nella ruota: 16° tra Chats (318) e Clean (334). La ruota però è piena e ogni tinta nuova cade a 8-10° da un'altra app. L'alternativa è un arancio, H 68, `#9f5300` / `#e7a04c`, tra Gif e Level. Il token si aggiunge solo dopo l'ok, in un ticket a parte, perché tocca tutte le app e il sito.
+**Accento proposto**: magenta, OKLCH H 326, C 0,15, sulla stessa scala di luminosità delle altre app. `accent-rewind` light `#934496`, dark `#dc93dd`; `accent-on-ink-rewind` circa `#cb7ecd` (da ricavare con `sync_tokens.py`). È il buco più largo rimasto nella ruota: 16° tra Chats (318) e Clean (334). La ruota però è piena e ogni tinta nuova cade a 8-10° da un'altra app. L'alternativa è un arancio, H 68: a L 0,52 la croma massima in sRGB è 0,114, quindi `#935a00` / `#ef9d32`, a 6° da Level (74,5, C 0,108). Si confonde con Level, per cui la raccomandazione resta il magenta. Il token si aggiunge solo dopo l'ok, in un ticket a parte, perché tocca tutte le app e il sito.
 
 **Icona**: un registratore a bobine inciso in `ink` su carta, con le bobine che girano all'indietro e il punto fermo nell'accento in basso a destra. Più Inversa, come per ogni app.
 
