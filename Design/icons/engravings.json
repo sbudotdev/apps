@@ -235,7 +235,7 @@
     "accent": "accent-ztl",
     "subject": "a medieval Italian stone city gate, a square tower with a swallow-tail crenellated top and one tall round arch, the road passing through it, heavy wooden doors open, no plants, three-quarter view",
     "name": {
-      "it": "Porta di città",
+      "it": "Porta di citt\u00e0",
       "en": "City gate"
     }
   },
@@ -262,5 +262,9 @@
       "it": "Racchetta da padel",
       "en": "Padel racket"
     }
+  },
+  "rewind": {
+    "accent": "accent-rewind",
+    "subject": "a reel-to-reel tape recorder with two open reels, seen from the front"
   }
 }
