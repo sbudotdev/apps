@@ -1,0 +1,34 @@
+{
+  "id": "6745120053",
+  "name": "Trova l'Impostore - Party",
+  "developer": "Sven Vucak",
+  "bundle_id": "at.vucak.impostor",
+  "store_country": "it",
+  "ranks": {},
+  "price": 0.0,
+  "formatted_price": "Gratis",
+  "currency": "EUR",
+  "genre": "Games",
+  "genres": [
+    "Giochi",
+    "Intrattenimento",
+    "Famiglia",
+    "Giochi di parole"
+  ],
+  "description": "Uno di voi è l'impostore. Gli altri se ne accorgeranno?\n\nTrova l'Impostore è un gioco di parole per feste, da 3 giocatori in su. Gioca online, ognuno sul proprio telefono, oppure fai girare un solo telefono intorno al tavolo.\n\nIMPOSTORE\nTutti ricevono la stessa parola segreta. Tranne un giocatore, che scopre soltanto di essere l'impostore. A turno, ognuno dà un indizio. Troppo ovvio e l'impostore capisce tutto, troppo vago e sei tu a sembrare sospetto. Poi si vota.\n\nGIOCO DELLE DOMANDE\nTutti rispondono alla stessa domanda. Tranne un giocatore, che ne ha ricevuta un'altra di nascosto. Leggi le risposte, discutine e vota quella che non torna.\n\nNOVITÀ: GIOCA ONLINE\n• Crea una lobby e invita i tuoi amici\n• Ognuno entra dal proprio telefono, senza account\n• Vota dal telefono e accumula punti manche dopo manche\n• Un impostore scoperto ha un'ultima possibilità: indovinare la parola\n• Passa da un gioco all'altro senza lasciare la lobby\n\nSU UN SOLO TELEFONO\n• Passa il telefono e tieni premuto per vedere la tua parola\n• Funziona senza internet, perfetto in viaggio\n• Pronto in pochi secondi\n\nCOME VUOI TU\n• Tante categorie e mazzi di domande\n• Uno o più impostori, suggerimenti per l'impostore e altre regole\n• Scrivi le tue parole e le tue domande\n• 36 lingue\n\nGratis. Premium sblocca altre categorie e mazzi.\n\nTermini di utilizzo:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula\nInformativa sulla privacy:\nhttps://imposter-app.com/privacy",
+  "release_notes": "Gioca online\nOgnuno sul proprio telefono. Crea una lobby e condividi il codice.\n\nNuovo look\nLo stesso gioco, ridisegnato da zero.",
+  "version": "5.0.0",
+  "current_version_release_date": "2026-11-25T09:18:50Z",
+  "rating": 4.72133,
+  "rating_count": 750,
+  "minimum_os": "15.0",
+  "url": "https://apps.apple.com/it/app/trova-limpostore-party/id6745120053?uo=4",
+  "screenshot_urls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/f1/90/aef190d5-eb6b-9e33-d47a-38813d4803d2/1_iphone69_01_hero.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/41/c0/c341c007-aaa9-92f9-31b4-b8c1d0fc2678/1_iphone69_02_online.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/26/53/04265335-0cec-d9b0-6c3a-dbd3f194fa8c/1_iphone69_03_word.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/87/71/a78771ef-09b5-34c2-070c-473f5ecf0641/1_iphone69_04_vote.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/29/0d/c6290d86-f7f7-03f7-b08e-1b37b65c54fe/1_iphone69_05_question.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/36/8b/3e368b7c-b9bd-3648-7525-35e39e799d3d/1_iphone69_06_one_phone.png/320x480bb.jpg"
+  ]
+}
