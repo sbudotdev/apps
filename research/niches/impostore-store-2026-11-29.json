@@ -1,0 +1,2825 @@
+{
+ "fetched": "2026-11-29",
+ "method": "iTunes Search API (IT: impostore, gioco impostore, chi è l'impostore; US: imposter game, impostor game, imposter party game, imposter word game), filtered by name; In-App Purchases and privacy labels read from the public apps.apple.com page; flags = words found in the store description. Ratings: it/us = userRatingCount from search (null = not listed in that store's results).",
+ "apps": [
+  {
+   "id": 6745120053,
+   "name": "Trova l'Impostore - Party",
+   "dev": "Sven Vucak",
+   "it": 750,
+   "us": 100922,
+   "iap": "Yes",
+   "prices": [
+    "$2.99",
+    "$9.99",
+    "$3.99",
+    "$12.99"
+   ],
+   "privacy": [
+    "Data Linked to You"
+   ],
+   "flags": [
+    "account",
+    "premium",
+    "online"
+   ],
+   "released": "2025-05-18",
+   "updated": "2026-11-25",
+   "age": "12+",
+   "langs": 35
+  },
+  {
+   "id": 6746781192,
+   "name": "Imposter Who? - Gioco Parole",
+   "dev": "Sokak Technologies Inc.",
+   "it": 1174,
+   "us": 33094,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$19.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [],
+   "released": "2025-06-05",
+   "updated": "2026-11-19",
+   "age": "4+",
+   "langs": 48
+  },
+  {
+   "id": 6744290388,
+   "name": "Splash: Gioco Impostore",
+   "dev": "Cranberry Apps",
+   "it": 30926,
+   "us": 22612,
+   "iap": "Yes",
+   "prices": [
+    "$3.99",
+    "$24.99",
+    "$5.99",
+    "$5.99",
+    "$17.99",
+    "$24.99",
+    "$6.99",
+    "$17.99",
+    "$6.99",
+    "$5.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "weekly"
+   ],
+   "released": "2025-04-12",
+   "updated": "2026-11-23",
+   "age": "12+",
+   "langs": 10
+  },
+  {
+   "id": 6749012623,
+   "name": "Fakeit: Impostore Gioco",
+   "dev": "smak apps",
+   "it": 567,
+   "us": 28647,
+   "iap": "Yes",
+   "prices": [
+    "$7.99",
+    "$9.99",
+    "$7.99",
+    "$39.99",
+    "$49.99",
+    "$7.99",
+    "$39.99",
+    "$9.99",
+    "$2.99",
+    "$0.00"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2025-08-12",
+   "updated": "2026-11-25",
+   "age": "17+",
+   "langs": 25
+  },
+  {
+   "id": 1299191826,
+   "name": "Out of the Loop",
+   "dev": "Tasty Rook",
+   "it": null,
+   "us": 15528,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$1.99",
+    "$1.99",
+    "$4.99",
+    "$1.99",
+    "$1.99",
+    "$1.99",
+    "$1.99",
+    "$1.99",
+    "$4.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [],
+   "released": "2018-07-24",
+   "updated": "2025-03-20",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 1436433223,
+   "name": "Spia: Gioco dell'Impostore",
+   "dev": "Matvey Kavtorov",
+   "it": 1071,
+   "us": 10149,
+   "iap": "Yes",
+   "prices": [
+    "$4.49",
+    "$4.99",
+    "$5.99",
+    "$0.99",
+    "$0.99",
+    "$0.99",
+    "$0.99",
+    "$1.99",
+    "$24.99",
+    "$29.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "ads",
+    "subscription",
+    "account",
+    "premium",
+    "online"
+   ],
+   "released": "2018-09-22",
+   "updated": "2026-11-24",
+   "age": "17+",
+   "langs": 23
+  },
+  {
+   "id": 6748455155,
+   "name": "Impostore - Gioco della Spia",
+   "dev": "Cosmicode Lda",
+   "it": 2467,
+   "us": 7436,
+   "iap": "Yes",
+   "prices": [
+    "$6.99",
+    "$6.99",
+    "$6.99",
+    "$29.99",
+    "$6.99",
+    "$29.99",
+    "$6.99",
+    "$29.99",
+    "$9.99",
+    "$29.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [],
+   "released": "2025-09-01",
+   "updated": "2026-10-31",
+   "age": "4+",
+   "langs": 19
+  },
+  {
+   "id": 946882449,
+   "name": "Undercover®: Gioco da festa",
+   "dev": "Nahnu FZC",
+   "it": 2317,
+   "us": 3270,
+   "iap": "Yes",
+   "prices": [
+    "$5.99",
+    "$3.99",
+    "$4.99",
+    "$0.99",
+    "$2.99",
+    "$3.99",
+    "$3.99",
+    "$1.99",
+    "$3.99",
+    "$3.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "account",
+    "offline",
+    "online"
+   ],
+   "released": "2015-01-07",
+   "updated": "2026-11-14",
+   "age": "12+",
+   "langs": 44
+  },
+  {
+   "id": 6751252728,
+   "name": "BAM! - Giochi per Feste",
+   "dev": "Red Ocean Apps",
+   "it": 94,
+   "us": 2185,
+   "iap": "Yes",
+   "prices": [
+    "$9.99",
+    "$5.99",
+    "$19.99",
+    "$29.99",
+    "$34.99",
+    "$39.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "offline",
+    "online"
+   ],
+   "released": "2025-08-24",
+   "updated": "2026-08-29",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6754861642,
+   "name": "Imposter AI - Timer Party Game",
+   "dev": "Tomi Arakaki",
+   "it": null,
+   "us": 2047,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$59.99",
+    "$39.99",
+    "$29.99",
+    "$9.99",
+    "$19.99",
+    "$9.99",
+    "$4.99",
+    "$19.99",
+    "$7.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "account",
+    "premium",
+    "offline",
+    "online"
+   ],
+   "released": "2025-12-11",
+   "updated": "2026-10-09",
+   "age": "17+",
+   "langs": 1
+  },
+  {
+   "id": 6753783454,
+   "name": "Impostore: Gioco Faky",
+   "dev": "Prosperize",
+   "it": 11,
+   "us": 1478,
+   "iap": "Yes",
+   "prices": [
+    "$9.99",
+    "$7.99",
+    "$9.99",
+    "$39.99",
+    "$39.99",
+    "$39.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [],
+   "released": "2025-10-09",
+   "updated": "2026-08-16",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6751921938,
+   "name": "Imposter Game: Who Is It?",
+   "dev": "Calico Studio Inc.",
+   "it": null,
+   "us": 1367,
+   "iap": "Yes",
+   "prices": [
+    "$9.99",
+    "$14.99",
+    "$14.99",
+    "$49.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "premium",
+    "online"
+   ],
+   "released": "2025-09-10",
+   "updated": "2026-10-17",
+   "age": "12+",
+   "langs": 6
+  },
+  {
+   "id": 6503262430,
+   "name": "Social Gamebox: Impostore",
+   "dev": "Madami UG (haftungsbeschraenkt)",
+   "it": 94,
+   "us": 939,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$19.99",
+    "$19.99",
+    "$14.99",
+    "$34.99",
+    "$24.99",
+    "$4.99",
+    "$9.99",
+    "$24.99",
+    "$8.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "ads",
+    "premium",
+    "offline"
+   ],
+   "released": "2025-03-16",
+   "updated": "2026-11-27",
+   "age": "17+",
+   "langs": 26
+  },
+  {
+   "id": 1476978964,
+   "name": "TOZ - Giochi di gruppo",
+   "dev": "AFK Studio",
+   "it": 198,
+   "us": 648,
+   "iap": "Yes",
+   "prices": [
+    "$9.99",
+    "$5.99",
+    "$14.99",
+    "$4.99",
+    "$8.99",
+    "$44.99",
+    "$39.99",
+    "$9.99",
+    "$5.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "premium"
+   ],
+   "released": "2019-09-07",
+   "updated": "2026-11-23",
+   "age": "17+",
+   "langs": 29
+  },
+  {
+   "id": 6755313724,
+   "name": "The Imposter - Find the Fake",
+   "dev": "Mohammad Mahmoud",
+   "it": null,
+   "us": 599,
+   "iap": "Yes",
+   "prices": [
+    "$2.99",
+    "$5.99",
+    "$24.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2025-11-17",
+   "updated": "2026-05-13",
+   "age": "9+",
+   "langs": 1
+  },
+  {
+   "id": 6471489809,
+   "name": "Insight: Giochi di Gruppo",
+   "dev": "MWM",
+   "it": 585,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "3,99 €",
+    "7,99 €",
+    "3,99 €",
+    "2,99 €",
+    "39,99 €",
+    "69,99 €",
+    "14,99 €",
+    "17,99 €",
+    "99,99 €",
+    "99,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2023-12-21",
+   "updated": "2026-11-25",
+   "age": "17+",
+   "langs": 1
+  },
+  {
+   "id": 1562982547,
+   "name": "Impostor Party® Impostore",
+   "dev": "Jesus Calleja Rodriguez",
+   "it": 51,
+   "us": 518,
+   "iap": "Yes",
+   "prices": [
+    "$2.99",
+    "$19.99",
+    "$12.99",
+    "$2.99",
+    "$17.99",
+    "$2.99",
+    "$14.99",
+    "$1.99",
+    "$1.99",
+    "$4.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "premium",
+    "online"
+   ],
+   "released": "2023-04-23",
+   "updated": "2026-11-22",
+   "age": "9+",
+   "langs": 32
+  },
+  {
+   "id": 1566706783,
+   "name": "Spy: Spyfall Imposter Game",
+   "dev": "Pavel Shnyakin",
+   "it": null,
+   "us": 419,
+   "iap": "Yes",
+   "prices": [
+    "$3.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "online"
+   ],
+   "released": "2021-05-27",
+   "updated": "2026-11-25",
+   "age": "4+",
+   "langs": 7
+  },
+  {
+   "id": 6758348509,
+   "name": "Imposter Game, Gioco Impostore",
+   "dev": "Lumi Software B.V.",
+   "it": 1,
+   "us": 348,
+   "iap": "Yes",
+   "prices": [
+    "$12.99",
+    "$2.99",
+    "$7.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You"
+   ],
+   "flags": [],
+   "released": "2026-02-01",
+   "updated": "2026-11-18",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6759585687,
+   "name": "Imposter Game: Who is SpyParty",
+   "dev": "Octopus Internet Technology Co., Limited",
+   "it": null,
+   "us": 266,
+   "iap": "Yes",
+   "prices": [
+    "$9.99",
+    "$9.99",
+    "$39.99",
+    "$9.99",
+    "$9.99",
+    "$39.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "premium",
+    "offline"
+   ],
+   "released": "2026-03-18",
+   "updated": "2026-11-26",
+   "age": "4+",
+   "langs": 22
+  },
+  {
+   "id": 6755589571,
+   "name": "Impostore: Gioco della Spia",
+   "dev": "Shenzhen Force Mars Technology Co., Ltd.",
+   "it": 16,
+   "us": 242,
+   "iap": "Yes",
+   "prices": [
+    "$9.99",
+    "$9.99",
+    "$9.99",
+    "$7.99",
+    "$7.99",
+    "$9.99",
+    "$9.99",
+    "$9.99",
+    "$19.99",
+    "$59.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "premium",
+    "offline",
+    "online"
+   ],
+   "released": "2025-12-12",
+   "updated": "2026-11-17",
+   "age": "4+",
+   "langs": 16
+  },
+  {
+   "id": 6756220803,
+   "name": "Imposter Party Online",
+   "dev": "DF Tech Consulting AB",
+   "it": null,
+   "us": 213,
+   "iap": "Yes",
+   "prices": [
+    "$3.99",
+    "$24.99",
+    "$17.99",
+    "$12.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "premium",
+    "online"
+   ],
+   "released": "2025-12-12",
+   "updated": "2026-11-27",
+   "age": "4+",
+   "langs": 12
+  },
+  {
+   "id": 1547627152,
+   "name": "Spia gioco di carte da tavolo",
+   "dev": "Evgeniy Bujanivskiy",
+   "it": 194,
+   "us": 175,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$9.99",
+    "$19.99",
+    "$9.99",
+    "$4.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "account",
+    "online"
+   ],
+   "released": "2021-02-02",
+   "updated": "2026-09-24",
+   "age": "4+",
+   "langs": 47
+  },
+  {
+   "id": 6756641283,
+   "name": "Imposter Game -Spy",
+   "dev": "Pratik Khomane",
+   "it": null,
+   "us": 192,
+   "iap": "Yes",
+   "prices": [
+    "$2.99",
+    "$12.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "subscription",
+    "account"
+   ],
+   "released": "2025-12-30",
+   "updated": "2026-04-13",
+   "age": "17+",
+   "langs": 1
+  },
+  {
+   "id": 6754060300,
+   "name": "Spy Game: Who is Impostor",
+   "dev": "Zinance Inc.",
+   "it": 0,
+   "us": 185,
+   "iap": "Yes",
+   "prices": [
+    "$34.99",
+    "$9.99",
+    "$2.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "subscription",
+    "premium",
+    "online"
+   ],
+   "released": "2025-11-03",
+   "updated": "2026-11-18",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6752692059,
+   "name": "Imposter Game: Guess the Word",
+   "dev": "Mobistack Digital L.L.C-FZ",
+   "it": null,
+   "us": 143,
+   "iap": "Yes",
+   "prices": [
+    "$7.99",
+    "$39.99",
+    "$12.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "ads",
+    "no ads",
+    "subscription",
+    "account",
+    "premium",
+    "weekly",
+    "offline"
+   ],
+   "released": "2025-09-22",
+   "updated": "2026-11-11",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6756533285,
+   "name": "Imposter: Party & Group Games",
+   "dev": "Titun LLC",
+   "it": null,
+   "us": 132,
+   "iap": "Yes",
+   "prices": [
+    "$29.99",
+    "$3.99",
+    "$4.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [],
+   "released": "2025-12-15",
+   "updated": "2026-10-19",
+   "age": "4+",
+   "langs": 4
+  },
+  {
+   "id": 6741114640,
+   "name": "Imposter - Secret Word Game",
+   "dev": "Dirty Paws, LLC",
+   "it": null,
+   "us": 116,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [],
+   "released": "2025-01-30",
+   "updated": "2025-10-15",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6786653300,
+   "name": "Imposter Game: Find the Spy",
+   "dev": "artGS",
+   "it": null,
+   "us": 113,
+   "iap": "Yes",
+   "prices": [
+    "$7.99",
+    "$29.99",
+    "$7.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "premium",
+    "weekly",
+    "offline"
+   ],
+   "released": "2026-07-31",
+   "updated": "2026-11-14",
+   "age": "4+",
+   "langs": 3
+  },
+  {
+   "id": 6755490178,
+   "name": "Imposter Game: Bluffr",
+   "dev": "Steve Noel",
+   "it": null,
+   "us": 90,
+   "iap": "Yes",
+   "prices": [
+    "$2.99",
+    "$8.99",
+    "$4.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "account"
+   ],
+   "released": "2025-12-01",
+   "updated": "2026-11-23",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 1222278363,
+   "name": "Imposter Game: Word Wolf",
+   "dev": "Qdan Inc.",
+   "it": null,
+   "us": 88,
+   "iap": "Yes",
+   "prices": [
+    "$1.99",
+    "$0.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [],
+   "released": "2017-04-06",
+   "updated": "2026-11-26",
+   "age": "4+",
+   "langs": 15
+  },
+  {
+   "id": 6747424464,
+   "name": "Impostor Game Undercover Party",
+   "dev": "Snash UG (haftungsbeschraenkt)",
+   "it": 0,
+   "us": 86,
+   "iap": "Yes",
+   "prices": [
+    "$8.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2025-06-18",
+   "updated": "2026-11-18",
+   "age": "17+",
+   "langs": 1
+  },
+  {
+   "id": 6753169611,
+   "name": "Imposter Game : CapIt Impostor",
+   "dev": "Trendium Apps",
+   "it": null,
+   "us": 80,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$19.99",
+    "$1.99",
+    "$7.99",
+    "$19.99",
+    "$0.00",
+    "$39.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "account",
+    "weekly",
+    "online"
+   ],
+   "released": "2025-10-02",
+   "updated": "2026-01-27",
+   "age": "4+",
+   "langs": 13
+  },
+  {
+   "id": 6758611675,
+   "name": "Impostor Football",
+   "dev": "Andres Lafuente Scrosoppi",
+   "it": 72,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "14,99 €",
+    "17,99 €",
+    "3,99 €",
+    "5,99 €",
+    "9,99 €",
+    "1,99 €",
+    "2,99 €",
+    "7,99 €",
+    "0,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "abbonamento",
+    "account",
+    "premium"
+   ],
+   "released": "2026-02-04",
+   "updated": "2026-09-28",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6754635566,
+   "name": "Imposter Game: New Game Mafia",
+   "dev": "Blackstone AI (PTY) LTD",
+   "it": null,
+   "us": 69,
+   "iap": "Yes",
+   "prices": [
+    "$19.99",
+    "$4.99",
+    "$49.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "subscription",
+    "offline"
+   ],
+   "released": "2025-11-06",
+   "updated": "2026-09-17",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6449144532,
+   "name": "Splashin",
+   "dev": "PixelForge Studios LLC",
+   "it": 68,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "22,99 €",
+    "7,99 €",
+    "17,99 €",
+    "5,99 €",
+    "12,99 €",
+    "9,99 €",
+    "2,99 €",
+    "49,99 €",
+    "59,99 €",
+    "34,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te"
+   ],
+   "flags": [],
+   "released": "2023-07-10",
+   "updated": "2026-11-25",
+   "age": "12+",
+   "langs": 8
+  },
+  {
+   "id": 6754217449,
+   "name": "Impostore Verso",
+   "dev": "Craig Bicknell",
+   "it": 9,
+   "us": 66,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [],
+   "released": "2025-10-23",
+   "updated": "2026-11-10",
+   "age": "4+",
+   "langs": 51
+  },
+  {
+   "id": 6758616649,
+   "name": "Chi è l’impostore? Impostor",
+   "dev": "Uniqo Lab.",
+   "it": 25,
+   "us": 58,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [],
+   "released": "2026-02-20",
+   "updated": "2026-02-26",
+   "age": "12+",
+   "langs": 1
+  },
+  {
+   "id": 6756240120,
+   "name": "Blefo: Imposter Game",
+   "dev": "Orvap",
+   "it": null,
+   "us": 50,
+   "iap": "Yes",
+   "prices": [
+    "$7.99",
+    "$7.99",
+    "$19.99",
+    "$8.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "premium",
+    "online"
+   ],
+   "released": "2025-12-13",
+   "updated": "2026-08-28",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6755700602,
+   "name": "Imposter Game - Find the Liar",
+   "dev": "We Are Interfaces AB",
+   "it": null,
+   "us": 46,
+   "iap": "Yes",
+   "prices": [
+    "$14.99",
+    "$2.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "ad-free",
+    "premium",
+    "offline"
+   ],
+   "released": "2025-12-03",
+   "updated": "2026-10-16",
+   "age": "4+",
+   "langs": 21
+  },
+  {
+   "id": 6751657454,
+   "name": "Impostore: impostor word game",
+   "dev": "Jose Martins",
+   "it": 12,
+   "us": 36,
+   "iap": "Yes",
+   "prices": [
+    "$3.99",
+    "$49.99",
+    "$10.99",
+    "$1.99",
+    "$39.99",
+    "$7.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [],
+   "released": "2025-08-29",
+   "updated": "2026-08-17",
+   "age": "4+",
+   "langs": 6
+  },
+  {
+   "id": 6757628638,
+   "name": "Mr White - Imposter Game: MASK",
+   "dev": "Milan Lodariya",
+   "it": null,
+   "us": 34,
+   "iap": "Yes",
+   "prices": [
+    "$29.99",
+    "$4.99",
+    "$14.99",
+    "$29.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "subscription"
+   ],
+   "released": "2026-01-14",
+   "updated": "2026-04-01",
+   "age": "17+",
+   "langs": 9
+  },
+  {
+   "id": 6742512983,
+   "name": "Impostore Elite™ - Gioco Spia",
+   "dev": "Bohdan Ilkiv",
+   "it": 3,
+   "us": 27,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$9.99",
+    "$4.99",
+    "$4.99",
+    "$2.99",
+    "$2.99",
+    "$4.99",
+    "$7.99",
+    "$39.99",
+    "$2.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "ads",
+    "premium",
+    "online"
+   ],
+   "released": "2025-04-22",
+   "updated": "2026-11-20",
+   "age": "17+",
+   "langs": 40
+  },
+  {
+   "id": 6755744556,
+   "name": "Infiltrato: Trova la Spia",
+   "dev": "Mauro Pellonara",
+   "it": 25,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "4,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "account"
+   ],
+   "released": "2025-12-03",
+   "updated": "2026-08-09",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6755983762,
+   "name": "Impostore - Gioco di Parole",
+   "dev": "Yousuf Kazmi",
+   "it": 0,
+   "us": 14,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$1.99",
+    "$9.99",
+    "$19.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [],
+   "released": "2025-12-16",
+   "updated": "2026-07-11",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6755077866,
+   "name": "SUS - Who's the Spia ?",
+   "dev": "Juste Apps",
+   "it": 12,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "19,99 €",
+    "5,99 €"
+   ],
+   "privacy": [
+    "Dati non raccolti"
+   ],
+   "flags": [
+    "abbonamento",
+    "premium"
+   ],
+   "released": "2025-11-24",
+   "updated": "2026-04-19",
+   "age": "9+",
+   "langs": 32
+  },
+  {
+   "id": 6746042763,
+   "name": "Spia - Gioco dell'impostore!",
+   "dev": "Dmytro Cheverda",
+   "it": 11,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "6,99 €",
+    "3,99 €",
+    "8,99 €",
+    "39,99 €",
+    "22,99 €",
+    "29,99 €",
+    "2,99 €",
+    "9,99 €",
+    "15,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te"
+   ],
+   "flags": [],
+   "released": "2025-06-09",
+   "updated": "2026-03-05",
+   "age": "12+",
+   "langs": 13
+  },
+  {
+   "id": 6796481601,
+   "name": "SpyX Imposter Game: Word Party",
+   "dev": "Vanette's Place Global LLC",
+   "it": null,
+   "us": 9,
+   "iap": "Yes",
+   "prices": [
+    "$2.99",
+    "$9.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "premium",
+    "offline"
+   ],
+   "released": "2026-08-24",
+   "updated": "2026-08-24",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6472647759,
+   "name": "Who Is The Imposter?",
+   "dev": "FAMILEIGH LTD",
+   "it": 8,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "4,99 €",
+    "7,99 €",
+    "29,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te"
+   ],
+   "flags": [],
+   "released": "2023-12-27",
+   "updated": "2025-11-29",
+   "age": "12+",
+   "langs": 1
+  },
+  {
+   "id": 6756511163,
+   "name": "SHAM - Imposter Word Game",
+   "dev": "Mohammed Majid",
+   "it": null,
+   "us": 8,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2025-12-18",
+   "updated": "2025-12-27",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6757161327,
+   "name": "Impostor - Offline Party Game",
+   "dev": "Jon Fernandez Calvoecheaga",
+   "it": 7,
+   "us": null,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Dati non raccolti"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2026-02-08",
+   "updated": "2026-04-05",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6766948512,
+   "name": "Spy: imposter Game & Guess Who",
+   "dev": "Kirill Korniushchenkov",
+   "it": null,
+   "us": 7,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [],
+   "released": "2026-05-07",
+   "updated": "2026-09-14",
+   "age": "9+",
+   "langs": 1
+  },
+  {
+   "id": 6790261010,
+   "name": "Imposter Game: Who Is Fake?",
+   "dev": "Thinking Machine",
+   "it": null,
+   "us": 5,
+   "iap": "Yes",
+   "prices": [
+    "$6.99",
+    "$39.99",
+    "$9.99",
+    "$6.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "account"
+   ],
+   "released": "2026-07-13",
+   "updated": "2026-10-29",
+   "age": "4+",
+   "langs": 18
+  },
+  {
+   "id": 6757858367,
+   "name": "Imposter Game: Spy, Fake Word",
+   "dev": "Dhirajlal Zalavadiya",
+   "it": null,
+   "us": 5,
+   "iap": "Yes",
+   "prices": [
+    "$2.99",
+    "$19.99",
+    "$9.99",
+    "$6.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2026-01-23",
+   "updated": "2026-09-11",
+   "age": "4+",
+   "langs": 36
+  },
+  {
+   "id": 6760589001,
+   "name": "Imposter Game: Who Is The Liar",
+   "dev": "Vladislav Volkov",
+   "it": null,
+   "us": 5,
+   "iap": "Yes",
+   "prices": [
+    "$2.99",
+    "$17.99",
+    "$3.99",
+    "$19.99",
+    "$9.99",
+    "$4.99",
+    "$2.99",
+    "$5.99",
+    "$24.99",
+    "$9.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "weekly",
+    "offline"
+   ],
+   "released": "2026-04-02",
+   "updated": "2026-05-01",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6758053752,
+   "name": "Impostore",
+   "dev": "Vanilla b.v.",
+   "it": 4,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "9,99 €",
+    "9,99 €",
+    "4,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te"
+   ],
+   "flags": [
+    "abbonamento",
+    "pubblicità",
+    "premium"
+   ],
+   "released": "2026-02-19",
+   "updated": "2026-05-20",
+   "age": "9+",
+   "langs": 21
+  },
+  {
+   "id": 6773173097,
+   "name": "Deceivr: Imposter Party Game",
+   "dev": "Olivier Devaux",
+   "it": null,
+   "us": 4,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$2.99",
+    "$0.99"
+   ],
+   "privacy": [
+    "Data Linked to You"
+   ],
+   "flags": [
+    "ads",
+    "no ads"
+   ],
+   "released": "2026-06-09",
+   "updated": "2026-11-20",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6755319338,
+   "name": "Imposter Game - Word Party",
+   "dev": "Fahd Hasieh",
+   "it": null,
+   "us": 4,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$24.99"
+   ],
+   "privacy": [
+    "Data Linked to You"
+   ],
+   "flags": [
+    "online"
+   ],
+   "released": "2025-11-23",
+   "updated": "2026-04-26",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6754171834,
+   "name": "Chi è l'Impostore? - Party",
+   "dev": "Dario Bruzzese",
+   "it": 3,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "2,99 €",
+    "4,99 €",
+    "0,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "pubblicità",
+    "online"
+   ],
+   "released": "2025-10-21",
+   "updated": "2026-01-07",
+   "age": "9+",
+   "langs": 1
+  },
+  {
+   "id": 6765938287,
+   "name": "Impostore: Gioco da festa",
+   "dev": "Janusz Dzieciol",
+   "it": 3,
+   "us": 3,
+   "iap": "Yes",
+   "prices": [
+    "$3.69",
+    "$26.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [],
+   "released": "2026-05-11",
+   "updated": "2026-10-09",
+   "age": "12+",
+   "langs": 20
+  },
+  {
+   "id": 1157403562,
+   "name": "Splash Online - سبلاش اون لاين",
+   "dev": "Landmark Group",
+   "it": 3,
+   "us": null,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [],
+   "released": "2016-11-23",
+   "updated": "2026-10-02",
+   "age": "4+",
+   "langs": 2
+  },
+  {
+   "id": 6758618075,
+   "name": "Gioco impostore: Chi è la Spia",
+   "dev": "JoyWay LTD",
+   "it": 3,
+   "us": null,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Dati non collegati a te"
+   ],
+   "flags": [],
+   "released": "2026-02-27",
+   "updated": "2026-02-27",
+   "age": "12+",
+   "langs": 15
+  },
+  {
+   "id": 6759282452,
+   "name": "Who is The Imposter? - SpyOut",
+   "dev": "Gami Kushkumar Rajeshbhai",
+   "it": null,
+   "us": 3,
+   "iap": "Yes",
+   "prices": [
+    "$7.99",
+    "$9.99",
+    "$39.99",
+    "$19.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "subscription"
+   ],
+   "released": "2026-02-24",
+   "updated": "2026-03-26",
+   "age": "17+",
+   "langs": 9
+  },
+  {
+   "id": 6757995242,
+   "name": "Impostor Words: Party Game",
+   "dev": "Ramiro Gioia",
+   "it": null,
+   "us": 3,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$1.49",
+    "$2.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2026-01-24",
+   "updated": "2026-11-05",
+   "age": "4+",
+   "langs": 6
+  },
+  {
+   "id": 6742362491,
+   "name": "Spy - Chi è l'Impostore?",
+   "dev": "TACETTIN BURAK Tosun",
+   "it": 2,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "2,99 €",
+    "22,99 €",
+    "5,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [],
+   "released": "2025-02-25",
+   "updated": "2026-11-19",
+   "age": "4+",
+   "langs": 7
+  },
+  {
+   "id": 6748438845,
+   "name": "Spia Party: Gioco di Società",
+   "dev": "Arsen Vardanyan",
+   "it": 2,
+   "us": null,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Dati non raccolti"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2025-07-22",
+   "updated": "2025-07-22",
+   "age": "4+",
+   "langs": 7
+  },
+  {
+   "id": 6765522972,
+   "name": "Chi è l'Impostore - Imposto",
+   "dev": "Gokhan Cnar",
+   "it": 1,
+   "us": 2,
+   "iap": "Yes",
+   "prices": [
+    "$5.99",
+    "$39.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "premium",
+    "offline"
+   ],
+   "released": "2026-06-17",
+   "updated": "2026-07-27",
+   "age": "12+",
+   "langs": 10
+  },
+  {
+   "id": 6756626902,
+   "name": "Guess the Impostor",
+   "dev": "Jose Miguel Bruce Araya",
+   "it": null,
+   "us": 2,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [],
+   "released": "2026-01-03",
+   "updated": "2026-05-24",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6808791055,
+   "name": "Imposter Game: Party Faker",
+   "dev": "MUHAMMAD IBRAHIM AWAB",
+   "it": null,
+   "us": 2,
+   "iap": "Yes",
+   "prices": [
+    "$29.99",
+    "$1.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "subscription",
+    "account"
+   ],
+   "released": "2026-09-15",
+   "updated": "2026-09-20",
+   "age": "9+",
+   "langs": 1
+  },
+  {
+   "id": 6751100410,
+   "name": "Chi è la Spy - Gioco di parole",
+   "dev": "GAVA Group AB",
+   "it": 1,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "1,99 €",
+    "3,99 €",
+    "34,99 €"
+   ],
+   "privacy": [
+    "Dati non raccolti"
+   ],
+   "flags": [
+    "account",
+    "premium"
+   ],
+   "released": "2025-08-21",
+   "updated": "2026-11-23",
+   "age": "4+",
+   "langs": 22
+  },
+  {
+   "id": 6768711770,
+   "name": "Impostore Game: Impostix",
+   "dev": "Elmond",
+   "it": 1,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "6,99 €",
+    "6,99 €",
+    "44,99 €",
+    "5,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2026-06-13",
+   "updated": "2026-06-27",
+   "age": "4+",
+   "langs": 75
+  },
+  {
+   "id": 6758618295,
+   "name": "Impostore Parole!",
+   "dev": "OnMobi",
+   "it": 1,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "5,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2026-02-12",
+   "updated": "2026-05-18",
+   "age": "4+",
+   "langs": 7
+  },
+  {
+   "id": 6820117723,
+   "name": "Sgamo: Gioco dell'Impostore",
+   "dev": "Gabriele Menghi",
+   "it": 1,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "4,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "abbonamento",
+    "pubblicità",
+    "account",
+    "premium",
+    "offline"
+   ],
+   "released": "2026-10-09",
+   "updated": "2026-11-25",
+   "age": "12+",
+   "langs": 1
+  },
+  {
+   "id": 6760336172,
+   "name": "Impostore (Gioco di parole)",
+   "dev": "Roberto Garcia Pardo",
+   "it": 1,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "0,99 €",
+    "0,99 €",
+    "1,99 €",
+    "1,99 €",
+    "1,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "account",
+    "online"
+   ],
+   "released": "2026-04-05",
+   "updated": "2026-11-07",
+   "age": "17+",
+   "langs": 1
+  },
+  {
+   "id": 6756907877,
+   "name": "Imposter Game: Bluff & Vote",
+   "dev": "Harpreet Chahal",
+   "it": null,
+   "us": 1,
+   "iap": "Yes",
+   "prices": [
+    "$4.99"
+   ],
+   "privacy": [
+    "Data Linked to You"
+   ],
+   "flags": [
+    "account",
+    "sign in",
+    "premium",
+    "offline"
+   ],
+   "released": "2026-01-13",
+   "updated": "2026-10-16",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6758195482,
+   "name": "Imposter - Fun Party Game",
+   "dev": "Rikita Jain",
+   "it": null,
+   "us": 1,
+   "iap": "Yes",
+   "prices": [
+    "$9.99",
+    "$0.99",
+    "$2.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "account",
+    "premium",
+    "offline",
+    "online"
+   ],
+   "released": "2026-02-26",
+   "updated": "2026-09-26",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6756240916,
+   "name": "Imposter: Trendy Party Game",
+   "dev": "JACKIE THANH NGUYEN",
+   "it": null,
+   "us": 1,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [],
+   "released": "2025-12-09",
+   "updated": "2025-12-09",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6756481755,
+   "name": "Sus: Imposter Party Game",
+   "dev": "Sukhtumur Narantuya",
+   "it": null,
+   "us": 1,
+   "iap": "Yes",
+   "prices": [
+    "$24.99",
+    "$4.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2026-03-12",
+   "updated": "2026-07-24",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6791315339,
+   "name": "Spy: Imposter Party Game",
+   "dev": "Amirmahdi Fathi",
+   "it": null,
+   "us": 1,
+   "iap": "Yes",
+   "prices": [
+    "$14.99",
+    "$24.99",
+    "$2.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "ads",
+    "premium",
+    "offline"
+   ],
+   "released": "2026-07-22",
+   "updated": "2026-11-11",
+   "age": "4+",
+   "langs": 7
+  },
+  {
+   "id": 6503277933,
+   "name": "Who's Fake: Imposter Game",
+   "dev": "Aakash Regmi",
+   "it": null,
+   "us": 1,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "ads",
+    "no ads",
+    "account",
+    "login",
+    "offline",
+    "online"
+   ],
+   "released": "2024-05-29",
+   "updated": "2026-08-30",
+   "age": "9+",
+   "langs": 1
+  },
+  {
+   "id": 6758869970,
+   "name": "Imposter: Word Game",
+   "dev": "Caio Alexandre Martins Pratali",
+   "it": null,
+   "us": 1,
+   "iap": "Yes",
+   "prices": [
+    "$0.00"
+   ],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "ads",
+    "no ads"
+   ],
+   "released": "2026-02-24",
+   "updated": "2026-05-18",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 1609011385,
+   "name": "Robber Imposter",
+   "dev": "Tran Thi Bao Nguyen",
+   "it": null,
+   "us": 1,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [],
+   "released": "2022-02-09",
+   "updated": "2022-02-27",
+   "age": "12+",
+   "langs": 39
+  },
+  {
+   "id": 784258202,
+   "name": "Chi è l'Impostore?",
+   "dev": "William Entriken",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "0,99 €"
+   ],
+   "privacy": [
+    "Dati non raccolti"
+   ],
+   "flags": [],
+   "released": "2013-12-24",
+   "updated": "2026-10-13",
+   "age": "9+",
+   "langs": 34
+  },
+  {
+   "id": 6759916073,
+   "name": "Chi è l'Impostore? Party Game",
+   "dev": "Artur Kolesnykov",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "7,99 €",
+    "49,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te"
+   ],
+   "flags": [
+    "abbonamento",
+    "account",
+    "offline"
+   ],
+   "released": "2026-03-10",
+   "updated": "2026-03-11",
+   "age": "4+",
+   "langs": 33
+  },
+  {
+   "id": 6760088496,
+   "name": "Chi è l'Impostore? Il Gioco IA",
+   "dev": "BAKI UCAN",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "3,99 €",
+    "5,99 €",
+    "29,99 €",
+    "3,99 €",
+    "3,99 €",
+    "22,99 €",
+    "2,99 €",
+    "89,99 €",
+    "22,99 €",
+    "39,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te"
+   ],
+   "flags": [
+    "abbonamento",
+    "pubblicità",
+    "account",
+    "offline"
+   ],
+   "released": "2026-04-10",
+   "updated": "2026-10-29",
+   "age": "4+",
+   "langs": 21
+  },
+  {
+   "id": 6800379229,
+   "name": "Chi è l'Impostore? Gioco",
+   "dev": "Icke Midia Ltda",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "29,99 €",
+    "4,99 €",
+    "44,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "abbonamento",
+    "account",
+    "premium",
+    "online"
+   ],
+   "released": "2026-08-18",
+   "updated": "2026-11-09",
+   "age": "12+",
+   "langs": 18
+  },
+  {
+   "id": 6829238414,
+   "name": "Chi è l'impostore? Hain Kim",
+   "dev": "Irmak Kurucu",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "2,99 €",
+    "17,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te"
+   ],
+   "flags": [
+    "abbonamento",
+    "pubblicità",
+    "account",
+    "premium",
+    "online"
+   ],
+   "released": "2026-11-06",
+   "updated": "2026-11-20",
+   "age": "9+",
+   "langs": 10
+  },
+  {
+   "id": 6825129207,
+   "name": "Trova l'Impostore - La Spia",
+   "dev": "Achraf Cheikhi",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "59,99 €",
+    "8,99 €"
+   ],
+   "privacy": [
+    "Dati non raccolti"
+   ],
+   "flags": [
+    "pubblicità",
+    "account",
+    "offline"
+   ],
+   "released": "2026-11-05",
+   "updated": "2026-11-05",
+   "age": "9+",
+   "langs": 1
+  },
+  {
+   "id": 6758239949,
+   "name": "L'Impostore: Gioco di Bluff",
+   "dev": "Adam Daniel Szalai",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "3,99 €",
+    "9,99 €"
+   ],
+   "privacy": [
+    "Dati non raccolti"
+   ],
+   "flags": [
+    "premium",
+    "offline"
+   ],
+   "released": "2026-02-02",
+   "updated": "2026-04-01",
+   "age": "4+",
+   "langs": 38
+  },
+  {
+   "id": 6759370886,
+   "name": "Gioco Impostore: Scova la Spia",
+   "dev": "Boris Mikic",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "9,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te"
+   ],
+   "flags": [
+    "online"
+   ],
+   "released": "2026-09-15",
+   "updated": "2026-11-15",
+   "age": "17+",
+   "langs": 2
+  },
+  {
+   "id": 6832191716,
+   "name": "SLY Imposter: chi è la spia?",
+   "dev": "Hypetive",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "9,99 €",
+    "44,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "account",
+    "offline"
+   ],
+   "released": "2026-11-14",
+   "updated": "2026-11-27",
+   "age": "17+",
+   "langs": 34
+  },
+  {
+   "id": 6752035991,
+   "name": "LieTime: Gioco dell’impostore",
+   "dev": "RAW IT CONSULTING, Sl",
+   "it": 0,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$5.99",
+    "$11.99",
+    "$17.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "ad-free",
+    "subscription",
+    "account",
+    "premium",
+    "offline"
+   ],
+   "released": "2025-09-22",
+   "updated": "2026-02-02",
+   "age": "17+",
+   "langs": 1
+  },
+  {
+   "id": 6784205436,
+   "name": "Impostore – Trova la Spia",
+   "dev": "GIAN LORENZO TAURCHINI",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "3,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "account",
+    "offline"
+   ],
+   "released": "2026-08-14",
+   "updated": "2026-09-30",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6838510096,
+   "name": "Caught Out: Impostore e Spia",
+   "dev": "Omer Cagri Sarigol",
+   "it": 0,
+   "us": null,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Dati non collegati a te"
+   ],
+   "flags": [
+    "pubblicità",
+    "account",
+    "offline"
+   ],
+   "released": "2026-11-25",
+   "updated": "2026-11-25",
+   "age": "4+",
+   "langs": 9
+  },
+  {
+   "id": 6816237874,
+   "name": "Impostor: gioco di gruppo",
+   "dev": "Roberto Zoco",
+   "it": 0,
+   "us": null,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Dati non raccolti"
+   ],
+   "flags": [
+    "pubblicità",
+    "account",
+    "offline",
+    "online"
+   ],
+   "released": "2026-10-07",
+   "updated": "2026-10-08",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6837314095,
+   "name": "Fiafia: Impostore tra amici",
+   "dev": "MARCO D'ALESSIO",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "7,99 €",
+    "6,99 €",
+    "14,99 €",
+    "4,99 €"
+   ],
+   "privacy": [
+    "Dati non collegati a te"
+   ],
+   "flags": [
+    "abbonamento",
+    "pubblicità",
+    "account",
+    "premium"
+   ],
+   "released": "2026-11-20",
+   "updated": "2026-11-24",
+   "age": "12+",
+   "langs": 5
+  },
+  {
+   "id": 6812691328,
+   "name": "Impostor - Chi mente?",
+   "dev": "Adrian Cabala",
+   "it": 0,
+   "us": null,
+   "iap": "Sì",
+   "prices": [
+    "1,99 €",
+    "6,99 €",
+    "9,99 €",
+    "0,99 €",
+    "0,99 €",
+    "0,99 €",
+    "0,99 €",
+    "0,99 €",
+    "0,99 €",
+    "0,99 €"
+   ],
+   "privacy": [
+    "Dati collegati a te",
+    "Dati non collegati a te",
+    "Dati utilizzati per monitorarti"
+   ],
+   "flags": [
+    "pubblicità",
+    "account",
+    "offline"
+   ],
+   "released": "2026-09-21",
+   "updated": "2026-11-20",
+   "age": "17+",
+   "langs": 1
+  },
+  {
+   "id": 6759705753,
+   "name": "Imposter",
+   "dev": "Jose Delgado",
+   "it": 0,
+   "us": null,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Dati non raccolti"
+   ],
+   "flags": [],
+   "released": "2026-02-27",
+   "updated": "2026-03-04",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6791765694,
+   "name": "Imposter Game: Spy & Liar",
+   "dev": "Gain Ovuta",
+   "it": null,
+   "us": 0,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "ads",
+    "no ads",
+    "offline"
+   ],
+   "released": "2026-07-29",
+   "updated": "2026-09-24",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6793972884,
+   "name": "Imposter Game - Play Spy Word",
+   "dev": "APPLOX",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$9.99",
+    "$39.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "offline",
+    "online"
+   ],
+   "released": "2026-08-12",
+   "updated": "2026-08-14",
+   "age": "4+",
+   "langs": 11
+  },
+  {
+   "id": 6818835548,
+   "name": "Imposter Game - Two Faced",
+   "dev": "Gagandeep Singh Taneja",
+   "it": null,
+   "us": 0,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "ads",
+    "no ads",
+    "offline"
+   ],
+   "released": "2026-11-06",
+   "updated": "2026-11-20",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6774054042,
+   "name": "Imposter Game: Blendin",
+   "dev": "Sayra Deraiya",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$29.99"
+   ],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [],
+   "released": "2026-08-31",
+   "updated": "2026-11-22",
+   "age": "17+",
+   "langs": 37
+  },
+  {
+   "id": 6760600870,
+   "name": "Imposter Game - Party Version",
+   "dev": "Ahmed El Shorman",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$5.99",
+    "$1.99",
+    "$29.99",
+    "$2.99",
+    "$1.99",
+    "$1.99",
+    "$1.99",
+    "$1.99",
+    "$1.99",
+    "$1.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [],
+   "released": "2026-06-05",
+   "updated": "2026-11-29",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6759613495,
+   "name": "Imposter Game - Infiltrate",
+   "dev": "LMT Digital Creations",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$2.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2026-02-26",
+   "updated": "2026-03-14",
+   "age": "4+",
+   "langs": 4
+  },
+  {
+   "id": 6809195528,
+   "name": "Imposter Game: Who's the Liar?",
+   "dev": "HAZAL YAVUZ OZSUPHANDAG",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$39.99",
+    "$4.99"
+   ],
+   "privacy": [
+    "Data Linked to You"
+   ],
+   "flags": [
+    "account",
+    "premium",
+    "offline",
+    "online"
+   ],
+   "released": "2026-11-03",
+   "updated": "2026-11-03",
+   "age": "12+",
+   "langs": 1
+  },
+  {
+   "id": 6799644373,
+   "name": "Time Imposter",
+   "dev": "CHRISTER ERIK IVERSEN",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$2.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "ads",
+    "no ads",
+    "subscription"
+   ],
+   "released": "2026-09-17",
+   "updated": "2026-09-17",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6791052292,
+   "name": "Imposter Game: Party Word Game",
+   "dev": "DN Apps LLC",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$8.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "subscription",
+    "account",
+    "premium",
+    "weekly",
+    "offline"
+   ],
+   "released": "2026-07-22",
+   "updated": "2026-08-07",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6762190167,
+   "name": "Imposter AI: Word Party Game",
+   "dev": "Suneet Nangia",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$1.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [],
+   "released": "2026-05-12",
+   "updated": "2026-08-27",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6800213642,
+   "name": "Imposter Who: Party Game",
+   "dev": "Himanshu Visroliya",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$1.99",
+    "$0.79",
+    "$7.99",
+    "$0.99"
+   ],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "ads",
+    "no ads",
+    "subscription",
+    "account",
+    "weekly"
+   ],
+   "released": "2026-09-08",
+   "updated": "2026-10-28",
+   "age": "12+",
+   "langs": 1
+  },
+  {
+   "id": 6756503398,
+   "name": "Imposter Word Party",
+   "dev": "Tommy Riquet",
+   "it": null,
+   "us": 0,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Not Collected"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2025-12-17",
+   "updated": "2026-01-11",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6767362244,
+   "name": "SUSS: Imposter Party Game",
+   "dev": "Silineon",
+   "it": null,
+   "us": 0,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Not Linked to You"
+   ],
+   "flags": [
+    "ads",
+    "no ads",
+    "subscription",
+    "account",
+    "offline"
+   ],
+   "released": "2026-11-06",
+   "updated": "2026-11-26",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6758204954,
+   "name": "The Imposter - word game",
+   "dev": "Vanguard Games",
+   "it": null,
+   "us": 0,
+   "iap": "No",
+   "prices": [],
+   "privacy": [
+    "Data Linked to You"
+   ],
+   "flags": [
+    "offline"
+   ],
+   "released": "2026-01-26",
+   "updated": "2026-01-28",
+   "age": "4+",
+   "langs": 1
+  },
+  {
+   "id": 6796614340,
+   "name": "LiarLoop: Imposter Party Game",
+   "dev": "Mehmet Fatih icin",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$9.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "ads",
+    "subscription",
+    "account",
+    "premium",
+    "offline",
+    "online"
+   ],
+   "released": "2026-09-22",
+   "updated": "2026-11-13",
+   "age": "4+",
+   "langs": 12
+  },
+  {
+   "id": 6757150532,
+   "name": "Impostor Hunt – Party Game",
+   "dev": "Giulio Mignemi",
+   "it": null,
+   "us": 0,
+   "iap": "Yes",
+   "prices": [
+    "$4.99",
+    "$19.99"
+   ],
+   "privacy": [
+    "Data Linked to You",
+    "Data Not Linked to You",
+    "Data Used to Track You"
+   ],
+   "flags": [
+    "online"
+   ],
+   "released": "2026-01-08",
+   "updated": "2026-01-09",
+   "age": "4+",
+   "langs": 1
+  }
+ ]
+}

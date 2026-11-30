@@ -1,0 +1,32 @@
+{
+  "id": "1613196709",
+  "name": "Preventivi facili",
+  "developer": "Stefano Tasinato",
+  "bundle_id": "com.bigbear.easyestimates.easyEstimatesFlutter",
+  "store_country": "it",
+  "ranks": {},
+  "price": 0.0,
+  "formatted_price": "Gratis",
+  "currency": "EUR",
+  "genre": "Finance",
+  "genres": [
+    "Finanza",
+    "Produttività"
+  ],
+  "description": "Stai perdendo clienti (e tempo) ogni volta che fai un preventivo senza usare Preventivi Facili.\n\nSai qual è il momento peggiore quando fai un preventivo?\n\nNon è quando il cliente dice “ci penso”.\nNon è quando ti chiede di abbassare il prezzo.\nE non è nemmeno quando non risponde più.\n\nÈ quel momento in cui realizzi che hai perso ore a creare un preventivo.\nOre che potevi dedicare a trovare nuovi clienti o a portare avanti il tuo lavoro.\n\nMa perché succede?\n\nPerché stai usando un metodo lento, complicato e inefficiente.\nCarta, Excel, fogli volanti… Tutte cose che ti fanno solo perdere tempo e credibilità.\n\nE qui entra in gioco Preventivi Facili.\n\nImmagina questo:\n\nUn cliente ti chiede un preventivo.\nIn meno di 2 minuti, lo crei direttamente dal tuo smartphone o tablet.\nLo personalizzi con il tuo logo, le tue tasse e i tuoi termini.\nLo invii al cliente via email in formato PDF.\nSemplice, vero?\n\nSai qual è l'errore che commettono molti professionisti e artigiani?\nPensano che \"ci metto un po’ di più, ma va bene così\".\n\nNon va bene.\n\nOgni minuto sprecato con metodi vecchi e lenti è tempo sottratto alla tua attività e ai tuoi guadagni.\n\nCon Preventivi Facili, tutto cambia:\n\nCrei preventivi istantaneamente.\nGestisci i tuoi clienti con un sistema integrato.\nPersonalizzi tasse, termini e condizioni senza complicazioni.\nArchivi e aggiorni i tuoi preventivi in pochi secondi.\nE sai la cosa migliore?\nOgni preventivo è un’opportunità per fare una grande impressione.\nCon il tuo logo e una grafica professionale, conquisterai la fiducia del cliente già dal primo clic.\n\nCosa aspetti?\nOgni giorno senza Preventivi Facili è un giorno in cui stai perdendo tempo e clienti.\n\nScarica l’app oggi e scopri come fare preventivi diventi rapido, intuitivo e, sì, anche divertente.\n\nScarica Preventivi Facili ora.\n\nP.S. Sei scettico? Prova Preventivi Facili gratis. Scommettiamo che non tornerai mai più ai vecchi metodi.\n\nCosa dicono di noi:\n\"Questa app per creare preventivi è una svolta per la mia attività di freelancer.\"\n\"Come idraulico, ho provato molti strumenti, ma questo è il più facile per creare preventivi.\"\n\"Creare preventivi è facilissimo, la uso principalmente da tablet\"\n\n\nPrivacy Policy:\nhttps://www.blog.preventivifacili.cloud/privacy-policy/\n\nTermini di utilizzo:\nhttps://www.blog.preventivifacili.cloud/terms-conditions/",
+  "release_notes": "• Notifiche: ricevi novità, offerte e avvisi importanti direttamente sul telefono. Puoi attivarle o disattivarle quando vuoi da Impostazioni › Notifiche.\n• Toccando una notifica si apre subito la pagina giusta dell'app.\n• Correzioni di errori e miglioramenti.",
+  "version": "2.6.36",
+  "current_version_release_date": "2026-11-24T22:10:31Z",
+  "rating": 4.69643,
+  "rating_count": 168,
+  "minimum_os": "15.0",
+  "url": "https://apps.apple.com/it/app/preventivi-facili/id1613196709?uo=4",
+  "screenshot_urls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/23/d0/9723d020-c905-742b-fc80-e46c1fefe760/01_home.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/be/48/05be4810-2511-42e2-83ba-484d2b4d12d3/02_clients.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/b8/ca/7cb8ca38-229a-031c-76f3-84725206e19e/03_create.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/c2/53/2cc25363-d96c-a6f5-e9d0-1a73797e5334/04_preview.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/2c/85/292c8585-e460-20cf-a49b-0c876227f17a/05_status_sheet.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/23/d0/b623d004-8e5c-f04f-3674-ee16abe12244/06_warehouse.png/320x480bb.jpg"
+  ]
+}

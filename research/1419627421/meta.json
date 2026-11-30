@@ -1,0 +1,36 @@
+{
+  "id": "1419627421",
+  "name": "Fatture, preventivi e bollette",
+  "developer": "Bookipi Pty Ltd",
+  "bundle_id": "bookipi.invoice.maker.estimate.billing.2go",
+  "store_country": "it",
+  "ranks": {},
+  "price": 0.0,
+  "formatted_price": "Gratis",
+  "currency": "EUR",
+  "genre": "Business",
+  "genres": [
+    "Economia",
+    "Finanza"
+  ],
+  "description": "Creatore di Fatture GRATUITO—Bookipi è l’app di fatturazione n.1, pluripremiata, per le piccole imprese. Prova il modo più intelligente e semplice per creare fatture, preventivi e ricevute. Oltre 2.500.000 freelance e imprenditori in tutto il mondo si affidano a Bookipi.\n\nCome può un generatore di fatture gratuito aiutare le piccole imprese nella contabilità?\nLe fatture e i preventivi di Bookipi eliminano lo stress della contabilità per la tua piccola impresa automatizzando la creazione delle fatture, il monitoraggio dei pagamenti e la gestione dei registri, tutto in un’unica app semplice.\n\n• Crea e invia fatture, preventivi e ricevute in meno di due minuti. I tuoi primi tre documenti sono completamente gratuiti.\n\n• Ricevi notifiche in tempo reale quando i clienti leggono, pagano o saltano una fattura. Saprai sempre dove sono i tuoi soldi.\n\n• Automatizza i promemoria di pagamento per essere pagato puntualmente, ogni volta.\n\n• Accetta pagamenti tramite le tue fatture con carta di credito, portafoglio digitale o pagamenti contactless.\n\n• Esporta report PDF per semplificare la dichiarazione dei redditi e la contabilità, organizzati per mese, cliente o articolo.\n\nCon Bookipi puoi creare e inviare fatture all’istante, ricevere pagamenti più velocemente e mantenere organizzate le finanze della tua attività. Basta aggiungere i dettagli del cliente, scegliere i tuoi servizi o prodotti e toccare invia. Perfetto per professionisti sempre in movimento: freelance, appaltatori, artigiani, fornitori di servizi digitali e altri ancora.\n\nLa nostra app gratuita per la fatturazione esegue il backup sicuro dei tuoi documenti nel cloud, rendendoli accessibili e protetti su tutti i tuoi dispositivi.\n\nPerché Bookipi è la migliore app di fatturazione per piccole imprese e freelance?\nBookipi elimina le complicazioni nella gestione delle fatture e dei pagamenti: ogni transazione richiede solo pochi secondi.\n\nCreatore di fatture senza sforzo\nCrea e invia fatture professionali direttamente dal tuo telefono, così puoi fatturare i clienti ovunque ti trovi. Ricevi notifiche istantanee per le fatture pagate e quelle in sospeso.\n\nApp integrata per preventivi e stime\nCrea facilmente preventivi per i clienti, poi trasformali in fatture con un solo tocco. Nessuna doppia registrazione necessaria.\n\nProgramma fatture ricorrenti\nImposta fatture automatiche per clienti abituali o progetti continuativi. Non perdere mai un ciclo di fatturazione e risparmia tempo sulle attività ripetitive.\n\nTap to Pay su iPhone – Disponibile per tutti in USA, UK e Australia\nTrasforma il tuo telefono in un terminale senza configurazioni aggiuntive. Accetta pagamenti contactless di persona con un semplice tocco sullo schermo.\n\nI migliori metodi di pagamento disponibili\nAccetta pagamenti tramite le principali carte di credito e portafogli digitali come Visa, MasterCard, American Express e PayPal.\n\nCreatore di ricevute con un clic\nInvia ricevute subito dopo aver registrato un pagamento, tieni aggiornati i tuoi clienti e organizza i tuoi registri senza passaggi aggiuntivi.\n\nAltre funzionalità per fatture, preventivi e ricevute migliori\n• Sincronizzazione automatica tra dispositivi e app web.\n• Fattura per ore lavorate, servizi, prodotti o per traguardo.\n• Addebita le commissioni delle carte di credito ai clienti.\n• Importa i dettagli dei clienti dalla rubrica.\n• Effettua chiamate o invia email direttamente dalla lista clienti.\n• Invia promemoria per pagamenti scaduti.\n\nBookipi aggiorna costantemente la sua app gratuita per la fatturazione e sviluppa nuove funzionalità. Se hai domande o suggerimenti, contattaci sul nostro sito: https://bookipi.com/\n\nTermini di servizio: https://bookipi.com/terms-of-service\nInformativa sulla privacy: https://bookipi.com/privacy-policy",
+  "release_notes": "Correzione della sincronizzazione bancaria",
+  "version": "1.4.88",
+  "current_version_release_date": "2026-11-12T19:15:17Z",
+  "rating": 4.87864,
+  "rating_count": 206,
+  "minimum_os": "15.1",
+  "url": "https://apps.apple.com/it/app/fatture-preventivi-e-bollette/id1419627421?uo=4",
+  "screenshot_urls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/c9/68/bbc968ac-a7af-b358-a590-b0bec04d2ac2/pr_source.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/57/69/a757693a-6f2b-8985-80dd-ddb363aca67d/77db5451-2ae5-43df-bdad-097905840032_IT_5.5_Page_13.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/e4/71/b1e471f2-6bf2-16b5-52ab-20f9ea3d408c/pr_source.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/2f/33/f62f33cb-51b2-ff4e-38c2-84a35c1d4c27/pr_source.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/b2/a3/f6b2a3e5-740e-e4fc-252f-bc2d965ab010/pr_source.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/e4/8d/b0e48dfb-7e8d-7fe0-812b-087d0eddc56b/pr_source.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/9a/fe/989afe60-b88e-3165-457f-ab570ca6f46c/pr_source.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/df/e0/55dfe0e1-89fe-9838-50f3-37bcce2c1dfa/pr_source.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/1a/c9/231ac944-cb8b-07e2-00fb-12f5467197c6/pr_source.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/e6/e9/a6e6e96b-bfa7-8e34-7ca2-8732fd47eda3/pr_source.jpg/392x696bb.jpg"
+  ]
+}
