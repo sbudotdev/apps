@@ -1,0 +1,276 @@
+{
+  "features": [
+    {
+      "name": "Registrazione dal microfono",
+      "description": "Un grande pulsante avvia e ferma la registrazione della voce o di un suono. La clip resta sul dispositivo.",
+      "priority": "core",
+      "reason": "È l'ingresso di tutto il gioco; AVAudioRecorder o AVAudioEngine, nessuna rete."
+    },
+    {
+      "name": "Riproduzione normale",
+      "description": "Riascolta la clip così come è stata registrata.",
+      "priority": "core",
+      "reason": "Serve per sentire la frase originale e l'imitazione rigirata."
+    },
+    {
+      "name": "Riproduzione al contrario",
+      "description": "Inverte i campioni della clip e la riproduce dalla fine all'inizio.",
+      "priority": "core",
+      "reason": "È la meccanica: AVAudioPCMBuffer letto all'indietro, sul dispositivo."
+    },
+    {
+      "name": "Sfida canta al contrario",
+      "description": "Registri una frase, la senti al contrario, la imiti, l'app inverte l'imitazione e confronti il risultato con l'originale. Nell'originale il confronto è solo a orecchio, senza punteggio ('la sing challenge non c'è davvero, è sottintesa', recensione USA).",
+      "priority": "core",
+      "reason": "È la Cosa sola del gioco. Il remake aggiunge il punteggio e i turni, che l'originale non ha."
+    },
+    {
+      "name": "Ripetizione in loop",
+      "description": "Interruttore che ripete la clip senza fine per impararla.",
+      "priority": "core",
+      "reason": "Serve per imparare la frase rovesciata prima di imitarla; costa poco."
+    },
+    {
+      "name": "Velocità di riproduzione",
+      "description": "Menu con la velocità (per esempio 0,5x, 1x, 1,5x).",
+      "priority": "nice",
+      "reason": "Rallentare aiuta a imitare; AVAudioUnitTimePitch. Una sola scelta, 0,75x, nella prima versione."
+    },
+    {
+      "name": "Cambio di tono",
+      "description": "Menu che alza o abbassa il tono della clip.",
+      "priority": "skip",
+      "reason": "Effetto da laboratorio sonoro, non serve al gioco; peso in più nel 4.2."
+    },
+    {
+      "name": "Cronologia delle registrazioni",
+      "description": "Lista delle clip con nome automatico data e ora, durata, dimensione, pulsanti Play e Reverse, menu per rinominare, condividere, eliminare.",
+      "priority": "skip",
+      "reason": "Trasforma il gioco in un registratore. Nel remake le clip vivono dentro la partita; si salva solo la clip che condividi."
+    },
+    {
+      "name": "Condivisione",
+      "description": "Invia la clip, normale o rovesciata, ad amici o sui social.",
+      "priority": "core",
+      "reason": "Solo con il foglio di condivisione di sistema (ShareLink), file m4a; niente integrazioni social."
+    },
+    {
+      "name": "Trending",
+      "description": "Feed di video con autore, cuori e hashtag.",
+      "priority": "skip",
+      "reason": "Server, contenuti di terzi, rete."
+    },
+    {
+      "name": "Voice Cover",
+      "description": "Scheda che trasforma la voce in un'altra voce (cover con voci generate).",
+      "priority": "skip",
+      "reason": "Richiede modelli o server di terzi; fuori dalla Cosa sola."
+    },
+    {
+      "name": "AI Note",
+      "description": "Scheda con note generate dall'intelligenza artificiale.",
+      "priority": "skip",
+      "reason": "Server, account, fuori dalla Cosa sola."
+    },
+    {
+      "name": "Consigli",
+      "description": "Riquadro fisso con tre consigli (registra in silenzio, usa il loop, cambia velocità).",
+      "priority": "skip",
+      "reason": "Nel Quaderno un vuoto ha una frase sola; i consigli diventano la frase della prima partita."
+    },
+    {
+      "name": "Pubblicità e prove limitate",
+      "description": "Pubblicità all'apertura e dopo ogni azione, 1-3 inversioni gratis poi abbonamento o pubblicità a premio.",
+      "priority": "skip",
+      "reason": "È il motore dei soldi che il remake toglie (ADR-0015)."
+    }
+  ],
+  "screens": [
+    {
+      "name": "Home (Reverse Audio)",
+      "purpose": "Registrare e riprodurre la clip corrente.",
+      "elements": [
+        "titolo e ingranaggio delle impostazioni",
+        "pulsante grande rosso Start Recording",
+        "pulsante blu Play",
+        "pulsante verde Reverse",
+        "riga Playback Controls",
+        "riquadro Tips & Tricks",
+        "barra a cinque schede: Home, Trending, Voice Cover, AI Note, History"
+      ]
+    },
+    {
+      "name": "Playback Controls",
+      "purpose": "Foglio dal basso con le opzioni di riproduzione.",
+      "elements": [
+        "interruttore Loop Playback",
+        "menu Playback Speed",
+        "menu Pitch Shift (1x)",
+        "pulsanti Cancel e Save"
+      ]
+    },
+    {
+      "name": "History",
+      "purpose": "Elenco delle clip salvate.",
+      "elements": [
+        "scheda per clip: nome con data e ora, durata, dimensione in kB, data",
+        "pulsanti Play e Reverse per clip",
+        "menu a tre punti"
+      ]
+    },
+    {
+      "name": "Trending",
+      "purpose": "Feed di video della sfida.",
+      "elements": [
+        "scheda video con titolo, autore, cuori, hashtag"
+      ]
+    },
+    {
+      "name": "Paywall e pubblicità",
+      "purpose": "Non nelle screenshot; dalle recensioni: compare all'apertura e dopo poche inversioni.",
+      "elements": [
+        "offerta settimanale",
+        "prova gratuita",
+        "pubblicità a tutto schermo"
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "name": "Sfida al contrario (come la descrive il listing)",
+      "steps": [
+        "Tocca Start Recording e canta o di' una frase breve",
+        "Tocca Reverse e ascolta la frase al contrario, in loop se serve",
+        "Registra la tua imitazione della frase rovesciata",
+        "Tocca Reverse sull'imitazione",
+        "Confronta a orecchio con l'originale",
+        "Condividi la clip"
+      ]
+    },
+    {
+      "name": "Inversione semplice",
+      "steps": [
+        "Registra",
+        "Tocca Reverse",
+        "Regola velocità o tono",
+        "Salva o condividi"
+      ]
+    }
+  ],
+  "data_model": {
+    "entities": [
+      {
+        "name": "Recording",
+        "fields": [
+          {
+            "name": "name",
+            "type": "String",
+            "note": "automatico: Recording AAAA-MM-GG hh:mm:ss"
+          },
+          {
+            "name": "duration",
+            "type": "TimeInterval",
+            "note": "es. 00:09"
+          },
+          {
+            "name": "fileSize",
+            "type": "Int",
+            "note": "es. 173 kB"
+          },
+          {
+            "name": "createdAt",
+            "type": "Date",
+            "note": ""
+          },
+          {
+            "name": "fileURL",
+            "type": "URL",
+            "note": "audio sul dispositivo"
+          }
+        ]
+      },
+      {
+        "name": "PlaybackSettings",
+        "fields": [
+          {
+            "name": "loop",
+            "type": "Bool",
+            "note": ""
+          },
+          {
+            "name": "speed",
+            "type": "Double",
+            "note": "moltiplicatore"
+          },
+          {
+            "name": "pitch",
+            "type": "Double",
+            "note": "moltiplicatore, 1x di default"
+          }
+        ]
+      }
+    ],
+    "storage": "File audio sul dispositivo più un elenco locale; l'app dice di funzionare offline, ma una recensione la smentisce per via delle pubblicità."
+  },
+  "monetization": {
+    "model": "Gratis con pubblicità e abbonamento settimanale; 1-3 inversioni gratis, poi pubblicità a premio o abbonamento.",
+    "price": "Da 9,99 a 14,99 $ a settimana (recensioni USA: 9,99, 12,99, 6,99; IT: 9,99 € e 7,99 €)",
+    "paywalled_features": [
+      "inversioni oltre le prime 1-3",
+      "ascolti ripetuti",
+      "niente pubblicità"
+    ],
+    "notes": "Pubblicità prima ancora che la home si carichi; le pubblicità a premio a volte non si caricano e bloccano l'uso."
+  },
+  "user_pains": [
+    {
+      "pain": "Troppe pubblicità, a ogni tocco e già all'apertura",
+      "evidence": "IT: 'come si apre l'app parte la pubblicità'; USA: 'I saw an ad appear before the app itself had fully loaded'",
+      "mentions": 96
+    },
+    {
+      "pain": "Solo 1-3 inversioni gratis, poi pagare o guardare pubblicità",
+      "evidence": "IT: 'Non puoi invertire un audio più di 3 volte'; USA: 'I get 1 free reverse'",
+      "mentions": 23
+    },
+    {
+      "pain": "Per usarla bisogna pagare: premium o abbonamento settimanale caro, non dichiarato nelle immagini",
+      "evidence": "USA: '12.99 a week for a cheesy game'; IT: '7,99 ma siamo pazzi'",
+      "mentions": 54
+    },
+    {
+      "pain": "La pubblicità a premio non si carica e l'app resta bloccata",
+      "evidence": "USA: 'the ad won't even load up so you're just stuck'",
+      "mentions": 6
+    },
+    {
+      "pain": "La sfida non esiste davvero: niente punteggio, solo registra e inverti",
+      "evidence": "USA: 'the sing challenge isn't even a thing, it's implied'; 'it's really not like a game'",
+      "mentions": 3
+    },
+    {
+      "pain": "Volume di riproduzione troppo basso",
+      "evidence": "USA: 'the audio of the playback is so quiet I was at max volume'",
+      "mentions": 1
+    },
+    {
+      "pain": "Nessuna spiegazione su come si gioca",
+      "evidence": "IT: 'non ci sono manco delle spiegazioni'",
+      "mentions": 1
+    },
+    {
+      "pain": "Prova gratuita addebitata dopo la disdetta",
+      "evidence": "USA: 'I canceled it ... it's still trying to charge me'",
+      "mentions": 1
+    }
+  ],
+  "source": {
+    "app_id": "6754755473",
+    "name": "Reverse Audio: Sing Challenge",
+    "url": "https://apps.apple.com/it/app/reverse-audio-sing-challenge/id6754755473?uo=4",
+    "model": "claude-opus-5-5 (scritta in sessione SBU-507 con lo schema di Tools/spec.py: lo script non gira senza ANTHROPIC_API_KEY)",
+    "reviews": 32,
+    "reviews_us_read": 150,
+    "reviews_counted": "mentions contate con parole chiave su 139 recensioni da 1-3 stelle: 32 IT (reviews.json) e 107 USA (feed pubblico, pagine 1-3)"
+  }
+}
