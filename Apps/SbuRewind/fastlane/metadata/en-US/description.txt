@@ -1,10 +1,16 @@
-No subscription.
-No in-app purchases.
-No account.
-No ads.
-No tracking.
-Data stays on your device.
+Sbu Rewind is a game to play together: someone records a phrase, everyone hears it backwards, and whoever imitates it best wins. The phone reverses your imitation and tells you with a score from 0 to 100 how close you came.
 
-__FEATURES_EN__
+- Turn-based games for 2 to 6 players on one phone: everyone is the Voice once
+- Alone: the phone reads five phrases and you imitate them backwards
+- The Daily game: the same phrase for everyone, one attempt a day, a result to share as text
+- Listen to the phrase backwards as often as you like, on a loop or slower, and redo your imitation before you confirm it
+- The reveal: hear your imitation reversed, then the original. People usually laugh
+- Share the funniest clip with the iPhone share sheet
+- Random phrases in Italian and English: tongue twisters, proverbs, silly lines
+- Your record stays on the iPhone, and the full stop lights up when you beat it
+- The score is worked out on the phone, with no network: the audio never leaves it
+- Light and dark theme, Dynamic Type, VoiceOver, offline
 
-Sbu does one thing: __ONE_THING_EN__
+Sbu does one thing: a game for imitating phrases backwards and laughing together.
+
+No subscription. No in-app purchases. No account. No ads. No tracking. Data stays on your device.
