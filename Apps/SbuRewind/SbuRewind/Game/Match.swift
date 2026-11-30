@@ -121,9 +121,15 @@ nonisolated struct Match: Codable, Equatable, Sendable {
     }
 
     /// The Voice's clip is gone (the system cleared the caches): they record it again; the scores stay.
+    /// When every imitator already scored, there is nothing left to imitate: the round ends instead.
     mutating func restartRound() {
         guard round.voice != nil, step != .finished else { return }
-        step = .voice
+        if imitators.allSatisfy({ round.scores[$0] != nil }) {
+            step = .reveal(player: imitators[imitators.count - 1])
+            next()
+        } else {
+            step = .voice
+        }
     }
 
     /// The sum of each player's scores, by player index.

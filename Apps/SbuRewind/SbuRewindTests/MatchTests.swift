@@ -89,12 +89,11 @@ struct MatchTests {
         #expect(match.totals == [0, 40, 0])
     }
 
-    @Test func aLostOriginalAfterEveryoneScoredMovesToTheNextRound() {
+    @Test func aLostOriginalAtTheLastRevealEndsTheRoundWithoutRecordingAgain() {
         var match = Match(party: ["Anna", "Bruno"])
         match.confirmOriginal()
         match.confirmAttempt(score: 40)
         match.restartRound()
-        match.confirmOriginal()
         #expect(match.roundIndex == 1)
         #expect(match.step == .voice)
         #expect(match.totals == [0, 40])
