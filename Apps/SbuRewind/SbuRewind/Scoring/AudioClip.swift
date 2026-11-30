@@ -29,9 +29,10 @@ nonisolated struct AudioClip: Equatable, Sendable {
         self.sampleRate = sampleRate
     }
 
-    /// Writes the clip as AAC in an m4a container, the format the share sheet sends.
+    /// Writes the clip: AAC when the extension is `m4a`, the format the share sheet sends; linear PCM otherwise.
     func write(to url: URL) throws {
-        let settings: [String: Any] = [AVFormatIDKey: kAudioFormatMPEG4AAC, AVSampleRateKey: sampleRate, AVNumberOfChannelsKey: 1]
+        let format = url.pathExtension == "m4a" ? kAudioFormatMPEG4AAC : kAudioFormatLinearPCM
+        let settings: [String: Any] = [AVFormatIDKey: format, AVSampleRateKey: sampleRate, AVNumberOfChannelsKey: 1]
         let file = try AVAudioFile(forWriting: url, settings: settings, commonFormat: .pcmFormatFloat32, interleaved: false)
         guard let buffer = AVAudioPCMBuffer(pcmFormat: file.processingFormat, frameCapacity: AVAudioFrameCount(samples.count)) else { return }
         buffer.frameLength = AVAudioFrameCount(samples.count)
