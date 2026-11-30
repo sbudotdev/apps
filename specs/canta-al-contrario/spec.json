@@ -272,5 +272,16 @@
     "reviews": 32,
     "reviews_us_read": 150,
     "reviews_counted": "mentions contate con parole chiave su 139 recensioni da 1-3 stelle: 32 IT (reviews.json) e 107 USA (feed pubblico, pagine 1-3)"
+  },
+  "accent": {
+    "token": "accent-rewind",
+    "light": "#7b4713",
+    "dark": "#ca9060",
+    "on_ink": {
+      "light": "#ca9060",
+      "dark": "#7b4713"
+    },
+    "oklch": "L 0.45/0.70, C 0.095, h 60; min ΔE OKLab ×100 7.2 (Gif light, Steps dark 7.3) from every other accent, light and dark",
+    "note": "token in Design/tokens.json since SBU-521; three distinct accents for Rewind, Intruso and Quote"
   }
 }

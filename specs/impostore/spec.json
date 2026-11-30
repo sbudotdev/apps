@@ -538,8 +538,12 @@
     "token": "accent-intruso",
     "light": "#714073",
     "dark": "#bf88c0",
-    "oklch": "L 0.45/0.70, C 0.10, h 326; min ΔE OKLab 7.2 (Cycle dark) from the 40 accents",
-    "note": "separate token ticket; sync_tokens.py checks WCAG and on-ink"
+    "on_ink": {
+      "light": "#bf88c0",
+      "dark": "#714073"
+    },
+    "oklch": "L 0.45/0.70, C 0.1, h 326; min ΔE OKLab ×100 7.2 (Cycle dark; light 8.0) from every other accent, light and dark",
+    "note": "token in Design/tokens.json since SBU-521; three distinct accents for Rewind, Intruso and Quote"
   },
   "estimate_days": 5,
   "source": {

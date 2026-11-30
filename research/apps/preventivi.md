@@ -86,11 +86,7 @@ Tutte le app generaliste con un pubblico vero (da 61 a 13.807 valutazioni) vendo
 
 **Raccomandazione: Sbu Quote.** Nome sull'App Store IT «Sbu Quote: preventivi in PDF», sottotitolo «Clienti, voci, IVA, firma». In EN «Sbu Quote: estimates in PDF». La parola cercata in Italia sta nel nome della scheda e tiene il peso ASO, mentre il nome dell'app resta corto come le altre Sbu. Da verificare su App Store Connect al momento di creare l'app: il nome deve essere libero.
 
-**Accento:** gli accenti sono una famiglia OKLCH (L 0,52 light e 0,76 dark, C ≤ 0,15), quindi lo spazio libero si cerca in OKLCH, non in HSL. Ho cercato il punto, su L 0,52, più lontano da tutti i 40 accenti di `tokens.json` (distanza nel piano a/b di OKLab), tra quelli che restano nel gamut sRGB sia light sia dark. Il risultato è **tinta 326°, C 0,11**:
-- `accent-quote` **#89518b** (light), malva «timbro a inchiostro»: contrasto 5,36:1 su `paper` (#f6f6f2);
-- `dark` **#d698d7** (L 0,76).
-
-I vicini più prossimi sono Clean, Moon e Chats, a 0,044. Nella palette di oggi la distanza mediana dal vicino più prossimo è 0,027: questo accento è più staccato della media. Anche il buco di tinta più largo, 15,8° tra Chats (318°) e Clean (334°), porta a 326°. Il buco Tags-Authenticator non c'è, perché Subscriptions sta a 250°. `accent-on-ink` e il controllo WCAG li fa `sync_tokens.py`. È una modifica ai token: va in un ticket a parte e Matteo lo deve sapere. (Corretto dopo il QA in SBU-512: la prima proposta, #2d7d12, era calcolata in HSL e in OKLCH cadeva su Habits.)
+**Accento** (deciso in SBU-521): verde, `accent-quote` light **#01663e**, dark **#61b285**, `accent-on-ink-quote` #61b285; OKLCH L 0,45/0,70, C 0,105, tinta 158. Il malva #89518b proposto prima stava sulla tinta 326, la stessa di Rewind e Intruso. Fuori dalla famiglia L 0,52/0,76 come Intruso: il più vicino è Meds a ΔE 7,1 in chiaro (Habits 7,1 in scuro). Contrasto 6,5:1 su `paper`, testo sull'accento 7,1:1 in chiaro e 7,8:1 in scuro.
 
 ## Stima: **6-8 giorni** (confermo la tua forbice, ma parto da 6, non da 5)
 

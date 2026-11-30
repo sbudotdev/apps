@@ -103,6 +103,12 @@ public extension SbuTheme {
     nonisolated static let accentBar = Color("accent-bar", bundle: .module)
     /// Accento di Sbu Prompter (ciano, scelto da Matteo in SBU-174): solo il punto fermo `set` e il campo dell'icona (valore light). Famiglia OKLCH L 0.52/0.76, C ≤ 0.15: stesso peso per ogni app, cambia solo la tinta.
     nonisolated static let accentPrompter = Color("accent-prompter", bundle: .module)
+    /// Accento di Sbu Rewind (bruno nastro magnetico, SBU-521): solo il punto fermo `set` e il campo dell'icona (valore light). Fuori famiglia di proposito: OKLCH L 0.45/0.70, C 0.095, H 60. Nella famiglia L 0.52/0.76 nessuna tinta resta a ΔE OKLab ≥ 7 da tutti gli accenti; più scuro e meno saturo, si distingue.
+    nonisolated static let accentRewind = Color("accent-rewind", bundle: .module)
+    /// Accento di Sbu Intruso (prugna, SBU-521): solo il punto fermo `set` e il campo dell'icona (valore light). Fuori famiglia di proposito: OKLCH L 0.45/0.70, C 0.1, H 326. Nella famiglia L 0.52/0.76 nessuna tinta resta a ΔE OKLab ≥ 7 da tutti gli accenti; più scuro e meno saturo, si distingue.
+    nonisolated static let accentIntruso = Color("accent-intruso", bundle: .module)
+    /// Accento di Sbu Quote (verde, SBU-521): solo il punto fermo `set` e il campo dell'icona (valore light). Fuori famiglia di proposito: OKLCH L 0.45/0.70, C 0.105, H 158. Nella famiglia L 0.52/0.76 nessuna tinta resta a ΔE OKLab ≥ 7 da tutti gli accenti; più scuro e meno saturo, si distingue.
+    nonisolated static let accentQuote = Color("accent-quote", bundle: .module)
     /// Punto fermo di Sbu Subscriptions dentro il blocco d'inchiostro della Chiusura: OKLCH L 0.70 su `ink` in light, l'accento light sul blocco chiaro in dark.
     nonisolated static let accentOnInkSubscriptions = Color("accent-on-ink-subscriptions", bundle: .module)
     /// Punto fermo di Sbu Scanner dentro il blocco d'inchiostro della Chiusura: OKLCH L 0.70 su `ink` in light, l'accento light sul blocco chiaro in dark.
@@ -183,6 +189,12 @@ public extension SbuTheme {
     nonisolated static let accentOnInkBar = Color("accent-on-ink-bar", bundle: .module)
     /// Punto fermo di Sbu Prompter dentro il blocco d'inchiostro della Chiusura: OKLCH L 0.70 su `ink` in light, l'accento light sul blocco chiaro in dark.
     nonisolated static let accentOnInkPrompter = Color("accent-on-ink-prompter", bundle: .module)
+    /// Punto fermo di Sbu Rewind dentro il blocco d'inchiostro della Chiusura: OKLCH L 0.70 su `ink` in light, l'accento light sul blocco chiaro in dark.
+    nonisolated static let accentOnInkRewind = Color("accent-on-ink-rewind", bundle: .module)
+    /// Punto fermo di Sbu Intruso dentro il blocco d'inchiostro della Chiusura: OKLCH L 0.70 su `ink` in light, l'accento light sul blocco chiaro in dark.
+    nonisolated static let accentOnInkIntruso = Color("accent-on-ink-intruso", bundle: .module)
+    /// Punto fermo di Sbu Quote dentro il blocco d'inchiostro della Chiusura: OKLCH L 0.70 su `ink` in light, l'accento light sul blocco chiaro in dark.
+    nonisolated static let accentOnInkQuote = Color("accent-on-ink-quote", bundle: .module)
     /// Testo sopra un accento: solo marketing e icone. Nelle app nessun testo sta su un accento (tint in `ink`).
     nonisolated static let onAccent = Color("on-accent", bundle: .module)
     /// Stato positivo: abitudine completata, calibrazione riuscita. Sempre con una parola o un SF Symbol.
@@ -384,11 +396,14 @@ public extension SbuAccent {
     static let keys = SbuAccent(base: SbuTheme.accentKeys, onInk: SbuTheme.accentOnInkKeys)
     static let bar = SbuAccent(base: SbuTheme.accentBar, onInk: SbuTheme.accentOnInkBar)
     static let prompter = SbuAccent(base: SbuTheme.accentPrompter, onInk: SbuTheme.accentOnInkPrompter)
+    static let rewind = SbuAccent(base: SbuTheme.accentRewind, onInk: SbuTheme.accentOnInkRewind)
+    static let intruso = SbuAccent(base: SbuTheme.accentIntruso, onInk: SbuTheme.accentOnInkIntruso)
+    static let quote = SbuAccent(base: SbuTheme.accentQuote, onInk: SbuTheme.accentOnInkQuote)
 }
 
 extension SbuTheme {
     /// Color asset names, in token order.
-    static let colorTokenNames = ["paper", "surface-raised", "surface-sunken", "ink", "ink-muted", "line", "grid", "brand", "on-brand", "accent-subscriptions", "accent-scanner", "accent-level", "accent-noise", "accent-docs", "accent-habits", "accent-cards", "accent-libretto", "accent-dark", "accent-speed", "accent-moon", "accent-clean", "accent-authenticator", "accent-meds", "accent-shrink", "accent-find", "accent-remote", "accent-grid", "accent-cycle", "accent-steps", "accent-chats", "accent-inventory", "accent-fuel", "accent-tidy", "accent-cast", "accent-image", "accent-gif", "accent-tags", "accent-knit", "accent-chores", "accent-reader", "accent-exposure", "accent-squares", "accent-commerce", "accent-social", "accent-os", "accent-ztl", "accent-keys", "accent-bar", "accent-prompter", "accent-on-ink-subscriptions", "accent-on-ink-scanner", "accent-on-ink-level", "accent-on-ink-noise", "accent-on-ink-docs", "accent-on-ink-habits", "accent-on-ink-cards", "accent-on-ink-libretto", "accent-on-ink-dark", "accent-on-ink-speed", "accent-on-ink-moon", "accent-on-ink-clean", "accent-on-ink-authenticator", "accent-on-ink-meds", "accent-on-ink-shrink", "accent-on-ink-find", "accent-on-ink-remote", "accent-on-ink-grid", "accent-on-ink-cycle", "accent-on-ink-steps", "accent-on-ink-chats", "accent-on-ink-inventory", "accent-on-ink-fuel", "accent-on-ink-tidy", "accent-on-ink-cast", "accent-on-ink-image", "accent-on-ink-gif", "accent-on-ink-tags", "accent-on-ink-knit", "accent-on-ink-chores", "accent-on-ink-reader", "accent-on-ink-exposure", "accent-on-ink-squares", "accent-on-ink-commerce", "accent-on-ink-social", "accent-on-ink-os", "accent-on-ink-ztl", "accent-on-ink-keys", "accent-on-ink-bar", "accent-on-ink-prompter", "on-accent", "success", "warning", "danger", "focus"]
+    static let colorTokenNames = ["paper", "surface-raised", "surface-sunken", "ink", "ink-muted", "line", "grid", "brand", "on-brand", "accent-subscriptions", "accent-scanner", "accent-level", "accent-noise", "accent-docs", "accent-habits", "accent-cards", "accent-libretto", "accent-dark", "accent-speed", "accent-moon", "accent-clean", "accent-authenticator", "accent-meds", "accent-shrink", "accent-find", "accent-remote", "accent-grid", "accent-cycle", "accent-steps", "accent-chats", "accent-inventory", "accent-fuel", "accent-tidy", "accent-cast", "accent-image", "accent-gif", "accent-tags", "accent-knit", "accent-chores", "accent-reader", "accent-exposure", "accent-squares", "accent-commerce", "accent-social", "accent-os", "accent-ztl", "accent-keys", "accent-bar", "accent-prompter", "accent-rewind", "accent-intruso", "accent-quote", "accent-on-ink-subscriptions", "accent-on-ink-scanner", "accent-on-ink-level", "accent-on-ink-noise", "accent-on-ink-docs", "accent-on-ink-habits", "accent-on-ink-cards", "accent-on-ink-libretto", "accent-on-ink-dark", "accent-on-ink-speed", "accent-on-ink-moon", "accent-on-ink-clean", "accent-on-ink-authenticator", "accent-on-ink-meds", "accent-on-ink-shrink", "accent-on-ink-find", "accent-on-ink-remote", "accent-on-ink-grid", "accent-on-ink-cycle", "accent-on-ink-steps", "accent-on-ink-chats", "accent-on-ink-inventory", "accent-on-ink-fuel", "accent-on-ink-tidy", "accent-on-ink-cast", "accent-on-ink-image", "accent-on-ink-gif", "accent-on-ink-tags", "accent-on-ink-knit", "accent-on-ink-chores", "accent-on-ink-reader", "accent-on-ink-exposure", "accent-on-ink-squares", "accent-on-ink-commerce", "accent-on-ink-social", "accent-on-ink-os", "accent-on-ink-ztl", "accent-on-ink-keys", "accent-on-ink-bar", "accent-on-ink-prompter", "accent-on-ink-rewind", "accent-on-ink-intruso", "accent-on-ink-quote", "on-accent", "success", "warning", "danger", "focus"]
 
     /// Numeric tokens by original name, for checking against tokens.json.
     static let metricTokens: [String: CGFloat] = [
