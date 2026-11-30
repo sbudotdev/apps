@@ -131,7 +131,8 @@ final class AudioDeck {
     // MARK: Playing
 
     /// Plays `clip`, backwards if asked, at 0.75x when `slow`, again and again when `loop`.
-    func play(_ clip: AudioClip, reversed: Bool = false, slow: Bool = false, loop: Bool = false) {
+    /// `then` runs when it ends by itself, not when stopped.
+    func play(_ clip: AudioClip, reversed: Bool = false, slow: Bool = false, loop: Bool = false, then: (@MainActor @Sendable () -> Void)? = nil) {
         stop()
         guard !clip.samples.isEmpty, activateSession(),
               let format = AVAudioFormat(standardFormatWithSampleRate: clip.sampleRate, channels: 1),
@@ -154,6 +155,7 @@ final class AudioDeck {
             Task { @MainActor in
                 guard let self, self.playback == current else { return }
                 self.isPlaying = false
+                then?()
             }
         }
         player.play()

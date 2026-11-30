@@ -1,0 +1,23 @@
+{
+  "sourceLanguage": "it",
+  "strings": {
+    "NSMicrophoneUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbu Rewind records the phrases you say and your imitations to score them. The audio stays on the phone."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbu Rewind registra le frasi che dici e le tue imitazioni per darti il punteggio. L'audio resta sul telefono."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
