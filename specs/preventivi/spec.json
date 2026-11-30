@@ -718,7 +718,7 @@
     },
     {
       "question": "Accent",
-      "default": "accent-quote #89518b light / #d698d7 dark (OKLCH L 0.52/0.76, C 0.11, hue 326; farthest point in the OKLab a/b plane from all 40 accents, 0.044 from Clean, Moon and Chats vs a palette median nearest-neighbour of 0.027; 5.36:1 on paper), in a separate token ticket. Replaces #2d7d12, computed in HSL and too close to Habits (QA SBU-512).",
+      "default": "accent-quote #01663e light / #61b285 dark (OKLCH L 0.45/0.70, C 0.105, hue 158; min ΔE 7.1 from every accent), added in SBU-521. Replaces #89518b, which sat on the same hue as Rewind and Intruso.",
       "owner": "Matteo"
     },
     {
@@ -744,5 +744,16 @@
     "ticket": "SBU-509",
     "tools": "Tools/discover.py --countries it --ids 1608148531 1419627421 1613196709; review feed via Tools/spec.py low_star_reviews (10 pages); spec written by the agent from listing, 7 screenshots and reviews because no API key was available to run spec.py; IT market check with iTunes Search and public apps.apple.com listings",
     "research": "research/apps/preventivi.md"
+  },
+  "accent": {
+    "token": "accent-quote",
+    "light": "#01663e",
+    "dark": "#61b285",
+    "on_ink": {
+      "light": "#61b285",
+      "dark": "#01663e"
+    },
+    "oklch": "L 0.45/0.70, C 0.105, h 158; min ΔE OKLab ×100 7.1 (Meds light, Habits dark) from every other accent, light and dark",
+    "note": "token in Design/tokens.json since SBU-521; three distinct accents for Rewind, Intruso and Quote"
   }
 }
