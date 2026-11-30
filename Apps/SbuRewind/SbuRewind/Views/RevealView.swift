@@ -29,27 +29,27 @@ struct RevealView: View {
                     .font(SbuTheme.footnote)
                     .foregroundStyle(SbuTheme.inkMuted)
             }
-            HStack(spacing: SbuTheme.space3) {
+            VStack(alignment: .leading, spacing: SbuTheme.space3) {
                 Button("Senti la tua", systemImage: "play.fill") { if let reversed { deck.play(reversed) } }
                 Button("Senti l'originale", systemImage: "play.fill") { deck.play(original) }
             }
             .buttonStyle(.bordered)
             .disabled(reversed == nil)
-            HStack {
+            VStack(alignment: .leading, spacing: SbuTheme.space3) {
                 if let shareURL {
                     ShareLink(item: shareURL) { Label("Condividi", systemImage: "square.and.arrow.up") }
                 }
                 if match.kind == .daily {
                     ShareLink(item: DailyShare.text(score: score)) { Label("Condividi il risultato", systemImage: "text.bubble") }
                 }
-                Spacer()
-                Button("Prossimo") {
-                    deck.stop()
-                    store.next()
-                }
-                .buttonStyle(.borderedProminent)
-                .accessibilityIdentifier("next")
             }
+            Button("Prossimo") {
+                deck.stop()
+                store.next()
+            }
+            .buttonStyle(.borderedProminent)
+            .controlSize(.large)
+            .accessibilityIdentifier("next")
         }
         .task(id: player) { await reveal() }
     }

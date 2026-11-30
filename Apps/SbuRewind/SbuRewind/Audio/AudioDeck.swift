@@ -28,7 +28,11 @@ final class AudioDeck {
     /// Bumps on every play and stop, so a finished buffer from an older play leaves the state alone.
     private var playback = 0
     /// UI tests have no voice to give: the microphone returns a synthetic clip instead.
+    #if DEBUG
     private let isMicrophoneFake = ProcessInfo.processInfo.arguments.contains("-fakeMicrophone")
+    #else
+    private let isMicrophoneFake = false
+    #endif
 
     init() {
         permission = isMicrophoneFake ? .granted : Self.currentPermission

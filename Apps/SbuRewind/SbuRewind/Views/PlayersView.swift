@@ -23,7 +23,7 @@ struct PlayersView: View {
                 .onDelete { names.remove(atOffsets: $0) }
                 .deleteDisabled(names.count == 1)
                 if names.count < Match.maxPlayers {
-                    Button("Aggiungi giocatore", systemImage: "plus") { names.append("") }
+                    Button("Aggiungi giocatore") { names.append("") }
                 }
             } footer: {
                 Text(names.count == 1
