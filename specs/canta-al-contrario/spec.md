@@ -138,7 +138,7 @@ I campioni di test si generano una volta con `AVSpeechSynthesizer.write` sul Mac
 
 Scarto i nomi con «Reverse», «Sing» o «Challenge»: sono le parole dell'originale e un rischio 4.3. Nei metadati non nomino app terze.
 
-**Accento proposto**: magenta, OKLCH H 326, C 0,15, sulla stessa scala di luminosità delle altre app. `accent-rewind` light `#934496`, dark `#dc93dd`; `accent-on-ink-rewind` circa `#cb7ecd` (da ricavare con `sync_tokens.py`). È il buco più largo rimasto nella ruota: 16° tra Chats (318) e Clean (334). La ruota però è piena e ogni tinta nuova cade a 8-10° da un'altra app. L'alternativa è un arancio, H 68: a L 0,52 la croma massima in sRGB è 0,114, quindi `#935a00` / `#ef9d32`, a 6° da Level (74,5, C 0,108). Si confonde con Level, per cui la raccomandazione resta il magenta. Il token si aggiunge solo dopo l'ok, in un ticket a parte, perché tocca tutte le app e il sito.
+**Accento** (deciso in SBU-521): bruno «nastro magnetico», `accent-rewind` light `#7b4713`, dark `#ca9060`, `accent-on-ink-rewind` `#ca9060`; OKLCH L 0,45/0,70, C 0,095, tinta 60. Il magenta H 326 di questa proposta coincideva con quello di Intruso e Quote. Come Intruso esce dalla famiglia L 0,52/0,76, dove nessuna tinta resta a ΔE ≥ 7 da tutti gli accenti: il più vicino è Gif, a 7,2 in chiaro (Steps 7,3 in scuro). Testo sull'accento 7,6:1 in chiaro, 7,3:1 in scuro.
 
 **Icona**: un registratore a bobine inciso in `ink` su carta, con le bobine che girano all'indietro e il punto fermo nell'accento in basso a destra. Più Inversa, come per ogni app.
 
@@ -168,5 +168,5 @@ Fuori dalla stima: la prova insieme sul telefono di Matteo e il caricamento su A
 ## 10. Da decidere (Matteo, tramite il Galoppino)
 
 1. Il nome: Sbu Rewind, Sbu Rovescio o Sbu Backwards.
-2. L'accento: magenta H 326 oppure arancio H 68.
+2. ~~L'accento~~: deciso in SBU-521, bruno H 60.
 3. L'ok alla spec. Dopo l'ok parto dallo scaffold, in un ticket nuovo.
