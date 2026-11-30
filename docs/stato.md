@@ -54,6 +54,7 @@ Ogni app è su `main`, tranne ZTL. "Prossimo passo" è l'unica cosa che sblocca 
 |---|---|
 | Shrink, Grid, Tidy, Libretto | test sul device, record ASC, TestFlight |
 | Meds | test del task in background sul device, record ASC, TestFlight |
+| Rewind (gioco) | prova sul telefono con voci vere per tarare il punteggio, record ASC, pagina sul sito; codice in [SBU-522](/SBU/issues/SBU-522) |
 | Remote | prova su una TV vera, richiesta entitlement multicast (Matteo, `docs/remote-multicast-entitlement.md`), record ASC |
 
 ### Pianificate, non iniziate

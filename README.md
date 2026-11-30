@@ -81,6 +81,7 @@ Specs come only from public App Store data. Nothing here decompiles or extracts 
 | [Sbu Tidy](Apps/SbuTidy) | `accent-tidy` | Tody | In development |
 | [Sbu Libretto](Apps/SbuLibretto) | `accent-libretto` | — | In development |
 | [Sbu Squares](Apps/SbuSquares) | `accent-squares` | Block Blast! (game, without its ads) | [App Store](https://apps.apple.com/app/id6838484975) |
+| [Sbu Rewind](Apps/SbuRewind) | `accent-rewind` | Reverse Audio: Sing Challenge (game: a real score and turns, without its ads) | In development |
 | [Sbu Meds](Apps/SbuMeds) | `accent-meds` | Medisafe | In development |
 | [Sbu Remote](Apps/SbuRemote) | `accent-remote` | TV Remote - Universal Control | In development |
 | [Sbu Prompter](Apps/SbuPrompter) | `accent-prompter` | Moody Teleprompter (Mac + iPhone remote) | 1.0.1, [Download .dmg](https://github.com/sbudotdev/apps/releases/download/prompter-1.0.1/SbuPrompter-1.0.1.dmg) |

@@ -1,0 +1,16 @@
+Sbu Rewind è un gioco da fare in compagnia: qualcuno registra una frase, tutti la sentono al contrario, e chi la imita meglio vince. Il telefono rigira la tua imitazione e ti dice con un punteggio da 0 a 100 quanto ti sei avvicinato.
+
+- Partita a turni da 2 a 6 giocatori sullo stesso telefono: ognuno fa da Voce una volta
+- Da soli: il telefono legge cinque frasi e tu le imiti al contrario
+- La Partita del giorno: la stessa frase per tutti, un tentativo al giorno, il risultato da condividere come testo
+- Ascolti la frase al contrario quante volte vuoi, in loop o più lenta, e rifai l'imitazione prima di confermarla
+- Lo svelamento: senti la tua imitazione rigirata e poi l'originale. Di solito si ride
+- Condividi la clip più buffa con il foglio di condivisione dell'iPhone
+- Frasi a caso in italiano e in inglese: scioglilingua, proverbi, frasi buffe
+- Il record resta sull'iPhone, e il punto fermo si colora quando lo superi
+- Il punteggio si calcola sul telefono, senza rete: l'audio esce dal telefono solo se condividi una clip
+- Tema chiaro e scuro, testo dinamico, VoiceOver, offline
+
+Sbu fa una cosa sola: un gioco per imitare le frasi al contrario e ridere insieme.
+
+Nessun abbonamento. Nessun acquisto in-app. Nessun account. Nessuna pubblicità. Nessun tracking. Dati solo sul dispositivo.
