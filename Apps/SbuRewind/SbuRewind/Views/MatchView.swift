@@ -9,7 +9,8 @@ struct MatchView: View {
     let deck: AudioDeck
 
     @State private var original: AudioClip?
-    @State private var isPhoneVoiceDefault = true
+    /// The phone has no voice for the game's language, or the synthesis failed.
+    @State private var isPhoneVoiceMissing = false
     @State private var isConfirmingExit = false
 
     /// Changes whenever the round needs its original loaded again.
@@ -52,13 +53,18 @@ struct MatchView: View {
         case let .turn(player):
             if let original {
                 TurnView(store: store, match: match, player: player, original: original, deck: deck)
+            } else if isPhoneVoiceMissing {
+                SbuEmpty(sentence: "Il telefono non riesce a leggere la frase. Controlla le voci in Impostazioni > Accessibilità > Contenuto letto ad alta voce, oppure esci dalla partita.") {
+                    Button("Riprova") { Task { await loadOriginal() } }
+                        .buttonStyle(.borderedProminent)
+                }
             } else {
                 ProgressView()
                     .frame(maxWidth: .infinity, minHeight: SbuTheme.gridCell * 6)
             }
         case let .reveal(player):
             if let original {
-                RevealView(store: store, match: match, player: player, original: original, isPhoneVoiceDefault: isPhoneVoiceDefault, deck: deck)
+                RevealView(store: store, match: match, player: player, original: original, deck: deck)
             }
         case .finished:
             RankingView(store: store, match: match)
@@ -67,13 +73,18 @@ struct MatchView: View {
 
     private func loadOriginal() async {
         original = nil
+        isPhoneVoiceMissing = false
         guard match.step != .voice, match.step != .finished, let url = store.originalURL else { return }
         if let clip = try? AudioClip(contentsOf: url), !clip.samples.isEmpty {
             original = clip
-        } else if match.isPhoneVoice, let phrase = match.round.phrase,
-                  let reading = await PhoneVoice.read(phrase, language: store.language) {
+        } else if match.isPhoneVoice {
+            guard let phrase = match.round.phrase,
+                  let reading = await PhoneVoice.read(phrase, language: match.language ?? store.language) else {
+                isPhoneVoiceMissing = true
+                return
+            }
             try? reading.clip.write(to: url)
-            isPhoneVoiceDefault = reading.isDefaultVoice
+            if !reading.isDefaultVoice { store.setPhoneVoiceDefault(false) }
             original = reading.clip
         } else {
             // The system cleared the caches: the Voice records the phrase again.

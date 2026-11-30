@@ -264,6 +264,16 @@
         }
       }
     },
+    "Il telefono non riesce a leggere la frase. Controlla le voci in Impostazioni > Accessibilità > Contenuto letto ad alta voce, oppure esci dalla partita.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The phone can't read the phrase. Check the voices in Settings > Accessibility > Read & Speak, or quit the game."
+          }
+        }
+      }
+    },
     "Inglese": {
       "localizations": {
         "en": {
@@ -490,6 +500,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Redo"
+          }
+        }
+      }
+    },
+    "Riprova": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
           }
         }
       }

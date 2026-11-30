@@ -14,8 +14,9 @@ nonisolated enum DailyPhrase {
     static func phrase(on date: Date, from phrases: [String], calendar: Calendar = .current) -> String {
         let start = calendar.date(from: epoch)!
         let days = calendar.dateComponents([.day], from: calendar.startOfDay(for: start), to: calendar.startOfDay(for: date)).day!
-        // Stepping by a prime visits every phrase once before repeating, in an order that does not follow the list.
-        let index = ((days * 7_919) % phrases.count + phrases.count) % phrases.count
+        // A step coprime with the list's length visits every phrase once before repeating; 17 keeps
+        // neighbouring days far apart in the list, so tomorrow's phrase is not the next or previous line.
+        let index = ((days * 17) % phrases.count + phrases.count) % phrases.count
         return phrases[index]
     }
 }

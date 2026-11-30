@@ -41,7 +41,7 @@ final class GameStore {
         guard (1...Match.maxPlayers).contains(names.count) else { return }
         playerNames = names
         if names.count == 1 {
-            begin(Match(solo: names[0], phrases: Array(language.phrases.shuffled().prefix(Match.soloRounds))))
+            begin(Match(solo: names[0], phrases: Array(language.phrases.shuffled().prefix(Match.soloRounds)), language: language))
         } else {
             begin(Match(party: names))
         }
@@ -49,7 +49,7 @@ final class GameStore {
 
     func startDaily(on date: Date = .now) {
         guard dailyScore(on: date) == nil else { return }
-        begin(Match(daily: playerNames.first ?? Self.defaultName(0), phrase: DailyPhrase.phrase(on: date, from: language.phrases)))
+        begin(Match(daily: playerNames.first ?? Self.defaultName(0), phrase: DailyPhrase.phrase(on: date, from: language.phrases), language: language))
         defaults.set(DailyPhrase.day(of: date), forKey: Key.dailyStarted)
     }
 
@@ -70,6 +70,8 @@ final class GameStore {
     func confirmOriginal() { update { $0.confirmOriginal() } }
 
     func restartRound() { update { $0.restartRound() } }
+
+    func setPhoneVoiceDefault(_ isDefault: Bool) { update { $0.isPhoneVoiceDefault = isDefault } }
 
     func confirmAttempt(score: Int, on date: Date = .now) {
         guard var match, case .turn = match.step else { return }

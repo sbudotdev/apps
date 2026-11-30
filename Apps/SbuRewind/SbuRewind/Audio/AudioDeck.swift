@@ -20,6 +20,7 @@ final class AudioDeck {
     private(set) var recordingTicks = 0
 
     private var recorder: AVAudioRecorder?
+    private var isSessionActive = false
     private var recorderDelegate: RecorderDelegate?
     private var onRecorded: ((Bool) -> Void)?
     private let engine = AVAudioEngine()
@@ -111,6 +112,7 @@ final class AudioDeck {
     }
 
     private func interrupt() {
+        isSessionActive = false
         if isRecording {
             wasInterrupted = true
             recorder?.stop()
@@ -173,11 +175,14 @@ final class AudioDeck {
         isPlaying = false
     }
 
+    /// Sets up and activates the session once; again after an interruption deactivated it.
     private func activateSession() -> Bool {
+        guard !isSessionActive else { return true }
         let session = AVAudioSession.sharedInstance()
         do {
             try session.setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .allowBluetoothHFP, .allowBluetoothA2DP])
             try session.setActive(true)
+            isSessionActive = true
             return true
         } catch {
             return false

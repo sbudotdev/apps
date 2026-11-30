@@ -8,7 +8,7 @@ Sbu Rewind is a game to play together: someone records a phrase, everyone hears 
 - Share the funniest clip with the iPhone share sheet
 - Random phrases in Italian and English: tongue twisters, proverbs, silly lines
 - Your record stays on the iPhone, and the full stop lights up when you beat it
-- The score is worked out on the phone, with no network: the audio never leaves it
+- The score is worked out on the phone, with no network: the audio leaves the phone only if you share a clip
 - Light and dark theme, Dynamic Type, VoiceOver, offline
 
 Sbu does one thing: a game for imitating phrases backwards and laughing together.

@@ -37,29 +37,37 @@ nonisolated struct Match: Codable, Equatable, Sendable {
     private(set) var step: Step
     /// Whether an attempt in this game already beat the Record: the Closure plays once a game.
     var hasBeatenRecord = false
+    /// The language the phone reads in, fixed when the game starts: changing it in settings mid-game
+    /// would read the phrases with the wrong voice. `nil` in a party, where the players say the phrases.
+    let language: PhraseLanguage?
+    /// False when the language's default voice was missing and another one read the phrases:
+    /// the daily score is then not comparable with other phones.
+    var isPhoneVoiceDefault = true
 
     /// A game where everyone is the Voice once. Needs from 2 to 6 players.
     init(party players: [String]) {
         precondition((2...Self.maxPlayers).contains(players.count))
         kind = .party
+        language = nil
         self.players = players
         rounds = players.indices.map { Round(voice: $0) }
         step = .voice
     }
 
     /// A game alone: the phone reads each phrase.
-    init(solo player: String, phrases: [String]) {
-        self.init(kind: .solo, player: player, phrases: phrases)
+    init(solo player: String, phrases: [String], language: PhraseLanguage) {
+        self.init(kind: .solo, player: player, phrases: phrases, language: language)
     }
 
     /// Today's phrase, read by the phone, one attempt.
-    init(daily player: String, phrase: String) {
-        self.init(kind: .daily, player: player, phrases: [phrase])
+    init(daily player: String, phrase: String, language: PhraseLanguage) {
+        self.init(kind: .daily, player: player, phrases: [phrase], language: language)
     }
 
-    private init(kind: Kind, player: String, phrases: [String]) {
+    private init(kind: Kind, player: String, phrases: [String], language: PhraseLanguage) {
         precondition(!phrases.isEmpty)
         self.kind = kind
+        self.language = language
         players = [player]
         rounds = phrases.map { Round(voice: nil, phrase: $0) }
         step = .turn(player: 0)
@@ -79,10 +87,16 @@ nonisolated struct Match: Codable, Equatable, Sendable {
         rounds[roundIndex].phrase = phrase
     }
 
-    /// The Voice has recorded the original: the first imitator's turn.
+    /// The Voice has recorded the original: the turn of the first imitator who has not scored yet in this round.
+    /// When everyone already has (the original was recorded again after a lost clip), the round is over.
     mutating func confirmOriginal() {
         guard step == .voice else { return }
-        step = .turn(player: imitators[0])
+        if let player = imitators.first(where: { round.scores[$0] == nil }) {
+            step = .turn(player: player)
+        } else {
+            step = .reveal(player: imitators[imitators.count - 1])
+            next()
+        }
     }
 
     /// The imitation is confirmed with its score: the reveal.

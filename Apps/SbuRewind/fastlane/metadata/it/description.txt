@@ -8,7 +8,7 @@ Sbu Rewind è un gioco da fare in compagnia: qualcuno registra una frase, tutti 
 - Condividi la clip più buffa con il foglio di condivisione dell'iPhone
 - Frasi a caso in italiano e in inglese: scioglilingua, proverbi, frasi buffe
 - Il record resta sull'iPhone, e il punto fermo si colora quando lo superi
-- Il punteggio si calcola sul telefono, senza rete: l'audio non esce mai
+- Il punteggio si calcola sul telefono, senza rete: l'audio esce dal telefono solo se condividi una clip
 - Tema chiaro e scuro, testo dinamico, VoiceOver, offline
 
 Sbu fa una cosa sola: un gioco per imitare le frasi al contrario e ridere insieme.

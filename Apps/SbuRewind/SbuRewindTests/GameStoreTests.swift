@@ -23,6 +23,22 @@ struct GameStoreTests {
         #expect(store.playerNames == [GameStore.defaultName(0)])
     }
 
+    @Test func changingTheLanguageMidGameLeavesTheGamesLanguage() {
+        let store = makeStore()
+        store.language = .italian
+        store.start(names: ["Anna"])
+        store.language = .english
+        #expect(store.match?.language == .italian)
+        #expect(store.match.map { $0.rounds.allSatisfy { Phrases.italian.contains($0.phrase ?? "") } } == true)
+    }
+
+    @Test func theOtherVoiceNoticeSurvivesARelaunch() {
+        let store = makeStore()
+        store.startDaily(on: Date(timeIntervalSince1970: 1_796_000_000))
+        store.setPhoneVoiceDefault(false)
+        #expect(makeStore().match?.isPhoneVoiceDefault == false)
+    }
+
     @Test func twoNamesStartAParty() {
         let store = makeStore()
         store.start(names: ["Anna", "Bruno"])

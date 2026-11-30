@@ -39,7 +39,7 @@ struct MatchTests {
     }
 
     @Test func aSoloGameHasThePhoneAsTheVoice() {
-        var match = Match(solo: "Giocatore 1", phrases: ["a", "b", "c", "d", "e"])
+        var match = Match(solo: "Giocatore 1", phrases: ["a", "b", "c", "d", "e"], language: .english)
         #expect(match.isPhoneVoice)
         #expect(match.step == .turn(player: 0))
         for score in [10, 20, 30, 40, 50] {
@@ -51,7 +51,7 @@ struct MatchTests {
     }
 
     @Test func theDailyGameIsOneAttempt() {
-        var match = Match(daily: "Giocatore 1", phrase: "Tigre contro tigre.")
+        var match = Match(daily: "Giocatore 1", phrase: "Tigre contro tigre.", language: .italian)
         #expect(match.round.phrase == "Tigre contro tigre.")
         match.confirmAttempt(score: 82)
         match.next()
@@ -82,6 +82,27 @@ struct MatchTests {
         match.restartRound()
         #expect(match.step == .voice)
         #expect(match.totals == [0, 40, 0])
+
+        // Bruno already played: after the new original it is Carla's turn, and Bruno keeps his 40.
+        match.confirmOriginal()
+        #expect(match.step == .turn(player: 2))
+        #expect(match.totals == [0, 40, 0])
+    }
+
+    @Test func aLostOriginalAfterEveryoneScoredMovesToTheNextRound() {
+        var match = Match(party: ["Anna", "Bruno"])
+        match.confirmOriginal()
+        match.confirmAttempt(score: 40)
+        match.restartRound()
+        match.confirmOriginal()
+        #expect(match.roundIndex == 1)
+        #expect(match.step == .voice)
+        #expect(match.totals == [0, 40])
+    }
+
+    @Test func thePhoneReadsInTheLanguageTheGameStartedWith() {
+        #expect(Match(solo: "A", phrases: ["a"], language: .english).language == .english)
+        #expect(Match(party: ["A", "B"]).language == nil)
     }
 
     @Test func aMatchSurvivesARelaunch() throws {
