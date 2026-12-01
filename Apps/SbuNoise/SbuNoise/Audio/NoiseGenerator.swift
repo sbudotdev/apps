@@ -7,7 +7,7 @@
 /// them needs no volume change. Gains measured with an EBU R128 meter, then raised by 1.2 dB:
 /// the mono noise loses that much more than a stereo loop on its way through the layer's mixer
 /// (SoundEngineTests.aNoiseAndALoopReachTheOutputAlike).
-nonisolated struct NoiseGenerator: Sendable {
+nonisolated struct NoiseGenerator: SampleSource {
     let color: NoiseColor
     private var state: UInt64
     private var pink: (Float, Float, Float, Float, Float, Float, Float) = (0, 0, 0, 0, 0, 0, 0)

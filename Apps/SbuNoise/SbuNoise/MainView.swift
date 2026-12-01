@@ -15,6 +15,7 @@ struct MainView: View {
     @State private var isCreatingMix = false
     @State private var isManaging = false
     @State private var isShowingClock = false
+    @State private var isEjectingWater = false
     @State private var editingMix: Mix?
     /// The Closure on the figure while it plays.
     @State private var isClosing = false
@@ -86,6 +87,10 @@ struct MainView: View {
                     }
                 }
             }
+            // Next to the settings gear: a tool for the speaker, not a fifth place in the bar.
+            ToolbarItem(placement: .topBarTrailing) {
+                Button("Espelli l'acqua", systemImage: "drop") { isEjectingWater = true }
+            }
             ToolbarItemGroup(placement: .bottomBar) {
                 // ponytail: the recorder and the generator join this menu with their tickets.
                 Menu("Crea", systemImage: "plus") {
@@ -110,6 +115,9 @@ struct MainView: View {
         }
         .sheet(isPresented: $isCreatingMix) {
             NewMixFlow(player: model)
+        }
+        .sheet(isPresented: $isEjectingWater) {
+            WaterEjectSheet(player: model)
         }
         // A sheet on screen would keep the ringing alarm from showing.
         .onChange(of: alarms.ringing?.id) { _, ringingID in
@@ -155,6 +163,7 @@ struct MainView: View {
         isShowingTimers = false
         isCreatingMix = false
         isManaging = false
+        isEjectingWater = false
         editingMix = nil
     }
 

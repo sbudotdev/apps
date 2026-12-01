@@ -34,7 +34,15 @@ final class SoundEngine {
         // The session's rate, not `outputNode`'s: reading the output node before the session is
         // set up left wired EarPods with sound in the left ear only.
         let sampleRate = AVAudioSession.sharedInstance().sampleRate
-        let node = Self.makeNoiseNode(color, sampleRate: sampleRate > 0 ? sampleRate : 44_100)
+        let node = Self.makeSourceNode(NoiseGenerator(color: color, seed: UInt64.random(in: 1...UInt64.max)), sampleRate: sampleRate > 0 ? sampleRate : 44_100)
+        try add(node, id: id, format: node.outputFormat(forBus: 0))
+    }
+
+    /// Adds a generated sine at `frequency`, replacing any layer with the same id.
+    func addTone(frequency: Double, id: String) throws {
+        try activateSession()
+        let sampleRate = AVAudioSession.sharedInstance().sampleRate > 0 ? AVAudioSession.sharedInstance().sampleRate : 44_100
+        let node = Self.makeSourceNode(ToneGenerator(frequency: frequency, sampleRate: sampleRate), sampleRate: sampleRate)
         try add(node, id: id, format: node.outputFormat(forBus: 0))
     }
 
@@ -244,10 +252,10 @@ final class SoundEngine {
         try AVAudioSession.sharedInstance().setActive(true)
     }
 
-    /// A mono source node rendering `color` on the audio thread: the generator is captured by value
-    /// and never shared, so the render block takes no locks and allocates nothing.
-    private nonisolated static func makeNoiseNode(_ color: NoiseColor, sampleRate: Double) -> AVAudioSourceNode {
-        var generator = NoiseGenerator(color: color, seed: UInt64.random(in: 1...UInt64.max))
+    /// A mono source node rendering `generator` on the audio thread: the generator is captured by
+    /// value and never shared, so the render block takes no locks and allocates nothing.
+    private nonisolated static func makeSourceNode(_ source: some SampleSource, sampleRate: Double) -> AVAudioSourceNode {
+        var generator = source
         let format = AVAudioFormat(standardFormatWithSampleRate: sampleRate, channels: 1)!
         return AVAudioSourceNode(format: format) { _, _, frameCount, audioBufferList in
             for buffer in UnsafeMutableAudioBufferListPointer(audioBufferList) {

@@ -1,0 +1,32 @@
+{
+  "id": "6499516431",
+  "name": "Clear Wave - Espellere acqua",
+  "developer": "Tiny Boom Ltd.",
+  "bundle_id": "com.tinyboom.clearwave",
+  "store_country": "it",
+  "ranks": {},
+  "price": 0.0,
+  "formatted_price": "Gratis",
+  "currency": "EUR",
+  "genre": "Music",
+  "genres": [
+    "Musica",
+    "Utility"
+  ],
+  "description": "Ti sembra che il tuo telefono abbia bisogno di un po' più di attenzione? Clear Wave ti ha coperto con una gamma di fantastici strumenti audio.\n\nPerché hai bisogno di Clear Wave:\n\n- Genera onde sonore chiare a frequenze da 0Hz a 22.000Hz per creare il tuo paesaggio sonoro ideale.\n- Mostra al tuo vicino che la sua musica \"silenziosa\" non è così silenziosa con il nostro misuratore di decibel.\n- Le zanzare ti infastidiscono? Eliminale con il nostro generatore di frequenze preciso e potente.\n- Passa dalla modalità chiara a quella scura, entrambe sono fantastiche.\n\nInoltre, godrai di un'esperienza senza pubblicità perché nulla dovrebbe interrompere l'uso dell'app.\n\nPotremmo continuare, ma perché non provarlo tu stesso? Immergiti ed esplora Clear Wave!\n\nHai domande, suggerimenti o reclami? Scrivici a support@tinyboom.com.\n\nInformativa sulla privacy: https://tinyboom.com/privacy-policy/\nTermini di servizio: https://tinyboom.com/terms-of-service/",
+  "release_notes": "Ciao a tutti! Ecco le novità di questo aggiornamento:\n\n- Miglioramenti delle prestazioni per un'esperienza perfetta.\n- Correzione di bug – Quei fastidiosi problemi? Sono ormai storia.\n\nAggiorna ora e goditi i miglioramenti!",
+  "version": "1.15.1",
+  "current_version_release_date": "2025-10-02T08:32:14Z",
+  "rating": 4.53425,
+  "rating_count": 146,
+  "minimum_os": "16.0",
+  "url": "https://apps.apple.com/it/app/clear-wave-espellere-acqua/id6499516431?uo=4",
+  "screenshot_urls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/09/9c/99099c9b-92c6-270a-7f58-da9e612d46a3/Scr_1.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/5e/df/6e5edf60-d40d-6153-a56c-05c77fb11fe3/Scr_2.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/10/9c/34109c77-745b-0818-2534-a57cc5f698ab/Scr_9.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/bc/15/0cbc15a0-6fae-f310-d043-6227fa7ba0c3/Scr_10.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/58/c9/4858c908-64b5-8b24-81e8-a272ecd65c0b/Scr_11.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/f1/94/21f19488-d54a-d6a2-f4f2-1d1d830cdec8/Scr_12.jpg/320x480bb.jpg"
+  ]
+}
