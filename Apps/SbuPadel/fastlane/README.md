@@ -31,6 +31,38 @@ Internal TestFlight group with every build, with SBU_TESTER_EMAIL (default matte
 
 Unit tests on the simulator
 
+### ios snapshot
+
+```sh
+[bundle exec] fastlane ios snapshot
+```
+
+App Store screenshots of the iPhone (Snapfile), Italian and English
+
+### ios watch_snapshot
+
+```sh
+[bundle exec] fastlane ios watch_snapshot
+```
+
+The Apple Watch screenshot, which App Store Connect requires with a Watch app (Tools/watch_screenshots.sh)
+
+### ios frames
+
+```sh
+[bundle exec] fastlane ios frames
+```
+
+The iPhone slides on paper with the icon engraving (Tools/make_screenshots.py)
+
+### ios metadata
+
+```sh
+[bundle exec] fastlane ios metadata
+```
+
+Upload only metadata and framed screenshots to the App Store listing, without a build or submitting
+
 ### ios create_app
 
 ```sh
