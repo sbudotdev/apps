@@ -1,0 +1,1 @@
+carte,collezione,scanner,raccoglitore,tcg,collezionabili,catalogo,foil,set,offline
