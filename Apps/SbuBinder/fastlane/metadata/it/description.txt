@@ -1,0 +1,14 @@
+Sbu Binder cataloga le tue carte Disney Lorcana: inquadri una carta, l'app legge la riga in basso e te la propone, un tocco e finisce nella collezione.
+
+- Riconosce la carta dal numero e dal set stampati in basso, in qualunque lingua: italiano, inglese, francese, tedesco.
+- Modalità raffica: tieni ferma la carta e si salva da sola, con una vibrazione e il tasto Annulla. Fatta per sessioni da centinaia di carte.
+- Normale o foil con un interruttore che resta attivo tra una carta e l'altra; più copie della stessa carta, per finitura e lingua.
+- Più collezioni con il loro nome, e per ciascuna quante carte hai di ogni set.
+- Se una carta non si legge (bustina, riflessi, usura), la cerchi per nome nel catalogo e la aggiungi a mano.
+- Il catalogo completo è dentro l'app: funziona anche senza rete.
+
+Sbu Binder è un'app non ufficiale, gratuita e fatta da un fan: non è pubblicata, approvata né sostenuta da Disney o Ravensburger. Disney Lorcana © Disney. I nomi e le immagini delle carte appartengono a Disney e Ravensburger. Dati delle carte da LorcanaJSON.
+
+Sbu fa una cosa sola: tiene il conto delle tue carte.
+
+Nessun abbonamento. Nessun acquisto in-app. Nessun account. Nessuna pubblicità. Nessun tracking. Dati solo sul dispositivo.

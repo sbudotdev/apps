@@ -1,0 +1,1 @@
+cards,collection,scanner,binder,tcg,collectible,catalog,foil,set,offline,tracker
