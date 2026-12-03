@@ -10,7 +10,7 @@ struct ContrastTests {
         ("habits", .habits), ("subscriptions", .subscriptions), ("level", .level), ("scanner", .scanner),
         ("clean", .clean), ("find", .find), ("fuel", .fuel), ("grid", .grid), ("inventory", .inventory),
         ("libretto", .libretto), ("meds", .meds), ("moon", .moon), ("noise", .noise), ("remote", .remote),
-        ("shrink", .shrink), ("speed", .speed), ("tidy", .tidy), ("chats", .chats),
+        ("shrink", .shrink), ("speed", .speed), ("tidy", .tidy), ("chats", .chats), ("rewind", .rewind), ("intruso", .intruso), ("quote", .quote),
     ]
 
     @Test(arguments: [ColorScheme.light, .dark])

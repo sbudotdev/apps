@@ -8,7 +8,7 @@ v3.4 · 22 novembre 2026, sera (corretta dopo la revisione di SBU-346): coda App
 
 **sbu.dev rifà gratis il software che oggi si paga, in tre rami.** **App**: le app iPhone più vendute, rifatte gratis, una a settimana. **Giochi**: i giochi più giocati, rifatti senza pubblicità, uno al mese. **Software**: il software che le aziende pagano centinaia di migliaia di euro l'anno, rifatto open source; il primo progetto è **Sbu Commerce**, un backend e-commerce B2B open source e self-hosted. Stesse regole per tutti: niente abbonamenti, niente pubblicità, niente tracking, i dati restano a chi li possiede.
 
-**Oggi (22/11, verificato su App Store Connect e con il lookup pubblico dell'App Store):** 7 app in vendita (Subscriptions 2.1.0, Scanner 2.0.1, Find 1.0, e dal 22/11 Moon, Clean, Level e Noise). Moon 1.1 e Noise 1.1 sono già in vendita, Level 1.2 è in revisione; Habits e Speed ancora respinte. Coda delle app nuove, una a settimana: Chats 23/11; il 30/11 Prompter se [SBU-333](/SBU/issues/SBU-333) è pronto e approvato dal QA entro il 29/11, altrimenti Fuel il 30/11 e Prompter il 7/12 (lo decide il Lead il 30/11); poi Squares e Inventory, le date le fissa il Lead dopo il 30/11; Speed e Habits ferme sulla telefonata con Apple. Nessun lancio registrato in `marketing/log.md`. Punteggio 53/85 (§3).
+**Oggi (28/11, verificato su App Store Connect e con il lookup pubblico dell'App Store):** 10 app in vendita: Subscriptions, Scanner, Find, Moon, Clean, Level, Noise, Chats e Habits (dal 24/11) e **Sbu Squares 1.0, il primo gioco, dal 28/11** (build 2, inviata il 26/11, gratis, Apple ID 6838484975). Prompter 1.0 (Mac e iPhone) in revisione dal 27/11. Speed ancora respinta, ferma sulla telefonata con Apple. Coda delle app nuove, una a settimana (deciso dal Lead il 28/11, [SBU-490](/SBU/issues/SBU-490)): Fuel il 7/12, Inventory il 14/12, ogni invio approvato a parte da Matteo. In `marketing/log.md` ci sono le uscite, nessun post registrato. Bozza del post di lancio di Squares in `squares/lancio.md`, da approvare. Punteggio 53/85 (§3).
 
 Al 18/10 era così: 2 app live (Subscriptions 2.0, Scanner 2.0), Find 1.0 in revisione, 4 app respinte il 14/10 (4.3) in attesa della risposta di Apple, 3 pronte su ASC e mai inviate (Chats, Fuel, Inventory), 7 scritte e mai su ASC, Squares (primo gioco) su main. Software: ADR-0016 e pagine `/software` online, il repo `commerce-dev` non esiste ancora. E nessuno conosce ancora sbu.dev: zero lanci usciti, 1 recensione, 1 stella GitHub, zero backlink. Punteggio di partenza 51/85.
 
@@ -16,13 +16,13 @@ Al 18/10 era così: 2 app live (Subscriptions 2.0, Scanner 2.0), Find 1.0 in rev
 
 ### Tre scommesse (una per ramo, più un tetto comune)
 1. **App: rispondere a ricerche che esistono già.** Una pagina "alternativa gratis a <app a pagamento>" per ogni app, IT e EN; Matteo in video ("Questa app costa 40 € l'anno. L'ho rifatta gratis."); SbuKit che chiede recensioni e fa condividere. Lancio della collezione (Show HN + Product Hunt) a metà dicembre.
-2. **Giochi: "senza pubblicità" come unica promessa.** Sbu Squares a dicembre, poi un gioco al mese; ASO su "no ads", video di gameplay, partita del giorno da condividere. È la porta d'ingresso a sbu.dev per il pubblico più grande.
+2. **Giochi: "senza pubblicità" come unica promessa.** Sbu Squares in vendita dal 28/11, poi un gioco al mese; ASO su "no ads", video di gameplay, partita del giorno da condividere. È la porta d'ingresso a sbu.dev per il pubblico più grande.
 3. **Software (Sbu Commerce): il commerce enterprise, open source.** Un backend B2B che le aziende installano sui propri server, al posto di licenze da centinaia di migliaia di euro l'anno. Pubblico piccolo ma che spende molto, ed è il mestiere di Matteo: credibilità che le app non danno.
 - **Il tetto comune**: un solo brand (sbu.dev), un solo volto (Matteo), un solo manifesto ("il software che si paga, rifatto gratis") e un sito con tre rami: `/apps`, `/games`, `/software`.
 
 ### 90 giorni (19 ott – 10 gen)
 - **App**, sett. 1–12: la base è fatta (Search Console, Smart Banner, review request in SbuKit, 6 pagine alternativa, strumenti, RSS). Ora: lancio di Find il giorno dell'approvazione, un Show HN per app, il primo video, poi Show HN e Product Hunt della collezione a metà dicembre (§9).
-- **Giochi**: prova completa di Squares, screenshot, TestFlight, invio a inizio dicembre; `/games` online all'approvazione.
+- **Giochi**: Squares in vendita dal 28/11 (inviata il 26/11). Restano il post di lancio (bozza IT/EN in `squares/lancio.md`, mosse G1 e G3, da approvare) e `/games` sul sito (repo `site`, ticket a parte).
 - **Software / Sbu Commerce**: ADR-0016 e `/software/commerce` già fatti; restano repo `commerce-dev`, primo spike (catalogo, prodotto, carrello), primo articolo tecnico. Niente lancio pubblico prima di una demo che gira. Aggiornamento del 23/11: `commerce-dev` e M1 (catalogo, ricerca, carrello anonimo) fatti, v0.1.0 pubblica su github.com/sbudotdev/commerce; resta l'articolo tecnico. Lancio in §9.
 
 ### Obiettivo a 12 mesi
@@ -130,7 +130,7 @@ Matteo è π-shaped su **prodotto + design system** e T-shaped sulla distribuzio
 
 ### In corso (22/11)
 - Moon 1.1 e Noise 1.1 in vendita dal 22/11 (icona e screenshot nuovi); Level 1.2 in revisione dal 22/11, porta l'icona nuova, il mirino con la fotocamera e le funzioni della 1.1. Sono aggiornamenti, non occupano lo slot.
-- Calendario degli invii approvato il 22/11 (`docs/stato.md` §4): Chats settimana del 23/11, Fuel del 30/11, Squares del 7/12, Prompter del 14/12. Aggiornato da Matteo il 22/11 alle 23:00 ([SBU-309](/SBU/issues/SBU-309)): Prompter ha la priorità, il 30/11 va a Prompter se SBU-333 è approvato dal QA entro il 29/11, altrimenti a Fuel e Prompter passa al 7/12. Ogni invio va approvato a parte.
+- Calendario degli invii approvato il 22/11 (`docs/stato.md` §4): Chats settimana del 23/11, Fuel del 30/11, Squares del 7/12, Prompter del 14/12. Aggiornato da Matteo il 22/11 alle 23:00 ([SBU-309](/SBU/issues/SBU-309)): Prompter ha la priorità, il 30/11 va a Prompter se SBU-333 è approvato dal QA entro il 29/11, altrimenti a Fuel e Prompter passa al 7/12. Ogni invio va approvato a parte. Aggiornato il 28/11 ([SBU-490](/SBU/issues/SBU-490)): Squares inviata il 26/11 e uscita il 28/11, Prompter inviata il 27/11 e in revisione; il 7/12 va a Fuel, Inventory sale al 14/12.
 - Habits respinta (4.3): Apple ha offerto una telefonata con App Review, accettata. Speed ancora respinta, nessuna notizia.
 - Lanci: Show HN di Clean (24/11), Moon (2/12), Noise (9/12), collezione (15/12, se ≥ 8 app), Level dopo la 1.2 (`marketing/calendario-lanci.md`). Da approvare.
 - Sito: le anteprime OG di squares e social sono online (`sbu.dev/og/squares.png` e `/og/social.png` rispondono 200 il 22/11, site PR #6 fusa). Gli accenti os e ztl (site PR #9) aspettano il merge ([SBU-320](/SBU/issues/SBU-320)).
@@ -156,15 +156,15 @@ Fonte della coda: [SBU-324](/SBU/issues/SBU-324), che legge gli stati su App Sto
 | Level | 1.2 (7) `IN_REVIEW`, icona nuova, mirino e unità nuove | post IT/EN in `level/lancio.md` § Aggiornamento 1.2, sostituisce il post in attesa; sblocca lo Show HN di Level | `01-main_framed.png` (worktree SBU-267); nessuno screenshot del mirino | l'uscita; uno screenshot del mirino dal telefono, se lo si vuole nel post |
 | Noise | 1.1 (5) `READY_FOR_SALE`, icona e schermate nuove, orari più leggibili | post dell'aggiornamento saltato; l'immagine nuova va nel post di lancio del 26/11 | `01-main_framed.png` (worktree SBU-267) | niente |
 
-**App nuove, una a settimana** (date di [SBU-324](/SBU/issues/SBU-324)). Il 30/11 va a Prompter o a Fuel, lo decide il Lead il 30/11: Prompter se SBU-333 è approvato dal QA entro il 29/11, altrimenti Fuel il 30/11 e Prompter il 7/12. Le date dopo il 30/11 qui sotto sono quelle di prima e possono slittare di una settimana:
+**App nuove, una a settimana** (date di [SBU-324](/SBU/issues/SBU-324)). Il 30/11 va a Prompter o a Fuel, lo decide il Lead il 30/11: Prompter se SBU-333 è approvato dal QA entro il 29/11, altrimenti Fuel il 30/11 e Prompter il 7/12. Le date dopo il 30/11 qui sotto sono quelle di prima e possono slittare di una settimana. Aggiornamento del 28/11: Squares e Prompter sono partite prima, Fuel va al 7/12 e Inventory al 14/12:
 
 | Invio | App | ASC (descrizioni di SBU-324 e SBU-304, 22/11) | Testi | Screenshot | Video | Manca per il lancio |
 |---|---|---|---|---|---|---|
 | 23/11 | Chats 1.0 (5) | build 5 agganciata (SBU-324), invio il 23/11 | kit completo in `chats/lancio.md`: Instagram, Bluesky, Reddit, Show HN (a gennaio), PR open-source-ios-apps, AlternativeTo | 5 framed IT/EN, worktree SBU-304 | demo da simulatore del 18/11 (`~/Desktop/sbu-video/SbuChats.mp4`, 25 s), da ricontrollare sull'interfaccia di oggi | approvazione di Apple; settimana dello Show HN a gennaio |
-| 30/11 o 7/12 | Fuel 1.0 (5) | build 5 agganciata | nessuno: solo la descrizione dello Store | 5 framed IT/EN, worktree SBU-304 | nessuno | kit `fuel/lancio.md` |
-| 7/12 | Squares (primo gioco) | nessun record ASC | nessuno | nessuno | demo da simulatore del 18/11 (`SbuSquares.mp4`, 17 s) | record ASC, screenshot, kit |
-| 30/11, 7/12 o 14/12 | Prompter (Mac + iPhone) | 1.0 macOS e iOS, nessuna build | solo `prompter/hooks.md` | nessuno | nessuno | build, screenshot, kit |
-| 21/12 | Inventory 1.0 (4) | build 4 (QA SBU-305) | nessuno | 5 framed IT/EN, worktree SBU-304 | nessuno | kit; cade nella pausa di Natale, il lancio va a gennaio |
+| 7/12 | Fuel 1.0 (5) | build 5 agganciata | nessuno: solo la descrizione dello Store | 5 framed IT/EN, worktree SBU-304 | nessuno | kit `fuel/lancio.md` |
+| 26/11, uscita 28/11 | Squares 1.0 (2), primo gioco | `READY_FOR_SALE` dal 28/11, Apple ID 6838484975 | IT/EN in `squares/lancio.md` (G1, G3), approvato il 29/11 | 2 sullo Store (lookup del 28/11) | demo da simulatore del 18/11 (`SbuSquares.mp4`, 17 s), da ricontrollare sull'interfaccia di oggi | post approvato il 29/11, lo pubblica Matteo; video di gameplay G3 |
+| 27/11 | Prompter (Mac + iPhone) | 1.0 (7) macOS e iOS, `WAITING_FOR_REVIEW` | solo `prompter/hooks.md` | nessuno | nessuno | esito di App Review, kit |
+| 14/12 | Inventory 1.0 (4) | build 4 (QA SBU-305) | nessuno | 5 framed IT/EN, worktree SBU-304 | nessuno | kit `inventory/lancio.md` |
 | dopo la telefonata | Speed 1.1, Habits | REJECTED | nessuno | — | Speed: demo del 18/11 | la telefonata con Apple ([SBU-263](/SBU/issues/SBU-263)) |
 
 Le demo di Moon e Noise in `~/Desktop/sbu-video/` sono del 18/11, prima delle schermate rifatte: per la 1.1 vanno rigirate. Gli screenshot framed sono tutti fuori dal repo (`.gitignore`), nei worktree dei ticket che li hanno generati: se un worktree viene cancellato, si rigenerano con `fastlane screenshots` o si prendono dallo Store dopo l'uscita.
@@ -203,7 +203,7 @@ Cosa si riusa:
 - **Il sito Astro** ospita la vetrina `/games` (niente versione web dei giochi, decisione 18/10).
 - **I profili social** presi in §9 #2 servono anche per i video di gameplay.
 Mancano: un motore di gioco (non serve: SwiftUI `Canvas` + `TimelineView` bastano per una griglia 8×8), una persona che faccia playtest (Matteo + 3 amici), la verifica `originality-check` per un genere saturo.
-Punteggio: invariato (51/85) finché Squares non esce. I giochi aprono la voce 14 (Lanci) e 4 (ASO) su un pubblico nuovo, ma per ora non c'è niente da misurare.
+Punteggio: invariato (51/85) finché Squares non esce. Squares è uscita il 28/11: da qui si misurano download e retention al giorno 7 (ASC Analytics). I giochi aprono la voce 14 (Lanci) e 4 (ASO) su un pubblico nuovo.
 
 ### Software / Sbu Commerce
 **v0.1.0 pubblica dal 23/11** ([SBU-362](/SBU/issues/SBU-362)): repo https://github.com/sbudotdev/commerce (MIT, un solo commit con il tag), release https://github.com/sbudotdev/commerce/releases/tag/v0.1.0, CI verde sul commit pubblico (run 45165376540). La repo di lavoro resta privata, `commerce-dev`.
@@ -643,9 +643,9 @@ Settimane 10–11 cadono a Natale: niente lanci, solo ritmo fisso e articolo di 
 |---|---|---|---|---|---|
 | G1 | **ADR giochi**: "una meccanica per gioco", punteggio come `SbuFigure`, niente dark pattern, cella `.set` (§2 vincoli 6–7) | 3 (2–8 nov) | C → M | — | **Fatto 18/10** (ADR-0015) |
 | G2 | **Squares su main** (una partita senza fine come l'originale, record nel cartiglio), installato sul tuo iPhone; playtest con 3 persone | 3–5 | C → M | Act | **Gioco fatto**; playtest con altre persone da fare |
-| G3 | Prova completa, screenshot Store, record ASC, TestFlight | 1–7 | C → M review | — | Test verdi, prova sul dispositivo con Matteo |
+| G3 | Prova completa, screenshot Store, record ASC, TestFlight | 1–7 | C → M review | — | **Fatto**: build 2 inviata il 26/11, in vendita dal 28/11 |
 | G4 | `originality-check` + `release-review` + `appstore-review`, metadati e screenshot (§4 G1) | 7 | C → M | Acq | Punteggio di originalità ok |
-| G5 | **Invio ad Apple** (in aggiunta al submit settimanale delle app) | 8 (circa 10 dic) | M | — | In review |
+| G5 | **Invio ad Apple** (in aggiunta al submit settimanale delle app) | 8 (circa 10 dic) | M | — | **Fatto**: inviata il 26/11, in vendita dal 28/11 |
 | G6 | All'approvazione: `sbu.dev/games` (vetrina) + pagina alternativa, video gameplay, r/iosgaming + r/AppHookup, mail TouchArcade/Pocket Gamer | 9–10 | C → M | Acq | Online |
 | G7 | Secondo gioco: scelta (§10) e prototipo iOS | 11–12 | C → M | — | Prototipo giocabile su TestFlight interno |
 

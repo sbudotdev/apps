@@ -19,6 +19,7 @@ Un solo stato per app, aggiornato a ogni passaggio: **pianificata** → **in svi
 | Sbu Inventory | 1.0 (2) | TestFlight | Sbu Inventory (#468) |
 | Sbu Clean | 1.0 | respinta il 14/10 (4.3), risposta in attesa | Sbu Clean (#292) |
 | Sbu Habits | 1.1 (7) | pubblicata il 24/11/2026 | Sbu Habits (#108) |
+| Sbu Squares (gioco) | 1.0 (2) | pubblicata il 28/11/2026 | ADR-0015 |
 | Sbu Noise | 1.0 | respinta il 14/10 (4.3), risposta in attesa | Sbu Noise (#422) |
 | Sbu Moon | 1.0 | respinta il 14/10 (4.2.6), risposta in attesa | – |
 | Sbu Find | 1.0 | su main 17/10: app e scheda pronte; mancano test sul device e TestFlight | Sbu Find (#248) |
@@ -28,15 +29,17 @@ Un solo stato per app, aggiornato a ogni passaggio: **pianificata** → **in svi
 | Sbu Libretto | 1.0 | su main 17/10: app e scheda pronte; mancano test sul device e TestFlight | Sbu Libretto (#478) |
 | Sbu Meds | 1.0 | su main 17/10: app e scheda pronte; mancano test sul device e TestFlight (Cycle non ancora fatta) | Sbu Meds (#480) |
 | Sbu Cycle | 1.0 | pianificata | Sbu Cycle (#230) |
+| Sbu Knit | 1.0 | pianificata, seconda dopo Cycle ([SBU-500](/SBU/issues/SBU-500)) | da creare |
 | Sbu Remote | 1.0 | su main 17/10; mancano test su una TV vera, entitlement multicast, `fastlane snapshot`, record ASC e TestFlight | Sbu Remote (#365) |
 | Sbu Cast | 1.0 | pianificata | da creare |
 | Sbu Image | 1.0 | pianificata | da creare |
 | Sbu Gif | 1.0 | pianificata | da creare |
 | Sbu Tags | 1.0 | pianificata | da creare |
-| Sbu Knit | 1.0 | pianificata | da creare |
 | Sbu Chores | 1.0 | pianificata | da creare |
 | Sbu Reader | 1.0 | pianificata | da creare |
-| Sbu Exposure | 1.0 | pianificata | da creare |
+| Sbu Preventivi | 1.0 | spec approvata, codice quando la coda si accorcia ([SBU-500](/SBU/issues/SBU-500)) | da creare |
+| «Canta al contrario» (gioco, nome provvisorio) | 1.0 | pianificato, primo gioco dopo Sudoku ([SBU-500](/SBU/issues/SBU-500)) | da creare |
+| Impostore (gioco, nome provvisorio) | 1.0 | pianificato, dopo «canta al contrario» ([SBU-500](/SBU/issues/SBU-500)) | da creare |
 
 Ogni app nuova: UX identica all'originale (stesse schermate, stesso ordine, stessi casi limite, stile Sbu), unit test Swift Testing severi su tutta la logica (parametrizzati, casi limite, errori), zero bug di UI prima di TestFlight.
 
@@ -57,13 +60,15 @@ Prossime sei, in ordine di costruzione:
 
 Dopo: Sbu Remote (8-12 giorni, entitlement multicast da chiedere subito, fallback IP manuale), poi il cast DLNA che ne riusa un terzo; poi Sbu Image (resize px/cm/DPI, watermark, frame grabber in un'app sola), GIF editor e tag editor, appena chiuse le verifiche.
 
-Altri PASS, in coda: contarighe maglia, faccende e paghetta, RSVP con EPUB, lunga esposizione. Con riserva da chiudere: scontrini OCR, screen recorder, archiver RAR/7z, libretto animali, comic reader, misuratore PPFD.
+Altri PASS, in coda: contarighe maglia, faccende e paghetta, RSVP con EPUB. Lunga esposizione (Exposure) tolta il 29/11: prezzo onesto e base piccola.
+
+**Aggiornamento del 29/11** (ricerca in `research/next-apps-2026-11-29.md`, [SBU-500](/SBU/issues/SBU-500), approvata in [SBU-504](/SBU/issues/SBU-504)): dopo Fuel (7/12) e Inventory (14/12) gli invii vanno Grid 21/12, Libretto 28/12, Meds 4/1, Tidy 11/1, Shrink 18/1; Remote quando arriva il permesso multicast. Tra le pianificate Knit sale subito dopo Cycle. App nuova: Sbu Preventivi, solo la spec finché la coda non si accorcia. Giochi: dopo Sudoku «canta al contrario», poi Impostore (nomi provvisori), prima di Arrows, Sort, Solitaire, Words. Funzione senza slot: «espelli l'acqua» in Sbu Noise. Con riserva da chiudere: scontrini OCR, screen recorder, archiver RAR/7z, libretto animali, comic reader, misuratore PPFD.
 
 Estensioni invece di app nuove: manutenzione auto in Sbu Fuel (3-4 giorni), alba, tramonto e ora dorata in Sbu Moon (2-3), Wake-on-LAN in Sbu Remote (1), strumenti hash/encode/JWT come funzione, non come app.
 
 Verifiche prima di aprire Xcode (un pomeriggio dal Mac): valutazioni esatte con `itunes.apple.com/lookup`; ricerche Reddit "free alternative to X" per video compressor, image resizer, GIF, maglia, speed reading; limiti veri del free tier di Wunderfind; tempi 2026 dell'entitlement multicast; Salute in iOS 26 e i profili multipli per i farmaci.
 
-Accenti in `Design/tokens.json` e incisioni in `Design/icons/engravings.json` per le sei, Cycle, Remote e le otto in coda (Cast, Image, Gif, Tags, Knit, Chores, Reader, Exposure); sul sito tutte con il loro stato. Le nicchie con riserva entrano solo dopo la verifica.
+Accenti in `Design/tokens.json` e incisioni in `Design/icons/engravings.json` per le sei, Cycle, Remote e le otto in coda (Cast, Image, Gif, Tags, Knit, Chores, Reader, Exposure; Exposure tolta il 29/11); sul sito tutte con il loro stato. Le nicchie con riserva entrano solo dopo la verifica.
 
 ### Tolte dal filtro
 

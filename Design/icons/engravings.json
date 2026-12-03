@@ -254,5 +254,21 @@
       "it": "Buca del suggeritore",
       "en": "Prompter's box"
     }
+  },
+  "padel": {
+    "accent": "accent-steps",
+    "subject": "a padel racket, its solid face perforated with holes, with a padel ball resting beside it",
+    "name": {
+      "it": "Racchetta da padel",
+      "en": "Padel racket"
+    }
+  },
+  "binder": {
+    "accent": "accent-binder",
+    "subject": "an open three-ring collector's binder with a nine-pocket sleeve page holding blank playing cards",
+    "name": {
+      "it": "Raccoglitore di carte",
+      "en": "Card binder"
+    }
   }
 }
