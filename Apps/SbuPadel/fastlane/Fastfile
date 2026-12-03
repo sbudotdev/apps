@@ -31,8 +31,10 @@ platform :ios do
   desc "Build and upload to TestFlight"
   lane :beta do
     api_key
-    increment_build_number(build_number: latest_testflight_build_number + 1, xcodeproj: "SbuPadel.xcodeproj")
-    build_app(scheme: "SbuPadel", export_method: "app-store", xcargs: signing_args)
+    # The build number goes to xcodebuild: increment_build_number (agvtool) writes it as a literal
+    # into the Watch Info.plist, which then stays modified in the worktree (SBU-537).
+    build = latest_testflight_build_number + 1
+    build_app(scheme: "SbuPadel", export_method: "app-store", xcargs: "#{signing_args} CURRENT_PROJECT_VERSION=#{build}")
     upload_to_testflight(skip_waiting_for_build_processing: true)
     internal_testers
   end
