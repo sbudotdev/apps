@@ -1,6 +1,6 @@
 # Sbu Social: richiesta dell'entitlement Family Controls (Distribution)
 
-Testo pronto per il modulo Apple "Family Controls & Personal Device Usage Entitlement Request" (https://developer.apple.com/contact/request/family-controls-distribution). Lo compila e lo invia Matteo, titolare dell'account sviluppatore. Nessuno lo ha ancora inviato (SBU-538, 3/12/2026).
+Testo pronto per il modulo Apple "Family Controls & Personal Device Usage Entitlement Request" (https://developer.apple.com/contact/request/family-controls-distribution). **Inviata il 3/12/2026, Request ID 4JQ9G88FPQ** (SBU-538): Apple risponde per email. Il modulo oggi è una sola richiesta per tutto il team (U38D796ZBJ), con l'accettazione dei termini e senza campi per i singoli bundle id. Il testo qui sotto serve se Apple chiede i dettagli dell'uso per ogni bundle id.
 
 L'entitlement in sviluppo c'è già: la build Debug si firma e si installa sull'iPhone di Matteo. Per TestFlight e App Store serve quello di distribuzione, chiesto **una volta per ogni bundle id** che lo usa. Sono quattro:
 
