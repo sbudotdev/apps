@@ -1,0 +1,1 @@
+punteggio,segnapunti,tennis,partita,set,game,tie-break,punto,oro,vantaggi,watch,orologio

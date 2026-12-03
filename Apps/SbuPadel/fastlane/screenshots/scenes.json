@@ -1,0 +1,6 @@
+{
+  "01-match": {"layout": "hero", "engraving": "icon", "mark": {"shape": "circle", "box": [60, 1500, 640, 1920]}},
+  "02-rules": {"layout": "left", "engraving": "icon", "mark": {"shape": "underline", "box": [40, 2240, 1280, 2350]}},
+  "03-result": {"layout": "right", "engraving": "icon", "mark": {"shape": "circle", "box": [300, 1480, 1020, 1880]}},
+  "04-privacy": {"layout": "flat", "engraving": "icon", "mark": {"shape": "underline", "box": [100, 1830, 1040, 2100]}}
+}

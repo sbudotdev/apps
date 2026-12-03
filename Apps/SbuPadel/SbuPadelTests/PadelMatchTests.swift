@@ -170,6 +170,14 @@ struct PadelMatchTests {
         #expect(Scoreboard(defaults: defaults).match.points == [.us])
     }
 
+    @Test func scoreboardLoadsAMatchAndSavesIt() throws {
+        let defaults = try #require(UserDefaults(suiteName: "padel-\(UUID())"))
+        let board = Scoreboard(defaults: defaults)
+        board.load(.preview)
+        #expect(board.score.summary == "7-6(5) 3-2")
+        #expect(Scoreboard(defaults: defaults).match == .preview)
+    }
+
     @Test func scoreboardCountsPointsGamesAndSetsApart() throws {
         let defaults = try #require(UserDefaults(suiteName: "padel-\(UUID())"))
         let board = Scoreboard(defaults: defaults)

@@ -40,13 +40,13 @@ struct WatchCourtView: View {
     NavigationStack {
         WatchCourtView(board: Scoreboard(defaults: UserDefaults(suiteName: "preview")!))
     }
-    .environment(\.sbuAccent, .steps)
+    .environment(\.sbuAccent, .padel)
 }
 
 #Preview("Dark") {
     NavigationStack {
         WatchCourtView(board: Scoreboard(defaults: UserDefaults(suiteName: "preview")!))
     }
-    .environment(\.sbuAccent, .steps)
+    .environment(\.sbuAccent, .padel)
     .preferredColorScheme(.dark)
 }

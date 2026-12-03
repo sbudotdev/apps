@@ -39,6 +39,11 @@ final class Scoreboard {
         match = PadelMatch(deuceRule: match.deuceRule, firstServer: match.firstServer)
     }
 
+    /// Replaces the match on screen: the App Store screenshots load a demo one.
+    func load(_ match: PadelMatch) {
+        self.match = match
+    }
+
     /// Only before the first point.
     func setDeuceRule(_ rule: DeuceRule) {
         guard match.hasStarted == false else { return }

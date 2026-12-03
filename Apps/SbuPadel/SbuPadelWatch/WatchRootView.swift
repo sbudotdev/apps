@@ -24,7 +24,7 @@ struct WatchRootView: View {
         }
         .task(id: isPlaying) {
             // shortcut: screenshots and UI runs skip the Salute prompt; drop when they can answer it.
-            guard CommandLine.arguments.contains("-noWorkout") == false else { return }
+            guard CommandLine.arguments.contains("-noWorkout") == false, SbuPadelWatchApp.isDemo == false else { return }
             if isPlaying { await workout.start() } else { await workout.end() }
         }
     }
@@ -32,11 +32,11 @@ struct WatchRootView: View {
 
 #Preview("Light") {
     WatchRootView(board: Scoreboard(defaults: UserDefaults(suiteName: "preview")!), workout: MatchWorkout())
-        .environment(\.sbuAccent, .steps)
+        .environment(\.sbuAccent, .padel)
 }
 
 #Preview("Dark") {
     WatchRootView(board: Scoreboard(defaults: UserDefaults(suiteName: "preview")!), workout: MatchWorkout())
-        .environment(\.sbuAccent, .steps)
+        .environment(\.sbuAccent, .padel)
         .preferredColorScheme(.dark)
 }
