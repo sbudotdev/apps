@@ -18,7 +18,7 @@ final class FlowTests: XCTestCase {
         XCTAssertTrue(app.buttons["Instagram"].waitForExistence(timeout: 5), "The app opens on Home")
         try audit(app)
 
-        for tab in ["Sonno", "Statistiche", "Blocco"] {
+        for tab in ["Statistiche", "Blocco"] {
             app.tabBars.buttons[tab].tap()
             try audit(app)
         }

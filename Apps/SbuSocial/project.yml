@@ -37,7 +37,7 @@ targets:
     entitlements:
       path: SbuSocial/SbuSocial.entitlements
       properties:
-        # Screen Time with individual authorization: the Shield, Modalità post, Sonno and the Limite di tempo.
+        # Screen Time with individual authorization: the Shield, Modalità post and the Limite di tempo.
         com.apple.developer.family-controls: true
         # The app and its Screen Time extensions share the chosen apps and the schedules here.
         com.apple.security.application-groups: [group.dev.sbu.social]

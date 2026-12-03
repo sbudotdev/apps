@@ -1,1 +1,1 @@
-blocks,brain,grid,offline,logic,squares,puzzle,cubes,relax,daily,classic,game,mind,free
+blocks,brain,grid,offline,logic,squares,puzzle,cubes,relax,classic,game,mind,free

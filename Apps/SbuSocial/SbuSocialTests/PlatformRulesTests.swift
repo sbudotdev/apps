@@ -81,11 +81,7 @@ struct EveryPlatformTests {
     }
 
     @Test(arguments: [
-        (Platform.x, "/explore/tabs/for-you", true), (.x, "/someone/status/1", false),
-        (.tiktok, "/foryou", true), (.tiktok, "/@someone", false), (.tiktok, "/messages", false),
-        (.facebook, "/reels/", true), (.facebook, "/watch/?v=1", true), (.facebook, "/someone", false),
-        (.reddit, "/r/popular/", true), (.reddit, "/r/swift/", false),
-        (.snapchat, "/spotlight/abc", true), (.linkedin, "/feed/videos/", true), (.linkedin, "/in/someone/", false),
+        (Platform.tiktok, "/foryou", true), (.tiktok, "/@someone", false), (.tiktok, "/messages", false),
     ] as [(Platform, String, Bool)])
     func shortVideosAndAlgorithmFeedsAreClosed(platform: Platform, path: String, blocked: Bool) {
         #expect(platform.rules.blocks(path: path, from: "/") == blocked)

@@ -1,8 +1,9 @@
 import Foundation
 
-/// A social site that Sbu Social opens in its filtered browser, with its own Rules.
+/// A social site that Sbu Social opens in its filtered browser, with its own Rules. The 1.0 keeps
+/// three, chosen on 3/12/2026; the others' rules are in git history for a later version.
 nonisolated enum Platform: String, CaseIterable, Codable, Identifiable, Hashable {
-    case instagram, youtube, snapchat, x, tiktok, facebook, linkedin, reddit
+    case instagram, youtube, tiktok
 
     var id: Self { self }
 
@@ -11,27 +12,17 @@ nonisolated enum Platform: String, CaseIterable, Codable, Identifiable, Hashable
         switch self {
         case .instagram: "Instagram"
         case .youtube: "YouTube"
-        case .snapchat: "Snapchat"
-        case .x: "X"
         case .tiktok: "TikTok"
-        case .facebook: "Facebook"
-        case .linkedin: "LinkedIn"
-        case .reddit: "Reddit"
         }
     }
 
     /// Where the browser starts: the feed of the people you follow where the site has one, the
-    /// messages on TikTok and Snapchat.
+    /// messages on TikTok.
     var homeURL: URL {
         let address = switch self {
         case .instagram: "https://www.instagram.com/?variant=following"
         case .youtube: "https://m.youtube.com/"
-        case .snapchat: "https://web.snapchat.com/"
-        case .x: "https://x.com/home"
         case .tiktok: "https://www.tiktok.com/messages"
-        case .facebook: "https://m.facebook.com/"
-        case .linkedin: "https://www.linkedin.com/feed/"
-        case .reddit: "https://www.reddit.com/"
         }
         return URL(string: address)!
     }

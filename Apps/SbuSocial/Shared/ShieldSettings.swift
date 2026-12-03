@@ -10,9 +10,6 @@ nonisolated struct ShieldSettings: Codable, Equatable {
     var selection = FamilyActivitySelection()
     /// The switch in Blocco.
     var isOn = false
-    var sleep = SleepSettings()
-    /// Inside tonight's Sonno, set by the monitor extension.
-    var isSleeping = false
     /// The running focus session's end.
     var focusEnd: Date?
     /// The day the Limite di tempo was reached, `yyyy-M-d`: the apps stay shielded until midnight.
@@ -33,7 +30,7 @@ nonisolated struct ShieldSettings: Codable, Equatable {
     /// Why the Shield is up now, if it is.
     func isShielding(now: Date, calendar: Calendar = .current) -> Bool {
         if let postModeEnd, postModeEnd > now { return false }
-        if isOn || isSleeping { return true }
+        if isOn { return true }
         if let focusEnd, focusEnd > now { return true }
         return limitDay == Self.day(now, calendar: calendar)
     }
@@ -51,17 +48,15 @@ nonisolated struct ShieldSettings: Codable, Equatable {
         defaults.set(try? JSONEncoder().encode(self), forKey: "shield")
     }
 
-    /// Covers the chosen apps and categories while the Shield is up (at night without the apps
-    /// you left out), or lifts it.
+    /// Covers the chosen apps and categories while the Shield is up, or lifts it.
     func apply(to store: ManagedSettingsStore, now: Date = .now) {
         guard isShielding(now: now) else {
             store.shield.applications = nil
             store.shield.applicationCategories = nil
             return
         }
-        var apps = selection.applicationTokens
-        if isSleeping { apps.subtract(sleep.excluded.applicationTokens) }
+        let apps = selection.applicationTokens
         store.shield.applications = apps.isEmpty ? nil : apps
-        store.shield.applicationCategories = selection.categoryTokens.isEmpty ? nil : .specific(selection.categoryTokens, except: isSleeping ? sleep.excluded.applicationTokens : [])
+        store.shield.applicationCategories = selection.categoryTokens.isEmpty ? nil : .specific(selection.categoryTokens)
     }
 }
