@@ -1,0 +1,13 @@
+No account. Sbu Padel has no server and makes no network calls: no analytics, ads or tracking. The match in play is saved on the device (UserDefaults) and nothing else is stored.
+
+The Apple Watch app ships inside the iPhone app; the two keep separate scores (no sync between them).
+
+To review on iPhone:
+1. Before the first point pick the rule at 40 all (Golden point or Advantages) and the pair that serves first.
+2. Tap the left half (Us) or the right half (Them) to give that pair the point: 15, 30, 40, then the game. The table on top keeps every set.
+3. Undo point takes back the last point. New match clears the score (asks first).
+4. A match is best of three sets, with a tiebreak at 6 all. At the end the app closes with Won or Lost and shows the result.
+
+On Apple Watch the same court is on the first page; swipe down for the rules, undo and a new match. At the first point the watch asks for Health access: the match runs as a tennis workout (Apple has no padel type), which keeps the app in front during play, and is saved in Health with duration, heart rate and calories. Without the permission the match is scored the same. HealthKit data is never read by the iPhone app and never leaves Health.
+
+How it differs from the other Sbu apps: it is the only one that keeps a sports score; the others measure, track habits, play sounds, scan codes or manage subscriptions and photos.
