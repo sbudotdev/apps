@@ -1,0 +1,27 @@
+[
+  {
+    "id": "q001",
+    "crew": "Quante ore dormi di notte?",
+    "impostor": "Quante ore passi al telefono in un giorno?"
+  },
+  {
+    "id": "q002",
+    "crew": "In che città vorresti vivere?",
+    "impostor": "In che città sei stato l'ultima volta in vacanza?"
+  },
+  {
+    "id": "q003",
+    "crew": "Quanti fratelli e sorelle vorresti avere?",
+    "impostor": "Quanti animali hai avuto in vita tua?"
+  },
+  {
+    "id": "q004",
+    "crew": "Qual è il tuo colore preferito?",
+    "impostor": "Di che colore è il tuo spazzolino?"
+  },
+  {
+    "id": "q005",
+    "crew": "A che età hai imparato ad andare in bici?",
+    "impostor": "A che età vorresti andare in pensione?"
+  }
+]

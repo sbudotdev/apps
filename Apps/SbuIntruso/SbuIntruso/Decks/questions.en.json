@@ -1,0 +1,27 @@
+[
+  {
+    "id": "q001",
+    "crew": "How many hours do you sleep at night?",
+    "impostor": "How many hours a day are you on your phone?"
+  },
+  {
+    "id": "q002",
+    "crew": "Which city would you like to live in?",
+    "impostor": "Which city did you last visit on vacation?"
+  },
+  {
+    "id": "q003",
+    "crew": "How many brothers and sisters would you like to have?",
+    "impostor": "How many pets have you had in your life?"
+  },
+  {
+    "id": "q004",
+    "crew": "What is your favorite color?",
+    "impostor": "What color is your toothbrush?"
+  },
+  {
+    "id": "q005",
+    "crew": "How old were you when you learned to ride a bike?",
+    "impostor": "At what age would you like to retire?"
+  }
+]

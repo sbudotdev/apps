@@ -1,0 +1,207 @@
+{
+  "id": "food",
+  "title": "Cibo",
+  "symbol": "fork.knife",
+  "words": [
+    {
+      "word": "pane",
+      "hint": "forno"
+    },
+    {
+      "word": "mela",
+      "hint": "albero"
+    },
+    {
+      "word": "banana",
+      "hint": "scimmia"
+    },
+    {
+      "word": "formaggio",
+      "hint": "topo"
+    },
+    {
+      "word": "uovo",
+      "hint": "gallina"
+    },
+    {
+      "word": "latte",
+      "hint": "mucca"
+    },
+    {
+      "word": "burro",
+      "hint": "spalmare"
+    },
+    {
+      "word": "miele",
+      "hint": "ape"
+    },
+    {
+      "word": "cioccolato",
+      "hint": "merenda"
+    },
+    {
+      "word": "fragola",
+      "hint": "panna"
+    },
+    {
+      "word": "limone",
+      "hint": "aspro"
+    },
+    {
+      "word": "arancia",
+      "hint": "vitamina"
+    },
+    {
+      "word": "pomodoro",
+      "hint": "rosso"
+    },
+    {
+      "word": "patata",
+      "hint": "terra"
+    },
+    {
+      "word": "carota",
+      "hint": "coniglio"
+    },
+    {
+      "word": "cipolla",
+      "hint": "lacrime"
+    },
+    {
+      "word": "aglio",
+      "hint": "vampiro"
+    },
+    {
+      "word": "riso",
+      "hint": "chicco"
+    },
+    {
+      "word": "pasta",
+      "hint": "pentola"
+    },
+    {
+      "word": "pizza",
+      "hint": "Napoli"
+    },
+    {
+      "word": "biscotto",
+      "hint": "inzuppare"
+    },
+    {
+      "word": "torta",
+      "hint": "candeline"
+    },
+    {
+      "word": "gelato",
+      "hint": "estate"
+    },
+    {
+      "word": "yogurt",
+      "hint": "vasetto"
+    },
+    {
+      "word": "prosciutto",
+      "hint": "maiale"
+    },
+    {
+      "word": "salame",
+      "hint": "fetta"
+    },
+    {
+      "word": "pesce",
+      "hint": "lisca"
+    },
+    {
+      "word": "pollo",
+      "hint": "arrosto"
+    },
+    {
+      "word": "uva",
+      "hint": "vendemmia"
+    },
+    {
+      "word": "pera",
+      "hint": "buccia"
+    },
+    {
+      "word": "anguria",
+      "hint": "semi"
+    },
+    {
+      "word": "ciliegia",
+      "hint": "nocciolo"
+    },
+    {
+      "word": "pesca",
+      "hint": "sciroppata"
+    },
+    {
+      "word": "noce",
+      "hint": "guscio"
+    },
+    {
+      "word": "castagna",
+      "hint": "autunno"
+    },
+    {
+      "word": "popcorn",
+      "hint": "cinema"
+    },
+    {
+      "word": "marmellata",
+      "hint": "barattolo"
+    },
+    {
+      "word": "zucchero",
+      "hint": "dolce"
+    },
+    {
+      "word": "sale",
+      "hint": "mare"
+    },
+    {
+      "word": "olio",
+      "hint": "frittura"
+    },
+    {
+      "word": "aceto",
+      "hint": "acido"
+    },
+    {
+      "word": "insalata",
+      "hint": "foglie"
+    },
+    {
+      "word": "zucchina",
+      "hint": "orto"
+    },
+    {
+      "word": "melanzana",
+      "hint": "parmigiana"
+    },
+    {
+      "word": "peperone",
+      "hint": "giallo"
+    },
+    {
+      "word": "fungo",
+      "hint": "bosco"
+    },
+    {
+      "word": "piselli",
+      "hint": "baccello"
+    },
+    {
+      "word": "fagioli",
+      "hint": "minestra"
+    },
+    {
+      "word": "ananas",
+      "hint": "corona"
+    },
+    {
+      "word": "caramella",
+      "hint": "dentista"
+    }
+  ]
+}
