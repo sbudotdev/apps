@@ -49,6 +49,7 @@ platform :ios do
   desc "Build and upload to the App Store with metadata and framed screenshots, without submitting"
   lane :release do
     api_key
+    ensure_review_detail
     build_app(scheme: "SbuSquares", export_method: "app-store", xcargs: signing_args)
     upload_to_app_store(
       submit_for_review: false,
