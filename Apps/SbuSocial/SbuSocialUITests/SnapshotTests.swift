@@ -11,7 +11,7 @@ final class SnapshotTests: XCTestCase {
 
         snapshot("01-main")
 
-        app.tabBars.buttons.element(boundBy: 4).tap()
+        app.tabBars.buttons["Impostazioni"].tap()
         snapshot("02-privacy")
     }
 }

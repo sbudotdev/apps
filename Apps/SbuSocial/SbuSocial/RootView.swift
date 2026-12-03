@@ -1,7 +1,8 @@
 import SbuKit
 import SwiftUI
 
-/// The app inside `SbuTabShell`: Sonno, Statistiche, Home, Blocco, then Impostazioni (ADR-0017).
+/// The app inside `SbuTabShell`: Statistiche, Home, Blocco, then Impostazioni (ADR-0017;
+/// Sonno left the 1.0 on 3/12/2026).
 struct RootView: View {
     @Environment(OptionStore.self) private var options
     @State private var tab = AppTab.home
@@ -9,9 +10,6 @@ struct RootView: View {
     var body: some View {
         SbuTabShell("Sbu Social", slug: "social", accent: .social, appIcon: Image(.appIconArtwork),
                     selection: $tab, settingsTab: AppTab.settings) {
-            SbuTab("Sonno", systemImage: "moon.zzz", value: AppTab.sleep) {
-                SleepView()
-            }
             SbuTab("Statistiche", systemImage: "chart.bar", value: AppTab.stats) {
                 StatsView()
             }

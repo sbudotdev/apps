@@ -31,16 +31,6 @@
         }
       }
     },
-    "A letto" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bedtime"
-          }
-        }
-      }
-    },
     "Account" : {
       "localizations" : {
         "en" : {
@@ -67,16 +57,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Add account"
-          }
-        }
-      }
-    },
-    "App escluse: %lld" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apps left out: %lld"
           }
         }
       }
@@ -311,16 +291,6 @@
         }
       }
     },
-    "Margine" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Margin"
-          }
-        }
-      }
-    },
     "Minuti" : {
       "localizations" : {
         "en" : {
@@ -401,32 +371,12 @@
         }
       }
     },
-    "Notti: %lld" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nights: %lld"
-          }
-        }
-      }
-    },
     "Oggi" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Today"
-          }
-        }
-      }
-    },
-    "Poi i social si chiudono fino al mattino." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Then social apps close until morning."
           }
         }
       }
@@ -447,16 +397,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reels, Shorts and short videos always stay blocked."
-          }
-        }
-      }
-    },
-    "Restano aperte di notte, per esempio i messaggi di famiglia." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "They stay open at night, such as family messages."
           }
         }
       }
@@ -541,26 +481,6 @@
         }
       }
     },
-    "Scegli prima le app in Blocco: di notte si chiudono da sole." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "First choose the apps in Block: at night they close by themselves."
-          }
-        }
-      }
-    },
-    "Scegli quando dormi: i social si chiudono da soli." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose when you sleep: social apps close by themselves."
-          }
-        }
-      }
-    },
     "Schermo attivo" : {
       "localizations" : {
         "en" : {
@@ -581,42 +501,12 @@
         }
       }
     },
-    "Sonno" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sleep"
-          }
-        }
-      }
-    },
-    "Sonno attivo" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sleep on"
-          }
-        }
-      }
-    },
     "Statistiche" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stats"
-          }
-        }
-      }
-    },
-    "Sveglia" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wake up"
           }
         }
       }
@@ -681,42 +571,12 @@
         }
       }
     },
-    "Tra 30 minuti è ora di dormire" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bedtime in 30 minutes"
-          }
-        }
-      }
-    },
     "app schermate" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "apps shielded"
-          }
-        }
-      }
-    },
-    "di notte senza social" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "of night without social apps"
-          }
-        }
-      }
-    },
-    "di notte, se attivi il Sonno" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "of night, if you turn on Sleep"
           }
         }
       }

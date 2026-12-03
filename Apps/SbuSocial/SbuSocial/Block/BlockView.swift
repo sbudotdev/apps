@@ -2,7 +2,7 @@ import FamilyControls
 import SbuKit
 import SwiftUI
 
-/// The Blocco tab: how many native apps the Shield covers, the switch, and the app picker.
+/// The Blocco tab: how many native apps the Shield covers, the switch, the app picker and focus.
 /// Screen Time is asked for only when you first choose the apps.
 struct BlockView: View {
     @Environment(ShieldModel.self) private var shield
@@ -21,6 +21,7 @@ struct BlockView: View {
                     SbuFigure(value: shield.settings.appCount.formatted(), fullStop: shield.settings.isOn ? .set : .waiting,
                               context: Text("app schermate"))
                     ShieldControls(shield: shield, pick: pick)
+                    FocusCard(shield: shield)
                 }
             }
             .padding(SbuTheme.space4)

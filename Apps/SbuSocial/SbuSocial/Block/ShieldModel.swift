@@ -6,8 +6,8 @@ import Observation
 import SbuKit
 import UserNotifications
 
-/// The Shield's state for Blocco and Sonno: Screen Time permission, the chosen apps, the switch,
-/// Sonno, focus, the Limite di tempo and Modalità post. Every change saves to the app group and
+/// The Shield's state for Blocco: Screen Time permission, the chosen apps, the switch,
+/// focus, the Limite di tempo and Modalità post. Every change saves to the app group and
 /// applies the one answer of `ShieldSettings`, as the monitor extension does.
 @Observable
 final class ShieldModel {
@@ -46,22 +46,6 @@ final class ShieldModel {
         get { settings.isOn }
         set {
             settings.isOn = newValue
-            commit()
-        }
-    }
-
-    // MARK: Sonno
-
-    /// Sonno's settings; every change reschedules the nights. Writable, for bindings from Sonno's controls.
-    var sleep: SleepSettings {
-        get { settings.sleep }
-        set {
-            settings.sleep = newValue
-            center.stopMonitoring([SleepSettings.activity])
-            if newValue.isOn {
-                try? center.startMonitoring(SleepSettings.activity, during: newValue.schedule)
-            }
-            settings.isSleeping = newValue.isOn && settings.isSleeping
             commit()
         }
     }
@@ -135,8 +119,8 @@ final class ShieldModel {
     private func commit() {
         settings.save(to: defaults)
         settings.apply(to: store)
-        // The Shield's button and Sonno's warning are notifications: ask the first time either is used.
-        if settings.isOn || settings.sleep.isOn {
+        // The Shield's button is a notification: ask the first time it is used.
+        if settings.isOn {
             Task { _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) }
         }
     }

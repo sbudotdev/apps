@@ -14,7 +14,7 @@ extension UsageLog {
         let minutes: [(Platform, [Int])] = [
             (.instagram, [52, 47, 38, 41, 30, 26, 18]),
             (.youtube, [35, 30, 33, 22, 20, 15, 12]),
-            (.reddit, [12, 10, 8, 9, 6, 5, 4]),
+            (.tiktok, [12, 10, 8, 9, 6, 5, 4]),
         ]
         for offset in 0..<7 {
             let day = calendar.date(byAdding: .day, value: offset - 6, to: now) ?? now
