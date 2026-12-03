@@ -1,10 +1,17 @@
-No subscription.
-No in-app purchases.
-No account.
-No ads.
-No tracking.
-Data stays on your device.
+Sbu Intruso is the impostor party game on one iPhone: everyone gets the same secret word except one player, the impostor, who has to bluff to stay hidden.
 
-__FEATURES_EN__
+- 3 to 20 players: pass the phone, each player presses and holds to see the word and lets go to hide it
+- 24 categories of 50 words, 1,200 words in English and 1,200 in Italian, written by hand and all free
+- A hand-written hint for every word, so the impostor can bluff; you can turn it off
+- Question mode: everyone answers the same question, the impostor a different one with the same kind of answer
+- Words don't come back until the category's deck runs out
+- A fair draw: whoever was just the impostor is less likely to be picked again right away, and the first speaker is drawn at random
+- From one impostor up to a third of the players; a discussion timer from 1 to 10 minutes
+- A caught impostor gets one guess at the word to steal the round
+- A new round in one tap, with the same players
+- Saved groups and custom categories, free
+- Light and dark theme, Dynamic Type, VoiceOver, offline
 
-Sbu does one thing: __ONE_THING_EN__
+Sbu does one thing: the impostor game for a group of friends around one phone.
+
+No subscription. No in-app purchases. No account. No ads. No tracking. Data stays on your device.

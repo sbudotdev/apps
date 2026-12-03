@@ -15,7 +15,7 @@ struct VoteView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: SbuTheme.space5) {
             SbuFigure(value: round.impostors.count.formatted(), fullStop: .waiting, context: Text(round.impostors.count == 1 ? "intruso da scoprire" : "intrusi da scoprire"))
-            Text("Votate a voce, poi tocca il nome di chi accusate.")
+            Text("Il gruppo vota a voce. Poi tocca il nome di chi è accusato.")
                 .font(SbuTheme.body)
                 .foregroundStyle(SbuTheme.inkMuted)
             SbuListCard(round.players.indices.map { Candidate(id: $0, name: round.players[$0]) }) { candidate in

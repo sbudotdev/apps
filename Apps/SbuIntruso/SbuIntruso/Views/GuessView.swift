@@ -11,10 +11,10 @@ struct GuessView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: SbuTheme.space5) {
             SbuFigure(value: caught, fullStop: .waiting, context: Text("è un intruso"))
-            Text("Scoperto, ma può ancora rubare il round: dica la parola segreta. Un tentativo solo.")
+            Text("Scoperto, ma può ancora rubare il round dicendo la parola segreta. Un tentativo solo.")
                 .font(SbuTheme.body)
                 .foregroundStyle(SbuTheme.inkMuted)
-            HStack(spacing: SbuTheme.space3) {
+            VStack(alignment: .leading, spacing: SbuTheme.space3) {
                 Button("Indovinata") { store.updateRound { $0.guess(isRight: true) } }
                     .accessibilityIdentifier("guessRight")
                 Button("Sbagliata") { store.updateRound { $0.guess(isRight: false) } }

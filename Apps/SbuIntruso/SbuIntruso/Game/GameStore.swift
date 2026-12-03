@@ -68,7 +68,11 @@ final class GameStore {
         guard dealProblem == nil, let secret = drawSecret() else { return }
         var rng = SystemRandomNumberGenerator()
         let players = state.players
-        let names = Draw.impostors(among: players, count: state.settings.impostors, history: state.history, using: &rng)
+        var names = Draw.impostors(among: players, count: state.settings.impostors, history: state.history, using: &rng)
+        #if DEBUG
+        // UI tests play a known round: the first player is the impostor.
+        if ProcessInfo.processInfo.arguments.contains("-firstPlayerIsImpostor") { names = [players[0]] }
+        #endif
         state.history = Draw.record(impostors: names, players: players, in: state.history)
         round = Round(
             players: players,

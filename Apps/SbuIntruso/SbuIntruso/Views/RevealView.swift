@@ -46,9 +46,9 @@ struct RevealView: View {
     private var verdict: LocalizedStringKey {
         let accused = round.accused.map { round.players[$0] } ?? ""
         return switch outcome {
-        case .crewWins: "Avete scoperto l'intruso: vince il gruppo."
+        case .crewWins: "L'intruso è stato scoperto: vince il gruppo."
         case .impostorGuessed: "\(accused) ha indovinato la parola: vince l'intruso."
-        case .impostorEscaped: "Avete accusato \(accused): vince l'intruso."
+        case .impostorEscaped: "Il gruppo ha accusato \(accused): vince l'intruso."
         }
     }
 }

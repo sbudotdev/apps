@@ -15,7 +15,7 @@ final class IntrusoFlowTests: XCTestCase {
     @MainActor
     private func launch() -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments += ["-AppleLanguages", "(it)", "-AppleLocale", "it_IT", "-resetForUITests"]
+        app.launchArguments += ["-AppleLanguages", "(it)", "-AppleLocale", "it_IT", "-resetForUITests", "-firstPlayerIsImpostor"]
         app.launch()
         return app
     }
@@ -90,11 +90,12 @@ final class IntrusoFlowTests: XCTestCase {
         app.buttons["Anna"].tap()
         app.buttons["reveal"].tap()
 
-        // Anna is the impostor in one round out of three: her guess, or straight to the reveal.
-        if app.buttons["guessWrong"].waitForExistence(timeout: 2) {
-            try audit(app)
-            app.buttons["guessWrong"].tap()
-        }
+        // Anna is the impostor (-firstPlayerIsImpostor): caught, she gets one guess.
+        XCTAssertTrue(app.buttons["guessWrong"].waitForExistence(timeout: 2))
+        try audit(app)
+        app.buttons["guessWrong"].tap()
+        // The group won: the Closure, then the reveal.
+        XCTAssertTrue(app.staticTexts["L'intruso è stato scoperto: vince il gruppo."].waitForExistence(timeout: 5))
         XCTAssertTrue(app.buttons["newRound"].waitForExistence(timeout: 5))
         try audit(app)
 
@@ -118,6 +119,7 @@ final class IntrusoFlowTests: XCTestCase {
         app.buttons["Bea"].tap()
         app.buttons["reveal"].tap()
         XCTAssertFalse(app.buttons["guessWrong"].waitForExistence(timeout: 1), "no guess in question mode")
+        XCTAssertTrue(app.staticTexts["Il gruppo ha accusato Bea: vince l'intruso."].waitForExistence(timeout: 5), "Anna is the impostor")
         // The Closure covers the screen for two seconds when the group wins.
         XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'Tutti: '")).firstMatch.waitForExistence(timeout: 5))
         try audit(app)

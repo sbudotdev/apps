@@ -26,7 +26,7 @@ struct DiscussionView: View {
             } else {
                 SbuFigure(value: firstSpeaker, context: Text("inizia, estratto a caso"))
             }
-            Text("A turno dite una parola sola sul segreto. L'intruso deve bluffare.")
+            Text("A turno, ognuno dice una parola sola sul segreto. L'intruso deve bluffare.")
                 .font(SbuTheme.body)
                 .foregroundStyle(SbuTheme.inkMuted)
             Button("Vota") { store.updateRound { $0.startVote() } }
