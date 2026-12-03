@@ -1,0 +1,207 @@
+{
+  "id": "fairy-tales",
+  "title": "Fiabe",
+  "symbol": "wand.and.stars",
+  "words": [
+    {
+      "word": "drago",
+      "hint": "fuoco"
+    },
+    {
+      "word": "strega",
+      "hint": "scopa"
+    },
+    {
+      "word": "castello",
+      "hint": "fossato"
+    },
+    {
+      "word": "re",
+      "hint": "trono"
+    },
+    {
+      "word": "regina",
+      "hint": "corona"
+    },
+    {
+      "word": "principe",
+      "hint": "cavallo"
+    },
+    {
+      "word": "principessa",
+      "hint": "pisello"
+    },
+    {
+      "word": "cavaliere",
+      "hint": "armatura"
+    },
+    {
+      "word": "fata",
+      "hint": "ali"
+    },
+    {
+      "word": "bacchetta magica",
+      "hint": "stelline"
+    },
+    {
+      "word": "incantesimo",
+      "hint": "formula"
+    },
+    {
+      "word": "pozione",
+      "hint": "boccetta"
+    },
+    {
+      "word": "calderone",
+      "hint": "fumo"
+    },
+    {
+      "word": "orco",
+      "hint": "caverna"
+    },
+    {
+      "word": "gigante",
+      "hint": "altezza"
+    },
+    {
+      "word": "nano",
+      "hint": "miniera"
+    },
+    {
+      "word": "elfo",
+      "hint": "orecchie appuntite"
+    },
+    {
+      "word": "troll",
+      "hint": "ponte"
+    },
+    {
+      "word": "unicorno",
+      "hint": "arcobaleno"
+    },
+    {
+      "word": "fantasma",
+      "hint": "lenzuolo"
+    },
+    {
+      "word": "mago",
+      "hint": "barba lunga"
+    },
+    {
+      "word": "folletto",
+      "hint": "trifoglio"
+    },
+    {
+      "word": "gnomo",
+      "hint": "giardino"
+    },
+    {
+      "word": "forziere",
+      "hint": "monete d'oro"
+    },
+    {
+      "word": "specchio magico",
+      "hint": "verità"
+    },
+    {
+      "word": "scarpetta di cristallo",
+      "hint": "mezzanotte"
+    },
+    {
+      "word": "zucca",
+      "hint": "carrozza"
+    },
+    {
+      "word": "foresta incantata",
+      "hint": "sentiero"
+    },
+    {
+      "word": "lieto fine",
+      "hint": "matrimonio"
+    },
+    {
+      "word": "lampada magica",
+      "hint": "strofinare"
+    },
+    {
+      "word": "genio",
+      "hint": "desiderio"
+    },
+    {
+      "word": "tappeto volante",
+      "hint": "deserto"
+    },
+    {
+      "word": "fagiolo magico",
+      "hint": "pianta"
+    },
+    {
+      "word": "matrigna",
+      "hint": "cattiva"
+    },
+    {
+      "word": "sorellastra",
+      "hint": "invidia"
+    },
+    {
+      "word": "cavallo alato",
+      "hint": "nuvole"
+    },
+    {
+      "word": "fenice",
+      "hint": "piume"
+    },
+    {
+      "word": "ponte levatoio",
+      "hint": "catene"
+    },
+    {
+      "word": "sfera di cristallo",
+      "hint": "futuro"
+    },
+    {
+      "word": "scopa volante",
+      "hint": "luna"
+    },
+    {
+      "word": "libro magico",
+      "hint": "pagine"
+    },
+    {
+      "word": "pergamena",
+      "hint": "sigillo"
+    },
+    {
+      "word": "casetta di marzapane",
+      "hint": "briciole"
+    },
+    {
+      "word": "pozzo dei desideri",
+      "hint": "monetina"
+    },
+    {
+      "word": "eroe",
+      "hint": "coraggio"
+    },
+    {
+      "word": "mostro",
+      "hint": "armadio"
+    },
+    {
+      "word": "vampiro",
+      "hint": "canini"
+    },
+    {
+      "word": "maledizione",
+      "hint": "sonno"
+    },
+    {
+      "word": "fuso",
+      "hint": "filare"
+    },
+    {
+      "word": "c'era una volta",
+      "hint": "inizio"
+    }
+  ]
+}

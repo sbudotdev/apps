@@ -1,0 +1,17 @@
+Sbu Intruso è il gioco dell'impostore su un solo iPhone: tutti ricevono la stessa parola segreta tranne uno, l'intruso, che deve bluffare per non farsi scoprire.
+
+- Da 3 a 20 giocatori: passate il telefono, ognuno tiene premuto per vedere la parola e lascia per nasconderla
+- 24 categorie da 50 parole, 1.200 parole in italiano e 1.200 in inglese, scritte a mano e tutte gratis
+- Un indizio scritto per ogni parola, per far bluffare l'intruso; si può spegnere
+- Modalità Domanda: tutti rispondono alla stessa domanda, l'intruso a un'altra con lo stesso tipo di risposta
+- Le parole non tornano finché il mazzo della categoria non è finito
+- Sorteggio equo: chi ha appena fatto l'intruso ha meno probabilità di rifarlo subito, e chi parla per primo è estratto a caso
+- Da 1 a un terzo dei giocatori come intrusi; timer per la discussione, da 1 a 10 minuti
+- L'intruso scoperto ha un tentativo per indovinare la parola e rubare il round
+- Nuovo round in un tocco, con gli stessi giocatori
+- Gruppi salvati e categorie personalizzate, gratis
+- Tema chiaro e scuro, testo dinamico, VoiceOver, offline
+
+Sbu fa una cosa sola: il gioco dell'intruso per un gruppo di amici attorno a un telefono.
+
+Nessun abbonamento. Nessun acquisto in-app. Nessun account. Nessuna pubblicità. Nessun tracking. Dati solo sul dispositivo.

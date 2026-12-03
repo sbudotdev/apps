@@ -1,0 +1,207 @@
+{
+  "id": "home",
+  "title": "Home",
+  "symbol": "house",
+  "words": [
+    {
+      "word": "kitchen",
+      "hint": "stove"
+    },
+    {
+      "word": "bathroom",
+      "hint": "toothbrush"
+    },
+    {
+      "word": "bedroom",
+      "hint": "pajamas"
+    },
+    {
+      "word": "living room",
+      "hint": "couch"
+    },
+    {
+      "word": "attic",
+      "hint": "dusty boxes"
+    },
+    {
+      "word": "basement",
+      "hint": "spooky"
+    },
+    {
+      "word": "garage",
+      "hint": "tools"
+    },
+    {
+      "word": "hallway",
+      "hint": "coat hooks"
+    },
+    {
+      "word": "balcony",
+      "hint": "plants"
+    },
+    {
+      "word": "backyard",
+      "hint": "lawn"
+    },
+    {
+      "word": "roof",
+      "hint": "rain"
+    },
+    {
+      "word": "chimney",
+      "hint": "smoke"
+    },
+    {
+      "word": "window",
+      "hint": "breeze"
+    },
+    {
+      "word": "front door",
+      "hint": "key"
+    },
+    {
+      "word": "doorbell",
+      "hint": "ding dong"
+    },
+    {
+      "word": "ceiling",
+      "hint": "cobwebs"
+    },
+    {
+      "word": "fireplace",
+      "hint": "logs"
+    },
+    {
+      "word": "sofa",
+      "hint": "cushions"
+    },
+    {
+      "word": "armchair",
+      "hint": "grandpa"
+    },
+    {
+      "word": "bunk bed",
+      "hint": "siblings"
+    },
+    {
+      "word": "wardrobe",
+      "hint": "hangers"
+    },
+    {
+      "word": "chest of drawers",
+      "hint": "socks"
+    },
+    {
+      "word": "bookshelf",
+      "hint": "novels"
+    },
+    {
+      "word": "dining table",
+      "hint": "dinner"
+    },
+    {
+      "word": "rocking chair",
+      "hint": "porch"
+    },
+    {
+      "word": "bathtub",
+      "hint": "bubbles"
+    },
+    {
+      "word": "shower",
+      "hint": "shampoo"
+    },
+    {
+      "word": "sink",
+      "hint": "dishes"
+    },
+    {
+      "word": "toilet",
+      "hint": "flush"
+    },
+    {
+      "word": "curtains",
+      "hint": "sunlight"
+    },
+    {
+      "word": "rug",
+      "hint": "vacuum"
+    },
+    {
+      "word": "fridge",
+      "hint": "magnets"
+    },
+    {
+      "word": "oven",
+      "hint": "baking"
+    },
+    {
+      "word": "dishwasher",
+      "hint": "plates"
+    },
+    {
+      "word": "washing machine",
+      "hint": "laundry"
+    },
+    {
+      "word": "mailbox",
+      "hint": "letters"
+    },
+    {
+      "word": "porch",
+      "hint": "swing"
+    },
+    {
+      "word": "fence",
+      "hint": "neighbor"
+    },
+    {
+      "word": "driveway",
+      "hint": "hoop"
+    },
+    {
+      "word": "doormat",
+      "hint": "welcome"
+    },
+    {
+      "word": "cupboard",
+      "hint": "mugs"
+    },
+    {
+      "word": "pantry",
+      "hint": "cans"
+    },
+    {
+      "word": "crib",
+      "hint": "baby"
+    },
+    {
+      "word": "radiator",
+      "hint": "winter"
+    },
+    {
+      "word": "light switch",
+      "hint": "dark"
+    },
+    {
+      "word": "doorknob",
+      "hint": "lock"
+    },
+    {
+      "word": "nightstand",
+      "hint": "alarm clock"
+    },
+    {
+      "word": "coffee table",
+      "hint": "remote"
+    },
+    {
+      "word": "staircase",
+      "hint": "banister"
+    },
+    {
+      "word": "skylight",
+      "hint": "stars"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "animals",
+  "title": "Animals",
+  "symbol": "pawprint",
+  "words": [
+    {
+      "word": "dog",
+      "hint": "leash"
+    },
+    {
+      "word": "cat",
+      "hint": "yarn"
+    },
+    {
+      "word": "horse",
+      "hint": "saddle"
+    },
+    {
+      "word": "cow",
+      "hint": "barn"
+    },
+    {
+      "word": "pig",
+      "hint": "mud"
+    },
+    {
+      "word": "sheep",
+      "hint": "sweater"
+    },
+    {
+      "word": "goat",
+      "hint": "petting zoo"
+    },
+    {
+      "word": "rooster",
+      "hint": "sunrise"
+    },
+    {
+      "word": "duck",
+      "hint": "bread crumbs"
+    },
+    {
+      "word": "goose",
+      "hint": "v shape"
+    },
+    {
+      "word": "rabbit",
+      "hint": "hutch"
+    },
+    {
+      "word": "rat",
+      "hint": "sewer"
+    },
+    {
+      "word": "squirrel",
+      "hint": "acorn"
+    },
+    {
+      "word": "fox",
+      "hint": "henhouse"
+    },
+    {
+      "word": "wolf",
+      "hint": "full moon"
+    },
+    {
+      "word": "bear",
+      "hint": "hibernate"
+    },
+    {
+      "word": "deer",
+      "hint": "headlights"
+    },
+    {
+      "word": "lion",
+      "hint": "roar"
+    },
+    {
+      "word": "tiger",
+      "hint": "india"
+    },
+    {
+      "word": "elephant",
+      "hint": "safari"
+    },
+    {
+      "word": "giraffe",
+      "hint": "treetops"
+    },
+    {
+      "word": "zebra",
+      "hint": "savanna"
+    },
+    {
+      "word": "monkey",
+      "hint": "vine"
+    },
+    {
+      "word": "gorilla",
+      "hint": "rainforest"
+    },
+    {
+      "word": "kangaroo",
+      "hint": "australia"
+    },
+    {
+      "word": "koala",
+      "hint": "eucalyptus"
+    },
+    {
+      "word": "panda",
+      "hint": "bamboo"
+    },
+    {
+      "word": "camel",
+      "hint": "desert"
+    },
+    {
+      "word": "hippo",
+      "hint": "river"
+    },
+    {
+      "word": "rhino",
+      "hint": "africa"
+    },
+    {
+      "word": "hedgehog",
+      "hint": "garden"
+    },
+    {
+      "word": "owl",
+      "hint": "night"
+    },
+    {
+      "word": "eagle",
+      "hint": "cliff"
+    },
+    {
+      "word": "parrot",
+      "hint": "pirate"
+    },
+    {
+      "word": "pigeon",
+      "hint": "town square"
+    },
+    {
+      "word": "crow",
+      "hint": "cornfield"
+    },
+    {
+      "word": "penguin",
+      "hint": "antarctica"
+    },
+    {
+      "word": "bat",
+      "hint": "cave"
+    },
+    {
+      "word": "bee",
+      "hint": "hive"
+    },
+    {
+      "word": "butterfly",
+      "hint": "meadow"
+    },
+    {
+      "word": "ant",
+      "hint": "picnic"
+    },
+    {
+      "word": "spider",
+      "hint": "web"
+    },
+    {
+      "word": "snail",
+      "hint": "lettuce"
+    },
+    {
+      "word": "frog",
+      "hint": "lily pad"
+    },
+    {
+      "word": "snake",
+      "hint": "hiss"
+    },
+    {
+      "word": "tortoise",
+      "hint": "race"
+    },
+    {
+      "word": "ladybug",
+      "hint": "spots"
+    },
+    {
+      "word": "hamster",
+      "hint": "wheel"
+    },
+    {
+      "word": "skunk",
+      "hint": "smell"
+    },
+    {
+      "word": "beaver",
+      "hint": "dam"
+    }
+  ]
+}

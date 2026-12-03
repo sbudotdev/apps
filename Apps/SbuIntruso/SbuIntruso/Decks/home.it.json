@@ -1,0 +1,207 @@
+{
+  "id": "home",
+  "title": "Casa",
+  "symbol": "house",
+  "words": [
+    {
+      "word": "cucina",
+      "hint": "fornelli"
+    },
+    {
+      "word": "bagno",
+      "hint": "asciugamano"
+    },
+    {
+      "word": "soggiorno",
+      "hint": "televisore"
+    },
+    {
+      "word": "cameretta",
+      "hint": "poster"
+    },
+    {
+      "word": "corridoio",
+      "hint": "porte"
+    },
+    {
+      "word": "cantina",
+      "hint": "ragnatele"
+    },
+    {
+      "word": "soffitta",
+      "hint": "scatoloni"
+    },
+    {
+      "word": "garage",
+      "hint": "bici"
+    },
+    {
+      "word": "balcone",
+      "hint": "stendino"
+    },
+    {
+      "word": "terrazzo",
+      "hint": "vasi"
+    },
+    {
+      "word": "giardino",
+      "hint": "altalena"
+    },
+    {
+      "word": "scale",
+      "hint": "piano"
+    },
+    {
+      "word": "tetto",
+      "hint": "antenna"
+    },
+    {
+      "word": "camino",
+      "hint": "legna"
+    },
+    {
+      "word": "finestra",
+      "hint": "davanzale"
+    },
+    {
+      "word": "porta",
+      "hint": "maniglia"
+    },
+    {
+      "word": "pavimento",
+      "hint": "piastrelle"
+    },
+    {
+      "word": "muro",
+      "hint": "quadro"
+    },
+    {
+      "word": "soffitto",
+      "hint": "sopra"
+    },
+    {
+      "word": "tenda",
+      "hint": "bastone"
+    },
+    {
+      "word": "tappeto",
+      "hint": "aspirapolvere"
+    },
+    {
+      "word": "divano",
+      "hint": "telecomando"
+    },
+    {
+      "word": "poltrona",
+      "hint": "nonno"
+    },
+    {
+      "word": "letto",
+      "hint": "lenzuola"
+    },
+    {
+      "word": "armadio",
+      "hint": "grucce"
+    },
+    {
+      "word": "comodino",
+      "hint": "sveglia"
+    },
+    {
+      "word": "cassetto",
+      "hint": "calzini"
+    },
+    {
+      "word": "scrivania",
+      "hint": "compiti"
+    },
+    {
+      "word": "sedia",
+      "hint": "gambe"
+    },
+    {
+      "word": "tavolo",
+      "hint": "tovaglia"
+    },
+    {
+      "word": "libreria",
+      "hint": "volumi"
+    },
+    {
+      "word": "mensola",
+      "hint": "soprammobile"
+    },
+    {
+      "word": "lampadario",
+      "hint": "cristalli"
+    },
+    {
+      "word": "lavandino",
+      "hint": "spazzolino"
+    },
+    {
+      "word": "vasca",
+      "hint": "relax"
+    },
+    {
+      "word": "doccia",
+      "hint": "accappatoio"
+    },
+    {
+      "word": "frigorifero",
+      "hint": "calamita"
+    },
+    {
+      "word": "forno",
+      "hint": "timer"
+    },
+    {
+      "word": "lavatrice",
+      "hint": "centrifuga"
+    },
+    {
+      "word": "termosifone",
+      "hint": "calore"
+    },
+    {
+      "word": "coperta",
+      "hint": "brividi"
+    },
+    {
+      "word": "materasso",
+      "hint": "molle"
+    },
+    {
+      "word": "campanello",
+      "hint": "ospiti"
+    },
+    {
+      "word": "cancello",
+      "hint": "chiave"
+    },
+    {
+      "word": "citofono",
+      "hint": "voce"
+    },
+    {
+      "word": "persiana",
+      "hint": "stecche"
+    },
+    {
+      "word": "zerbino",
+      "hint": "ingresso"
+    },
+    {
+      "word": "ascensore",
+      "hint": "condominio"
+    },
+    {
+      "word": "lavastoviglie",
+      "hint": "piatti"
+    },
+    {
+      "word": "rubinetto",
+      "hint": "goccia"
+    }
+  ]
+}

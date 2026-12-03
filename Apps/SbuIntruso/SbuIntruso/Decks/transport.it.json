@@ -1,0 +1,207 @@
+{
+  "id": "transport",
+  "title": "Trasporti",
+  "symbol": "bus",
+  "words": [
+    {
+      "word": "automobile",
+      "hint": "cofano"
+    },
+    {
+      "word": "autobus",
+      "hint": "autista"
+    },
+    {
+      "word": "fermata",
+      "hint": "pensilina"
+    },
+    {
+      "word": "tram",
+      "hint": "elettrico"
+    },
+    {
+      "word": "metropolitana",
+      "hint": "sottoterra"
+    },
+    {
+      "word": "treno",
+      "hint": "vagoni"
+    },
+    {
+      "word": "binario",
+      "hint": "rotaie"
+    },
+    {
+      "word": "stazione",
+      "hint": "altoparlante"
+    },
+    {
+      "word": "aereo",
+      "hint": "ali"
+    },
+    {
+      "word": "elicottero",
+      "hint": "pale"
+    },
+    {
+      "word": "nave",
+      "hint": "oceano"
+    },
+    {
+      "word": "traghetto",
+      "hint": "isola"
+    },
+    {
+      "word": "bicicletta",
+      "hint": "pedali"
+    },
+    {
+      "word": "motorino",
+      "hint": "casco"
+    },
+    {
+      "word": "motocicletta",
+      "hint": "rombo"
+    },
+    {
+      "word": "camion",
+      "hint": "merci"
+    },
+    {
+      "word": "furgone",
+      "hint": "consegne"
+    },
+    {
+      "word": "taxi",
+      "hint": "giallo"
+    },
+    {
+      "word": "ambulanza",
+      "hint": "sirena"
+    },
+    {
+      "word": "camper",
+      "hint": "piazzola"
+    },
+    {
+      "word": "roulotte",
+      "hint": "gancio"
+    },
+    {
+      "word": "trattore",
+      "hint": "campi"
+    },
+    {
+      "word": "razzo",
+      "hint": "lancio"
+    },
+    {
+      "word": "sottomarino",
+      "hint": "periscopio"
+    },
+    {
+      "word": "mongolfiera",
+      "hint": "cesto"
+    },
+    {
+      "word": "semaforo",
+      "hint": "verde"
+    },
+    {
+      "word": "strisce pedonali",
+      "hint": "attraversare"
+    },
+    {
+      "word": "parcheggio",
+      "hint": "posto"
+    },
+    {
+      "word": "distributore",
+      "hint": "pieno"
+    },
+    {
+      "word": "autostrada",
+      "hint": "corsie"
+    },
+    {
+      "word": "casello",
+      "hint": "pedaggio"
+    },
+    {
+      "word": "galleria",
+      "hint": "fari"
+    },
+    {
+      "word": "rotonda",
+      "hint": "giro"
+    },
+    {
+      "word": "incrocio",
+      "hint": "precedenza"
+    },
+    {
+      "word": "cartello stradale",
+      "hint": "divieto"
+    },
+    {
+      "word": "pista ciclabile",
+      "hint": "pedalare"
+    },
+    {
+      "word": "cintura di sicurezza",
+      "hint": "clic"
+    },
+    {
+      "word": "patente",
+      "hint": "scuola guida"
+    },
+    {
+      "word": "targa",
+      "hint": "numeri"
+    },
+    {
+      "word": "clacson",
+      "hint": "rumore"
+    },
+    {
+      "word": "freno",
+      "hint": "stop"
+    },
+    {
+      "word": "capotreno",
+      "hint": "fischio"
+    },
+    {
+      "word": "controllore",
+      "hint": "multa"
+    },
+    {
+      "word": "pedone",
+      "hint": "marciapiede"
+    },
+    {
+      "word": "seggiolino",
+      "hint": "bambino"
+    },
+    {
+      "word": "carro attrezzi",
+      "hint": "guasto"
+    },
+    {
+      "word": "scuolabus",
+      "hint": "zaino"
+    },
+    {
+      "word": "passaggio a livello",
+      "hint": "sbarre"
+    },
+    {
+      "word": "dosso",
+      "hint": "rallentare"
+    },
+    {
+      "word": "traffico",
+      "hint": "ora di punta"
+    }
+  ]
+}

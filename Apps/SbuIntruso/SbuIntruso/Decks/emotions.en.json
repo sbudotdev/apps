@@ -1,0 +1,207 @@
+{
+  "id": "emotions",
+  "title": "Emotions",
+  "symbol": "face.smiling",
+  "words": [
+    {
+      "word": "happy",
+      "hint": "sunshine"
+    },
+    {
+      "word": "sad",
+      "hint": "rain"
+    },
+    {
+      "word": "angry",
+      "hint": "stomping"
+    },
+    {
+      "word": "scared",
+      "hint": "thunder"
+    },
+    {
+      "word": "surprised",
+      "hint": "gasp"
+    },
+    {
+      "word": "bored",
+      "hint": "sigh"
+    },
+    {
+      "word": "excited",
+      "hint": "bouncing"
+    },
+    {
+      "word": "nervous",
+      "hint": "butterflies"
+    },
+    {
+      "word": "proud",
+      "hint": "medal"
+    },
+    {
+      "word": "jealous",
+      "hint": "sibling"
+    },
+    {
+      "word": "shy",
+      "hint": "new kid"
+    },
+    {
+      "word": "embarrassed",
+      "hint": "blushing"
+    },
+    {
+      "word": "lonely",
+      "hint": "empty"
+    },
+    {
+      "word": "calm",
+      "hint": "lake"
+    },
+    {
+      "word": "tired",
+      "hint": "long day"
+    },
+    {
+      "word": "grumpy",
+      "hint": "morning"
+    },
+    {
+      "word": "confused",
+      "hint": "maze"
+    },
+    {
+      "word": "curious",
+      "hint": "keyhole"
+    },
+    {
+      "word": "brave",
+      "hint": "lion"
+    },
+    {
+      "word": "worried",
+      "hint": "late"
+    },
+    {
+      "word": "disappointed",
+      "hint": "cancelled"
+    },
+    {
+      "word": "grateful",
+      "hint": "thank you"
+    },
+    {
+      "word": "relieved",
+      "hint": "phew"
+    },
+    {
+      "word": "hopeful",
+      "hint": "fingers crossed"
+    },
+    {
+      "word": "guilty",
+      "hint": "cookie jar"
+    },
+    {
+      "word": "silly",
+      "hint": "funny face"
+    },
+    {
+      "word": "frustrated",
+      "hint": "traffic"
+    },
+    {
+      "word": "cheerful",
+      "hint": "whistling"
+    },
+    {
+      "word": "homesick",
+      "hint": "camp"
+    },
+    {
+      "word": "annoyed",
+      "hint": "mosquito"
+    },
+    {
+      "word": "disgusted",
+      "hint": "slime"
+    },
+    {
+      "word": "amazed",
+      "hint": "magic"
+    },
+    {
+      "word": "sleepy",
+      "hint": "yawn"
+    },
+    {
+      "word": "impatient",
+      "hint": "tapping"
+    },
+    {
+      "word": "determined",
+      "hint": "finish line"
+    },
+    {
+      "word": "confident",
+      "hint": "chin up"
+    },
+    {
+      "word": "peaceful",
+      "hint": "hammock"
+    },
+    {
+      "word": "relaxed",
+      "hint": "bubble bath"
+    },
+    {
+      "word": "stressed",
+      "hint": "homework"
+    },
+    {
+      "word": "loved",
+      "hint": "hug"
+    },
+    {
+      "word": "moody",
+      "hint": "teenager"
+    },
+    {
+      "word": "playful",
+      "hint": "puppy"
+    },
+    {
+      "word": "satisfied",
+      "hint": "clean plate"
+    },
+    {
+      "word": "delighted",
+      "hint": "good news"
+    },
+    {
+      "word": "hurt",
+      "hint": "mean words"
+    },
+    {
+      "word": "ashamed",
+      "hint": "fib"
+    },
+    {
+      "word": "energetic",
+      "hint": "sugar"
+    },
+    {
+      "word": "overwhelmed",
+      "hint": "to-do list"
+    },
+    {
+      "word": "enthusiastic",
+      "hint": "cheering"
+    },
+    {
+      "word": "giggly",
+      "hint": "tickle"
+    }
+  ]
+}

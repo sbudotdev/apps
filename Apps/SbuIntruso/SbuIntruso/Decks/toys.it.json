@@ -1,0 +1,207 @@
+{
+  "id": "toys",
+  "title": "Giochi e giocattoli",
+  "symbol": "teddybear",
+  "words": [
+    {
+      "word": "bambola",
+      "hint": "culla"
+    },
+    {
+      "word": "peluche",
+      "hint": "abbraccio"
+    },
+    {
+      "word": "flipper",
+      "hint": "pallina"
+    },
+    {
+      "word": "trottola",
+      "hint": "girare"
+    },
+    {
+      "word": "aquilone",
+      "hint": "cielo"
+    },
+    {
+      "word": "yo-yo",
+      "hint": "filo"
+    },
+    {
+      "word": "palla",
+      "hint": "cortile"
+    },
+    {
+      "word": "biglie",
+      "hint": "pista"
+    },
+    {
+      "word": "puzzle",
+      "hint": "pezzi"
+    },
+    {
+      "word": "dama",
+      "hint": "pedine"
+    },
+    {
+      "word": "scacchi",
+      "hint": "cavallo"
+    },
+    {
+      "word": "dadi",
+      "hint": "fortuna"
+    },
+    {
+      "word": "carte da gioco",
+      "hint": "mazzo"
+    },
+    {
+      "word": "domino",
+      "hint": "fila"
+    },
+    {
+      "word": "tombola",
+      "hint": "numeri"
+    },
+    {
+      "word": "gioco dell'oca",
+      "hint": "caselle"
+    },
+    {
+      "word": "nascondino",
+      "hint": "contare"
+    },
+    {
+      "word": "guardie e ladri",
+      "hint": "prigione"
+    },
+    {
+      "word": "campana",
+      "hint": "gesso"
+    },
+    {
+      "word": "mosca cieca",
+      "hint": "benda"
+    },
+    {
+      "word": "salto della corda",
+      "hint": "cantilena"
+    },
+    {
+      "word": "altalena",
+      "hint": "spinta"
+    },
+    {
+      "word": "scivolo",
+      "hint": "discesa"
+    },
+    {
+      "word": "dondolo",
+      "hint": "giardino"
+    },
+    {
+      "word": "macchinina",
+      "hint": "garage"
+    },
+    {
+      "word": "trenino",
+      "hint": "binari"
+    },
+    {
+      "word": "robot",
+      "hint": "batterie"
+    },
+    {
+      "word": "costruzioni",
+      "hint": "mattoncini"
+    },
+    {
+      "word": "plastilina",
+      "hint": "modellare"
+    },
+    {
+      "word": "giostra",
+      "hint": "cavallini"
+    },
+    {
+      "word": "burattino",
+      "hint": "teatrino"
+    },
+    {
+      "word": "memory",
+      "hint": "coppie"
+    },
+    {
+      "word": "cubo magico",
+      "hint": "colori"
+    },
+    {
+      "word": "caleidoscopio",
+      "hint": "specchi"
+    },
+    {
+      "word": "girandola",
+      "hint": "fiera"
+    },
+    {
+      "word": "bolle di sapone",
+      "hint": "cannuccia"
+    },
+    {
+      "word": "telefono senza fili",
+      "hint": "orecchio"
+    },
+    {
+      "word": "tris",
+      "hint": "griglia"
+    },
+    {
+      "word": "battaglia navale",
+      "hint": "colpito"
+    },
+    {
+      "word": "sasso carta forbici",
+      "hint": "mano"
+    },
+    {
+      "word": "indovinello",
+      "hint": "risposta"
+    },
+    {
+      "word": "caccia al tesoro",
+      "hint": "mappa"
+    },
+    {
+      "word": "ce l'hai",
+      "hint": "tocco"
+    },
+    {
+      "word": "slime",
+      "hint": "appiccicoso"
+    },
+    {
+      "word": "un due tre stella",
+      "hint": "muro"
+    },
+    {
+      "word": "trampoli",
+      "hint": "circo"
+    },
+    {
+      "word": "ruba bandiera",
+      "hint": "fazzoletto"
+    },
+    {
+      "word": "girotondo",
+      "hint": "cerchio"
+    },
+    {
+      "word": "aeroplanino",
+      "hint": "carta"
+    },
+    {
+      "word": "tiro alla fune",
+      "hint": "squadre"
+    }
+  ]
+}

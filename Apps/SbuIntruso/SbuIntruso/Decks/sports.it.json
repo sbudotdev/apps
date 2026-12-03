@@ -1,0 +1,207 @@
+{
+  "id": "sports",
+  "title": "Sport",
+  "symbol": "sportscourt",
+  "words": [
+    {
+      "word": "calcio",
+      "hint": "scarpini"
+    },
+    {
+      "word": "pallavolo",
+      "hint": "schiacciata"
+    },
+    {
+      "word": "pallacanestro",
+      "hint": "rimbalzo"
+    },
+    {
+      "word": "tennis",
+      "hint": "racchetta"
+    },
+    {
+      "word": "nuoto",
+      "hint": "bracciate"
+    },
+    {
+      "word": "ciclismo",
+      "hint": "salita"
+    },
+    {
+      "word": "atletica",
+      "hint": "ostacoli"
+    },
+    {
+      "word": "arbitro",
+      "hint": "cartellino"
+    },
+    {
+      "word": "portiere",
+      "hint": "guanti"
+    },
+    {
+      "word": "allenatore",
+      "hint": "tattica"
+    },
+    {
+      "word": "tifoso",
+      "hint": "sciarpa"
+    },
+    {
+      "word": "medaglia",
+      "hint": "collo"
+    },
+    {
+      "word": "coppa",
+      "hint": "vittoria"
+    },
+    {
+      "word": "podio",
+      "hint": "terzo"
+    },
+    {
+      "word": "gol",
+      "hint": "esultanza"
+    },
+    {
+      "word": "fuorigioco",
+      "hint": "bandierina"
+    },
+    {
+      "word": "squadra",
+      "hint": "maglia"
+    },
+    {
+      "word": "partita",
+      "hint": "novanta"
+    },
+    {
+      "word": "palestra",
+      "hint": "tuta"
+    },
+    {
+      "word": "judo",
+      "hint": "tatami"
+    },
+    {
+      "word": "karate",
+      "hint": "cintura"
+    },
+    {
+      "word": "ginnastica",
+      "hint": "trave"
+    },
+    {
+      "word": "rugby",
+      "hint": "mischia"
+    },
+    {
+      "word": "golf",
+      "hint": "buca"
+    },
+    {
+      "word": "baseball",
+      "hint": "mazza"
+    },
+    {
+      "word": "hockey",
+      "hint": "disco"
+    },
+    {
+      "word": "pattinaggio",
+      "hint": "piroetta"
+    },
+    {
+      "word": "equitazione",
+      "hint": "sella"
+    },
+    {
+      "word": "canoa",
+      "hint": "pagaia"
+    },
+    {
+      "word": "snowboard",
+      "hint": "neve fresca"
+    },
+    {
+      "word": "maratona",
+      "hint": "chilometri"
+    },
+    {
+      "word": "corsa",
+      "hint": "fiatone"
+    },
+    {
+      "word": "salto in alto",
+      "hint": "asticella"
+    },
+    {
+      "word": "salto in lungo",
+      "hint": "sabbia"
+    },
+    {
+      "word": "ping pong",
+      "hint": "tavolo"
+    },
+    {
+      "word": "bocce",
+      "hint": "nonni"
+    },
+    {
+      "word": "bowling",
+      "hint": "birilli"
+    },
+    {
+      "word": "cronometro",
+      "hint": "secondi"
+    },
+    {
+      "word": "capitano",
+      "hint": "fascia"
+    },
+    {
+      "word": "attaccante",
+      "hint": "area"
+    },
+    {
+      "word": "difensore",
+      "hint": "marcatura"
+    },
+    {
+      "word": "riserva",
+      "hint": "panchina"
+    },
+    {
+      "word": "olimpiadi",
+      "hint": "fiaccola"
+    },
+    {
+      "word": "parastinchi",
+      "hint": "calzettoni"
+    },
+    {
+      "word": "rigore",
+      "hint": "dischetto"
+    },
+    {
+      "word": "traguardo",
+      "hint": "nastro"
+    },
+    {
+      "word": "spogliatoio",
+      "hint": "docce"
+    },
+    {
+      "word": "campione",
+      "hint": "record"
+    },
+    {
+      "word": "staffetta",
+      "hint": "testimone"
+    },
+    {
+      "word": "allenamento",
+      "hint": "fatica"
+    }
+  ]
+}

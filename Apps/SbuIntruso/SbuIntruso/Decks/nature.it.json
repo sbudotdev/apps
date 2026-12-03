@@ -1,0 +1,207 @@
+{
+  "id": "nature",
+  "title": "Natura",
+  "symbol": "leaf",
+  "words": [
+    {
+      "word": "albero",
+      "hint": "corteccia"
+    },
+    {
+      "word": "fiore",
+      "hint": "vaso"
+    },
+    {
+      "word": "foglia",
+      "hint": "linfa"
+    },
+    {
+      "word": "erba",
+      "hint": "verde"
+    },
+    {
+      "word": "prato",
+      "hint": "picnic"
+    },
+    {
+      "word": "bosco",
+      "hint": "funghi"
+    },
+    {
+      "word": "rosa",
+      "hint": "spine"
+    },
+    {
+      "word": "margherita",
+      "hint": "petali"
+    },
+    {
+      "word": "girasole",
+      "hint": "campo"
+    },
+    {
+      "word": "tulipano",
+      "hint": "Olanda"
+    },
+    {
+      "word": "papavero",
+      "hint": "grano"
+    },
+    {
+      "word": "quercia",
+      "hint": "secolare"
+    },
+    {
+      "word": "pino",
+      "hint": "resina"
+    },
+    {
+      "word": "ulivo",
+      "hint": "frantoio"
+    },
+    {
+      "word": "salice",
+      "hint": "riva"
+    },
+    {
+      "word": "radice",
+      "hint": "terra"
+    },
+    {
+      "word": "tronco",
+      "hint": "anelli"
+    },
+    {
+      "word": "seme",
+      "hint": "germoglio"
+    },
+    {
+      "word": "cespuglio",
+      "hint": "nascondino"
+    },
+    {
+      "word": "muschio",
+      "hint": "umido"
+    },
+    {
+      "word": "felce",
+      "hint": "sottobosco"
+    },
+    {
+      "word": "edera",
+      "hint": "arrampicare"
+    },
+    {
+      "word": "cactus",
+      "hint": "deserto"
+    },
+    {
+      "word": "pioggia",
+      "hint": "ombrello"
+    },
+    {
+      "word": "nuvola",
+      "hint": "cielo"
+    },
+    {
+      "word": "vento",
+      "hint": "aquilone"
+    },
+    {
+      "word": "temporale",
+      "hint": "lampi"
+    },
+    {
+      "word": "fulmine",
+      "hint": "albero"
+    },
+    {
+      "word": "tuono",
+      "hint": "paura"
+    },
+    {
+      "word": "arcobaleno",
+      "hint": "sette"
+    },
+    {
+      "word": "nebbia",
+      "hint": "grigio"
+    },
+    {
+      "word": "grandine",
+      "hint": "chicchi"
+    },
+    {
+      "word": "rugiada",
+      "hint": "mattino"
+    },
+    {
+      "word": "brina",
+      "hint": "gelo"
+    },
+    {
+      "word": "collina",
+      "hint": "vigneti"
+    },
+    {
+      "word": "campagna",
+      "hint": "mucche"
+    },
+    {
+      "word": "fiume",
+      "hint": "argine"
+    },
+    {
+      "word": "ruscello",
+      "hint": "ciottoli"
+    },
+    {
+      "word": "lago",
+      "hint": "barchetta"
+    },
+    {
+      "word": "cascata",
+      "hint": "acqua"
+    },
+    {
+      "word": "stagno",
+      "hint": "ninfee"
+    },
+    {
+      "word": "sasso",
+      "hint": "duro"
+    },
+    {
+      "word": "fieno",
+      "hint": "stalla"
+    },
+    {
+      "word": "trifoglio",
+      "hint": "fortuna"
+    },
+    {
+      "word": "ortica",
+      "hint": "prurito"
+    },
+    {
+      "word": "tramonto",
+      "hint": "arancione"
+    },
+    {
+      "word": "orto",
+      "hint": "innaffiatoio"
+    },
+    {
+      "word": "vulcano",
+      "hint": "lava"
+    },
+    {
+      "word": "spiga",
+      "hint": "grano"
+    },
+    {
+      "word": "lavanda",
+      "hint": "viola"
+    }
+  ]
+}

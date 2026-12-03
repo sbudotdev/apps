@@ -1,0 +1,207 @@
+{
+  "id": "actions",
+  "title": "Azioni",
+  "symbol": "figure.run",
+  "words": [
+    {
+      "word": "correre",
+      "hint": "fiato"
+    },
+    {
+      "word": "saltare",
+      "hint": "molla"
+    },
+    {
+      "word": "nuotare",
+      "hint": "cuffia"
+    },
+    {
+      "word": "ballare",
+      "hint": "pista"
+    },
+    {
+      "word": "cantare",
+      "hint": "doccia"
+    },
+    {
+      "word": "dormire",
+      "hint": "pigiama"
+    },
+    {
+      "word": "mangiare",
+      "hint": "forchetta"
+    },
+    {
+      "word": "bere",
+      "hint": "bicchiere"
+    },
+    {
+      "word": "cucinare",
+      "hint": "pentola"
+    },
+    {
+      "word": "leggere",
+      "hint": "occhiali"
+    },
+    {
+      "word": "scrivere",
+      "hint": "penna"
+    },
+    {
+      "word": "disegnare",
+      "hint": "matite"
+    },
+    {
+      "word": "dipingere",
+      "hint": "pennello"
+    },
+    {
+      "word": "telefonare",
+      "hint": "numero"
+    },
+    {
+      "word": "guidare",
+      "hint": "volante"
+    },
+    {
+      "word": "pedalare",
+      "hint": "salita"
+    },
+    {
+      "word": "sciare",
+      "hint": "neve"
+    },
+    {
+      "word": "pescare",
+      "hint": "lago"
+    },
+    {
+      "word": "arrampicarsi",
+      "hint": "parete"
+    },
+    {
+      "word": "sbadigliare",
+      "hint": "noia"
+    },
+    {
+      "word": "starnutire",
+      "hint": "pepe"
+    },
+    {
+      "word": "ridere",
+      "hint": "barzelletta"
+    },
+    {
+      "word": "piangere",
+      "hint": "fazzoletto"
+    },
+    {
+      "word": "urlare",
+      "hint": "stadio"
+    },
+    {
+      "word": "fischiare",
+      "hint": "labbra"
+    },
+    {
+      "word": "applaudire",
+      "hint": "teatro"
+    },
+    {
+      "word": "abbracciare",
+      "hint": "nonni"
+    },
+    {
+      "word": "salutare",
+      "hint": "stazione"
+    },
+    {
+      "word": "stirare",
+      "hint": "camicia"
+    },
+    {
+      "word": "cucire",
+      "hint": "ago"
+    },
+    {
+      "word": "spazzare",
+      "hint": "polvere"
+    },
+    {
+      "word": "annaffiare",
+      "hint": "piante"
+    },
+    {
+      "word": "scavare",
+      "hint": "pala"
+    },
+    {
+      "word": "nascondersi",
+      "hint": "armadio"
+    },
+    {
+      "word": "volare",
+      "hint": "ali"
+    },
+    {
+      "word": "scivolare",
+      "hint": "ghiaccio"
+    },
+    {
+      "word": "inciampare",
+      "hint": "gradino"
+    },
+    {
+      "word": "bussare",
+      "hint": "porta"
+    },
+    {
+      "word": "fotografare",
+      "hint": "ricordo"
+    },
+    {
+      "word": "pettinarsi",
+      "hint": "specchio"
+    },
+    {
+      "word": "truccarsi",
+      "hint": "rossetto"
+    },
+    {
+      "word": "lanciare",
+      "hint": "palla"
+    },
+    {
+      "word": "spingere",
+      "hint": "carrello"
+    },
+    {
+      "word": "remare",
+      "hint": "fiume"
+    },
+    {
+      "word": "tuffarsi",
+      "hint": "trampolino"
+    },
+    {
+      "word": "impastare",
+      "hint": "farina"
+    },
+    {
+      "word": "sussurrare",
+      "hint": "orecchio"
+    },
+    {
+      "word": "spegnere",
+      "hint": "candeline"
+    },
+    {
+      "word": "russare",
+      "hint": "notte"
+    },
+    {
+      "word": "gattonare",
+      "hint": "neonato"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "sea",
+  "title": "Sea",
+  "symbol": "water.waves",
+  "words": [
+    {
+      "word": "beach",
+      "hint": "sunbathing"
+    },
+    {
+      "word": "wave",
+      "hint": "crash"
+    },
+    {
+      "word": "sand",
+      "hint": "toes"
+    },
+    {
+      "word": "seashell",
+      "hint": "ear"
+    },
+    {
+      "word": "starfish",
+      "hint": "five"
+    },
+    {
+      "word": "crab",
+      "hint": "sideways"
+    },
+    {
+      "word": "jellyfish",
+      "hint": "sting"
+    },
+    {
+      "word": "shark",
+      "hint": "teeth"
+    },
+    {
+      "word": "dolphin",
+      "hint": "clever"
+    },
+    {
+      "word": "whale",
+      "hint": "huge"
+    },
+    {
+      "word": "octopus",
+      "hint": "ink"
+    },
+    {
+      "word": "seagull",
+      "hint": "chips"
+    },
+    {
+      "word": "lighthouse",
+      "hint": "ships"
+    },
+    {
+      "word": "sandcastle",
+      "hint": "bucket"
+    },
+    {
+      "word": "sunscreen",
+      "hint": "factor 50"
+    },
+    {
+      "word": "snorkel",
+      "hint": "mask"
+    },
+    {
+      "word": "flippers",
+      "hint": "feet"
+    },
+    {
+      "word": "surfboard",
+      "hint": "wax"
+    },
+    {
+      "word": "pier",
+      "hint": "arcade"
+    },
+    {
+      "word": "harbor",
+      "hint": "boats"
+    },
+    {
+      "word": "island",
+      "hint": "palm tree"
+    },
+    {
+      "word": "tide",
+      "hint": "moon"
+    },
+    {
+      "word": "coral",
+      "hint": "colorful"
+    },
+    {
+      "word": "seaweed",
+      "hint": "slimy"
+    },
+    {
+      "word": "anchor",
+      "hint": "chain"
+    },
+    {
+      "word": "seal",
+      "hint": "clap"
+    },
+    {
+      "word": "sea turtle",
+      "hint": "nesting"
+    },
+    {
+      "word": "lobster",
+      "hint": "red"
+    },
+    {
+      "word": "shrimp",
+      "hint": "pink"
+    },
+    {
+      "word": "clam",
+      "hint": "chowder"
+    },
+    {
+      "word": "seahorse",
+      "hint": "aquarium"
+    },
+    {
+      "word": "stingray",
+      "hint": "flat"
+    },
+    {
+      "word": "buoy",
+      "hint": "bobbing"
+    },
+    {
+      "word": "deck chair",
+      "hint": "stripes"
+    },
+    {
+      "word": "beach ball",
+      "hint": "inflatable"
+    },
+    {
+      "word": "parasol",
+      "hint": "shade"
+    },
+    {
+      "word": "lagoon",
+      "hint": "calm"
+    },
+    {
+      "word": "rock pool",
+      "hint": "low tide"
+    },
+    {
+      "word": "life jacket",
+      "hint": "orange"
+    },
+    {
+      "word": "rubber ring",
+      "hint": "armbands"
+    },
+    {
+      "word": "message in a bottle",
+      "hint": "castaway"
+    },
+    {
+      "word": "sand dune",
+      "hint": "wind"
+    },
+    {
+      "word": "boardwalk",
+      "hint": "stroll"
+    },
+    {
+      "word": "beach hut",
+      "hint": "seaside"
+    },
+    {
+      "word": "fishing net",
+      "hint": "trawler"
+    },
+    {
+      "word": "pebble",
+      "hint": "skimming"
+    },
+    {
+      "word": "shipwreck",
+      "hint": "divers"
+    },
+    {
+      "word": "scuba diving",
+      "hint": "oxygen tank"
+    },
+    {
+      "word": "sea urchin",
+      "hint": "spiky"
+    },
+    {
+      "word": "pelican",
+      "hint": "fish"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "city",
+  "title": "Città",
+  "symbol": "building.2",
+  "words": [
+    {
+      "word": "piazza",
+      "hint": "campanile"
+    },
+    {
+      "word": "fontana",
+      "hint": "monetina"
+    },
+    {
+      "word": "parco",
+      "hint": "aiuole"
+    },
+    {
+      "word": "panchina",
+      "hint": "piccioni"
+    },
+    {
+      "word": "edicola",
+      "hint": "giornale"
+    },
+    {
+      "word": "farmacia",
+      "hint": "croce verde"
+    },
+    {
+      "word": "ospedale",
+      "hint": "reparto"
+    },
+    {
+      "word": "municipio",
+      "hint": "sindaco"
+    },
+    {
+      "word": "museo",
+      "hint": "guida"
+    },
+    {
+      "word": "teatro",
+      "hint": "sipario"
+    },
+    {
+      "word": "biblioteca",
+      "hint": "prestito"
+    },
+    {
+      "word": "stadio",
+      "hint": "tifosi"
+    },
+    {
+      "word": "banca",
+      "hint": "sportello"
+    },
+    {
+      "word": "ufficio postale",
+      "hint": "lettere"
+    },
+    {
+      "word": "negozio",
+      "hint": "commessa"
+    },
+    {
+      "word": "panificio",
+      "hint": "cornetti"
+    },
+    {
+      "word": "pasticceria",
+      "hint": "bignè"
+    },
+    {
+      "word": "macelleria",
+      "hint": "bistecca"
+    },
+    {
+      "word": "gelateria",
+      "hint": "gusti"
+    },
+    {
+      "word": "pizzeria",
+      "hint": "cameriere"
+    },
+    {
+      "word": "bar",
+      "hint": "cappuccino"
+    },
+    {
+      "word": "ristorante",
+      "hint": "menù"
+    },
+    {
+      "word": "mercato",
+      "hint": "bancarelle"
+    },
+    {
+      "word": "grattacielo",
+      "hint": "piani"
+    },
+    {
+      "word": "palazzo",
+      "hint": "portone"
+    },
+    {
+      "word": "ponte",
+      "hint": "fiume"
+    },
+    {
+      "word": "lampione",
+      "hint": "lampadina"
+    },
+    {
+      "word": "cassonetto",
+      "hint": "spazzatura"
+    },
+    {
+      "word": "tombino",
+      "hint": "fogna"
+    },
+    {
+      "word": "caserma dei pompieri",
+      "hint": "camion rosso"
+    },
+    {
+      "word": "zoo",
+      "hint": "recinti"
+    },
+    {
+      "word": "quartiere",
+      "hint": "vicini"
+    },
+    {
+      "word": "vicolo",
+      "hint": "stretto"
+    },
+    {
+      "word": "viale",
+      "hint": "platani"
+    },
+    {
+      "word": "statua",
+      "hint": "marmo"
+    },
+    {
+      "word": "torre",
+      "hint": "campane"
+    },
+    {
+      "word": "ferramenta",
+      "hint": "viti"
+    },
+    {
+      "word": "lavanderia",
+      "hint": "gettoni"
+    },
+    {
+      "word": "profumeria",
+      "hint": "boccette"
+    },
+    {
+      "word": "gioielleria",
+      "hint": "anelli"
+    },
+    {
+      "word": "vetrina",
+      "hint": "saldi"
+    },
+    {
+      "word": "insegna",
+      "hint": "neon"
+    },
+    {
+      "word": "centro commerciale",
+      "hint": "scale mobili"
+    },
+    {
+      "word": "ufficio",
+      "hint": "riunione"
+    },
+    {
+      "word": "fabbrica",
+      "hint": "operai"
+    },
+    {
+      "word": "cantiere",
+      "hint": "gru"
+    },
+    {
+      "word": "piscina",
+      "hint": "cuffia"
+    },
+    {
+      "word": "marciapiede",
+      "hint": "pedoni"
+    },
+    {
+      "word": "strada",
+      "hint": "asfalto"
+    },
+    {
+      "word": "smog",
+      "hint": "traffico"
+    }
+  ]
+}

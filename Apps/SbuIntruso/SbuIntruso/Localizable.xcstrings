@@ -1,0 +1,866 @@
+{
+  "sourceLanguage": "it",
+  "strings": {
+    "%@ ha indovinato la parola: vince l'intruso.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ guessed the word: the impostor wins."
+          }
+        }
+      }
+    },
+    "%lld categorie da 50 parole, scritte a mano, ognuna con il suo indizio.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld categories of 50 words, written by hand, each with its own hint."
+          }
+        }
+      }
+    },
+    "%lld parole": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld words"
+          }
+        }
+      }
+    },
+    "A turno, ognuno dice una parola sola sul segreto. L'intruso deve bluffare.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take turns: each player says one word about the secret. The impostor has to bluff."
+          }
+        }
+      }
+    },
+    "Aggiungi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        }
+      }
+    },
+    "Aggiungi i giocatori per iniziare.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add the players to start."
+          }
+        }
+      }
+    },
+    "Aggiungi parola": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add word"
+          }
+        }
+      }
+    },
+    "Al massimo 20 giocatori.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20 players at most."
+          }
+        }
+      }
+    },
+    "Almeno %lld parole, ne hai %lld. L'indizio lo vede solo l'intruso: una parola vicina, non un sinonimo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At least %lld words, you have %lld. Only the impostor sees the hint: a nearby word, not a synonym."
+          }
+        }
+      }
+    },
+    "Altri giochi su sbu.dev": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More games on sbu.dev"
+          }
+        }
+      }
+    },
+    "Annulla": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "C'è già un giocatore con questo nome.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is already a player with this name."
+          }
+        }
+      }
+    },
+    "Categorie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Categories"
+          }
+        }
+      }
+    },
+    "Continua a giocare": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep playing"
+          }
+        }
+      }
+    },
+    "Da 3 a 20. Scorri per togliere un nome, tieni premuto e trascina per cambiare l'ordine.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 to 20. Swipe to remove a name, touch and hold then drag to change the order."
+          }
+        }
+      }
+    },
+    "Distribuisci": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deal"
+          }
+        }
+      }
+    },
+    "Domanda": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Question"
+          }
+        }
+      }
+    },
+    "Elimina categoria": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete category"
+          }
+        }
+      }
+    },
+    "Eliminare «%@»?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete “%@”?"
+          }
+        }
+      }
+    },
+    "Esci": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave"
+          }
+        }
+      }
+    },
+    "Fine": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "Giocatori": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Players"
+          }
+        }
+      }
+    },
+    "Gli intrusi erano %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The impostors were %@"
+          }
+        }
+      }
+    },
+    "Gruppi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Groups"
+          }
+        }
+      }
+    },
+    "Il gruppo ha accusato %@: vince l'intruso.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The group accused %@: the impostor wins."
+          }
+        }
+      }
+    },
+    "Il gruppo vota a voce. Poi tocca il nome di chi è accusato.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The group votes out loud. Then tap the name of the accused."
+          }
+        }
+      }
+    },
+    "Il tuo ruolo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your role"
+          }
+        }
+      }
+    },
+    "Indizio (facoltativo)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint (optional)"
+          }
+        }
+      }
+    },
+    "Indizio per l'intruso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint for the impostor"
+          }
+        }
+      }
+    },
+    "Indizio: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint: %@"
+          }
+        }
+      }
+    },
+    "Indovinata": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right"
+          }
+        }
+      }
+    },
+    "Inglese": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English"
+          }
+        }
+      }
+    },
+    "Inizia %@, estratto a caso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ starts, drawn at random"
+          }
+        }
+      }
+    },
+    "Inizia la discussione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start the discussion"
+          }
+        }
+      }
+    },
+    "Intrusi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostors"
+          }
+        }
+      }
+    },
+    "Intruso: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostor: %@"
+          }
+        }
+      }
+    },
+    "Italiano": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Italian"
+          }
+        }
+      }
+    },
+    "L'intruso era %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The impostor was %@"
+          }
+        }
+      }
+    },
+    "L'intruso è stato scoperto: vince il gruppo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The impostor was caught: the group wins."
+          }
+        }
+      }
+    },
+    "Le tue categorie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your categories"
+          }
+        }
+      }
+    },
+    "Lingua delle parole": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word language"
+          }
+        }
+      }
+    },
+    "Modalità": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode"
+          }
+        }
+      }
+    },
+    "Modifica %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit %@"
+          }
+        }
+      }
+    },
+    "Modifica categoria": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit category"
+          }
+        }
+      }
+    },
+    "Nome": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        }
+      }
+    },
+    "Nome del gruppo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Group name"
+          }
+        }
+      }
+    },
+    "Nuova categoria": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New category"
+          }
+        }
+      }
+    },
+    "Nuovo round": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New round"
+          }
+        }
+      }
+    },
+    "Parola": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word"
+          }
+        }
+      }
+    },
+    "Parola %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word %lld"
+          }
+        }
+      }
+    },
+    "Parole": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Words"
+          }
+        }
+      }
+    },
+    "Partita": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Game"
+          }
+        }
+      }
+    },
+    "Passa a %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pass to %@"
+          }
+        }
+      }
+    },
+    "Passa il telefono a %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pass the phone to %@"
+          }
+        }
+      }
+    },
+    "Rivela": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reveal"
+          }
+        }
+      }
+    },
+    "Salva": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        }
+      }
+    },
+    "Salva gruppo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save group"
+          }
+        }
+      }
+    },
+    "Salva i giocatori e le impostazioni per la prossima volta.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save the players and settings for next time."
+          }
+        }
+      }
+    },
+    "Sbagliata": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wrong"
+          }
+        }
+      }
+    },
+    "Sbu Intruso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbu Intruso"
+          }
+        }
+      }
+    },
+    "Scegli almeno una categoria.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose at least one category."
+          }
+        }
+      }
+    },
+    "Scegli tutte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select all"
+          }
+        }
+      }
+    },
+    "Scoperto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caught"
+          }
+        }
+      }
+    },
+    "Scoperto, ma può ancora rubare il round dicendo la parola segreta. Un tentativo solo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caught, but they can still steal the round by saying the secret word. One try only."
+          }
+        }
+      }
+    },
+    "Sei l'intruso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You're the impostor"
+          }
+        }
+      }
+    },
+    "Sei l'intruso. Indizio: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You're the impostor. Hint: %@"
+          }
+        }
+      }
+    },
+    "Servono almeno 3 giocatori: uno fa l'intruso, gli altri devono poterlo scoprire.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You need at least 3 players: one is the impostor, the others have to be able to catch them."
+          }
+        }
+      }
+    },
+    "Si torna alla preparazione con gli stessi giocatori.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You go back to the setup with the same players."
+          }
+        }
+      }
+    },
+    "Spento": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off"
+          }
+        }
+      }
+    },
+    "Tieni premuto due volte per vederlo, lascia per nasconderlo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Double-tap and hold to see it, let go to hide it."
+          }
+        }
+      }
+    },
+    "Tieni premuto per vedere. Lascia per nasconderlo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press and hold to see. Let go to hide it."
+          }
+        }
+      }
+    },
+    "Timer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timer"
+          }
+        }
+      }
+    },
+    "Tocca un gruppo per riprendere i suoi giocatori e le sue impostazioni.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap a group to bring back its players and settings."
+          }
+        }
+      }
+    },
+    "Togli tutte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deselect all"
+          }
+        }
+      }
+    },
+    "Tutti: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everyone: %@"
+          }
+        }
+      }
+    },
+    "Uscire dal round?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave the round?"
+          }
+        }
+      }
+    },
+    "Vale per le categorie e le domande incluse. Le tue categorie restano come le hai scritte. Giocatori, gruppi e categorie restano solo su questo iPhone.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applies to the included categories and questions. Your own categories stay as you wrote them. Players, groups and categories stay only on this iPhone."
+          }
+        }
+      }
+    },
+    "Vota": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vote"
+          }
+        }
+      }
+    },
+    "era l'intruso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "was the impostor"
+          }
+        }
+      }
+    },
+    "erano gli intrusi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "were the impostors"
+          }
+        }
+      }
+    },
+    "giocatore": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "player"
+          }
+        }
+      }
+    },
+    "giocatori": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "players"
+          }
+        }
+      }
+    },
+    "inizia, estratto a caso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "starts, drawn at random"
+          }
+        }
+      }
+    },
+    "intrusi da scoprire": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "impostors to catch"
+          }
+        }
+      }
+    },
+    "intruso da scoprire": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "impostor to catch"
+          }
+        }
+      }
+    },
+    "è un intruso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is an impostor"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,207 @@
+{
+  "id": "parties",
+  "title": "Feste",
+  "symbol": "party.popper",
+  "words": [
+    {
+      "word": "compleanno",
+      "hint": "anni"
+    },
+    {
+      "word": "candelina",
+      "hint": "torta"
+    },
+    {
+      "word": "palloncino",
+      "hint": "elio"
+    },
+    {
+      "word": "coriandoli",
+      "hint": "pavimento"
+    },
+    {
+      "word": "maschera",
+      "hint": "Venezia"
+    },
+    {
+      "word": "regalo",
+      "hint": "fiocco"
+    },
+    {
+      "word": "festone",
+      "hint": "soffitto"
+    },
+    {
+      "word": "invito",
+      "hint": "busta"
+    },
+    {
+      "word": "capodanno",
+      "hint": "mezzanotte"
+    },
+    {
+      "word": "halloween",
+      "hint": "zucca"
+    },
+    {
+      "word": "befana",
+      "hint": "camino"
+    },
+    {
+      "word": "matrimonio",
+      "hint": "confetti"
+    },
+    {
+      "word": "bomboniera",
+      "hint": "ricordo"
+    },
+    {
+      "word": "anniversario",
+      "hint": "data"
+    },
+    {
+      "word": "pentolaccia",
+      "hint": "bastone"
+    },
+    {
+      "word": "stelle filanti",
+      "hint": "trombetta"
+    },
+    {
+      "word": "trombetta",
+      "hint": "fischio"
+    },
+    {
+      "word": "cappellino",
+      "hint": "elastico"
+    },
+    {
+      "word": "festeggiato",
+      "hint": "candeline"
+    },
+    {
+      "word": "auguri",
+      "hint": "telefonata"
+    },
+    {
+      "word": "festa a sorpresa",
+      "hint": "luci spente"
+    },
+    {
+      "word": "fuochi d'artificio",
+      "hint": "cielo"
+    },
+    {
+      "word": "pista da ballo",
+      "hint": "luci"
+    },
+    {
+      "word": "rinfresco",
+      "hint": "tartine"
+    },
+    {
+      "word": "carta da regalo",
+      "hint": "scotch"
+    },
+    {
+      "word": "ferragosto",
+      "hint": "caldo"
+    },
+    {
+      "word": "sagra",
+      "hint": "paese"
+    },
+    {
+      "word": "festa della mamma",
+      "hint": "fiori"
+    },
+    {
+      "word": "festa del papà",
+      "hint": "cravatta"
+    },
+    {
+      "word": "festa della donna",
+      "hint": "mimosa"
+    },
+    {
+      "word": "pesce d'aprile",
+      "hint": "scherzo"
+    },
+    {
+      "word": "cenone",
+      "hint": "tavolata"
+    },
+    {
+      "word": "carnevale",
+      "hint": "sfilata"
+    },
+    {
+      "word": "travestimento",
+      "hint": "parrucca"
+    },
+    {
+      "word": "ghirlanda",
+      "hint": "porta"
+    },
+    {
+      "word": "conto alla rovescia",
+      "hint": "secondi"
+    },
+    {
+      "word": "invitato",
+      "hint": "lista"
+    },
+    {
+      "word": "dolcetto o scherzetto",
+      "hint": "campanello"
+    },
+    {
+      "word": "lanterna",
+      "hint": "cortile"
+    },
+    {
+      "word": "veglione",
+      "hint": "ballo"
+    },
+    {
+      "word": "segnaposto",
+      "hint": "nome"
+    },
+    {
+      "word": "festa a tema",
+      "hint": "pirati"
+    },
+    {
+      "word": "bigliettino",
+      "hint": "dedica"
+    },
+    {
+      "word": "lucine",
+      "hint": "finestra"
+    },
+    {
+      "word": "caccia alle uova",
+      "hint": "cespuglio"
+    },
+    {
+      "word": "grigliata",
+      "hint": "carbonella"
+    },
+    {
+      "word": "discorso",
+      "hint": "bicchiere"
+    },
+    {
+      "word": "foto di gruppo",
+      "hint": "sorriso"
+    },
+    {
+      "word": "gavettoni",
+      "hint": "secchi"
+    },
+    {
+      "word": "festa in pigiama",
+      "hint": "sacco a pelo"
+    }
+  ]
+}

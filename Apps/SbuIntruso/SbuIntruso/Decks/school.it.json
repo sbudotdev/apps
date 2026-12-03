@@ -1,0 +1,207 @@
+{
+  "id": "school",
+  "title": "Scuola",
+  "symbol": "graduationcap",
+  "words": [
+    {
+      "word": "zaino",
+      "hint": "spalle"
+    },
+    {
+      "word": "astuccio",
+      "hint": "cerniera"
+    },
+    {
+      "word": "matita",
+      "hint": "punta"
+    },
+    {
+      "word": "gomma",
+      "hint": "errore"
+    },
+    {
+      "word": "quaderno",
+      "hint": "righe"
+    },
+    {
+      "word": "diario",
+      "hint": "compiti"
+    },
+    {
+      "word": "righello",
+      "hint": "centimetri"
+    },
+    {
+      "word": "compasso",
+      "hint": "cerchio"
+    },
+    {
+      "word": "temperamatite",
+      "hint": "trucioli"
+    },
+    {
+      "word": "colla",
+      "hint": "carta"
+    },
+    {
+      "word": "pennarello",
+      "hint": "tappo"
+    },
+    {
+      "word": "pastelli",
+      "hint": "disegno"
+    },
+    {
+      "word": "evidenziatore",
+      "hint": "sottolineare"
+    },
+    {
+      "word": "lavagna",
+      "hint": "spugna"
+    },
+    {
+      "word": "gessetto",
+      "hint": "polvere"
+    },
+    {
+      "word": "banco",
+      "hint": "compagno"
+    },
+    {
+      "word": "cattedra",
+      "hint": "scrivania"
+    },
+    {
+      "word": "maestra",
+      "hint": "grembiule"
+    },
+    {
+      "word": "bidello",
+      "hint": "corridoio"
+    },
+    {
+      "word": "preside",
+      "hint": "ufficio"
+    },
+    {
+      "word": "interrogazione",
+      "hint": "domande"
+    },
+    {
+      "word": "compito in classe",
+      "hint": "silenzio"
+    },
+    {
+      "word": "voto",
+      "hint": "dieci"
+    },
+    {
+      "word": "pagella",
+      "hint": "giugno"
+    },
+    {
+      "word": "ricreazione",
+      "hint": "cortile"
+    },
+    {
+      "word": "merenda",
+      "hint": "panino"
+    },
+    {
+      "word": "campanella",
+      "hint": "uscita"
+    },
+    {
+      "word": "mensa",
+      "hint": "vassoio"
+    },
+    {
+      "word": "gita scolastica",
+      "hint": "pullman"
+    },
+    {
+      "word": "matematica",
+      "hint": "conti"
+    },
+    {
+      "word": "storia",
+      "hint": "romani"
+    },
+    {
+      "word": "geografia",
+      "hint": "capitali"
+    },
+    {
+      "word": "scienze",
+      "hint": "esperimento"
+    },
+    {
+      "word": "inglese",
+      "hint": "Londra"
+    },
+    {
+      "word": "arte",
+      "hint": "colori"
+    },
+    {
+      "word": "educazione fisica",
+      "hint": "tuta"
+    },
+    {
+      "word": "tabelline",
+      "hint": "cantilena"
+    },
+    {
+      "word": "divisione",
+      "hint": "resto"
+    },
+    {
+      "word": "dettato",
+      "hint": "errori"
+    },
+    {
+      "word": "tema",
+      "hint": "titolo"
+    },
+    {
+      "word": "riassunto",
+      "hint": "breve"
+    },
+    {
+      "word": "poesia",
+      "hint": "rima"
+    },
+    {
+      "word": "grammatica",
+      "hint": "verbi"
+    },
+    {
+      "word": "alfabeto",
+      "hint": "prima elementare"
+    },
+    {
+      "word": "mappamondo",
+      "hint": "girare"
+    },
+    {
+      "word": "dizionario",
+      "hint": "significato"
+    },
+    {
+      "word": "appello",
+      "hint": "presente"
+    },
+    {
+      "word": "registro",
+      "hint": "firma"
+    },
+    {
+      "word": "esame",
+      "hint": "ansia"
+    },
+    {
+      "word": "laboratorio",
+      "hint": "camice"
+    }
+  ]
+}

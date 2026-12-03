@@ -1,0 +1,207 @@
+{
+  "id": "home-cooking",
+  "title": "Home cooking",
+  "symbol": "frying.pan",
+  "words": [
+    {
+      "word": "meatloaf",
+      "hint": "leftovers"
+    },
+    {
+      "word": "mac and cheese",
+      "hint": "casserole dish"
+    },
+    {
+      "word": "shepherd's pie",
+      "hint": "lamb"
+    },
+    {
+      "word": "pancake",
+      "hint": "syrup"
+    },
+    {
+      "word": "waffle",
+      "hint": "brunch"
+    },
+    {
+      "word": "french toast",
+      "hint": "cinnamon"
+    },
+    {
+      "word": "scrambled eggs",
+      "hint": "spatula"
+    },
+    {
+      "word": "grilled cheese",
+      "hint": "skillet"
+    },
+    {
+      "word": "peanut butter sandwich",
+      "hint": "lunchbox"
+    },
+    {
+      "word": "chicken noodle soup",
+      "hint": "sick day"
+    },
+    {
+      "word": "chili",
+      "hint": "cook-off"
+    },
+    {
+      "word": "cornbread",
+      "hint": "cast iron"
+    },
+    {
+      "word": "fish and chips",
+      "hint": "vinegar"
+    },
+    {
+      "word": "bangers and mash",
+      "hint": "pub"
+    },
+    {
+      "word": "sunday roast",
+      "hint": "grandma"
+    },
+    {
+      "word": "yorkshire pudding",
+      "hint": "roast beef"
+    },
+    {
+      "word": "toad in the hole",
+      "hint": "batter"
+    },
+    {
+      "word": "beans on toast",
+      "hint": "tin"
+    },
+    {
+      "word": "full english",
+      "hint": "greasy spoon"
+    },
+    {
+      "word": "sloppy joe",
+      "hint": "bun"
+    },
+    {
+      "word": "hot dog",
+      "hint": "ballpark"
+    },
+    {
+      "word": "hamburger",
+      "hint": "grill"
+    },
+    {
+      "word": "meatballs",
+      "hint": "spaghetti"
+    },
+    {
+      "word": "pot roast",
+      "hint": "slow cooker"
+    },
+    {
+      "word": "fried chicken",
+      "hint": "bucket"
+    },
+    {
+      "word": "chicken nuggets",
+      "hint": "kids menu"
+    },
+    {
+      "word": "mashed potatoes",
+      "hint": "gravy"
+    },
+    {
+      "word": "baked potato",
+      "hint": "sour cream"
+    },
+    {
+      "word": "corn dog",
+      "hint": "state fair"
+    },
+    {
+      "word": "pot pie",
+      "hint": "freezer"
+    },
+    {
+      "word": "apple pie",
+      "hint": "lattice"
+    },
+    {
+      "word": "crumble",
+      "hint": "custard"
+    },
+    {
+      "word": "trifle",
+      "hint": "layers"
+    },
+    {
+      "word": "brownie",
+      "hint": "baking tray"
+    },
+    {
+      "word": "s'more",
+      "hint": "campfire"
+    },
+    {
+      "word": "banana bread",
+      "hint": "loaf tin"
+    },
+    {
+      "word": "muffin",
+      "hint": "blueberry"
+    },
+    {
+      "word": "scone",
+      "hint": "clotted cream"
+    },
+    {
+      "word": "taco",
+      "hint": "tuesday"
+    },
+    {
+      "word": "burrito",
+      "hint": "foil"
+    },
+    {
+      "word": "nachos",
+      "hint": "game night"
+    },
+    {
+      "word": "lasagna",
+      "hint": "oven dish"
+    },
+    {
+      "word": "stew",
+      "hint": "dumplings"
+    },
+    {
+      "word": "omelet",
+      "hint": "flip"
+    },
+    {
+      "word": "porridge",
+      "hint": "three bears"
+    },
+    {
+      "word": "pigs in a blanket",
+      "hint": "christmas"
+    },
+    {
+      "word": "tomato soup",
+      "hint": "can"
+    },
+    {
+      "word": "coleslaw",
+      "hint": "barbecue"
+    },
+    {
+      "word": "potato salad",
+      "hint": "picnic"
+    },
+    {
+      "word": "deviled eggs",
+      "hint": "paprika"
+    }
+  ]
+}

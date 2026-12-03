@@ -1,0 +1,207 @@
+{
+  "id": "body",
+  "title": "Corpo",
+  "symbol": "figure.stand",
+  "words": [
+    {
+      "word": "testa",
+      "hint": "cuscino"
+    },
+    {
+      "word": "capelli",
+      "hint": "pettine"
+    },
+    {
+      "word": "occhio",
+      "hint": "lacrima"
+    },
+    {
+      "word": "naso",
+      "hint": "starnuto"
+    },
+    {
+      "word": "bocca",
+      "hint": "parlare"
+    },
+    {
+      "word": "orecchio",
+      "hint": "suono"
+    },
+    {
+      "word": "dente",
+      "hint": "spazzolino"
+    },
+    {
+      "word": "lingua",
+      "hint": "sapore"
+    },
+    {
+      "word": "labbra",
+      "hint": "rossetto"
+    },
+    {
+      "word": "guancia",
+      "hint": "rossore"
+    },
+    {
+      "word": "mento",
+      "hint": "pizzetto"
+    },
+    {
+      "word": "collo",
+      "hint": "giraffa"
+    },
+    {
+      "word": "spalla",
+      "hint": "zaino"
+    },
+    {
+      "word": "braccio",
+      "hint": "manica"
+    },
+    {
+      "word": "gomito",
+      "hint": "tavolo"
+    },
+    {
+      "word": "mano",
+      "hint": "guanto"
+    },
+    {
+      "word": "dito",
+      "hint": "anello"
+    },
+    {
+      "word": "unghia",
+      "hint": "smalto"
+    },
+    {
+      "word": "pollice",
+      "hint": "autostop"
+    },
+    {
+      "word": "mignolo",
+      "hint": "promessa"
+    },
+    {
+      "word": "polso",
+      "hint": "orologio"
+    },
+    {
+      "word": "pancia",
+      "hint": "fame"
+    },
+    {
+      "word": "ombelico",
+      "hint": "buchino"
+    },
+    {
+      "word": "schiena",
+      "hint": "massaggio"
+    },
+    {
+      "word": "petto",
+      "hint": "medaglia"
+    },
+    {
+      "word": "gamba",
+      "hint": "pantaloni"
+    },
+    {
+      "word": "ginocchio",
+      "hint": "caduta"
+    },
+    {
+      "word": "piede",
+      "hint": "scarpa"
+    },
+    {
+      "word": "tallone",
+      "hint": "vesciche"
+    },
+    {
+      "word": "caviglia",
+      "hint": "calzino"
+    },
+    {
+      "word": "cuore",
+      "hint": "battito"
+    },
+    {
+      "word": "polmone",
+      "hint": "aria"
+    },
+    {
+      "word": "stomaco",
+      "hint": "pranzo"
+    },
+    {
+      "word": "cervello",
+      "hint": "pensiero"
+    },
+    {
+      "word": "fronte",
+      "hint": "rughe"
+    },
+    {
+      "word": "sopracciglio",
+      "hint": "pinzetta"
+    },
+    {
+      "word": "ciglia",
+      "hint": "mascara"
+    },
+    {
+      "word": "pelle",
+      "hint": "crema"
+    },
+    {
+      "word": "scheletro",
+      "hint": "halloween"
+    },
+    {
+      "word": "sangue",
+      "hint": "cerotto"
+    },
+    {
+      "word": "fianco",
+      "hint": "cintura"
+    },
+    {
+      "word": "sedere",
+      "hint": "sedia"
+    },
+    {
+      "word": "nuca",
+      "hint": "coda di cavallo"
+    },
+    {
+      "word": "narice",
+      "hint": "respiro"
+    },
+    {
+      "word": "pugno",
+      "hint": "sasso"
+    },
+    {
+      "word": "gengiva",
+      "hint": "dentista"
+    },
+    {
+      "word": "ascella",
+      "hint": "deodorante"
+    },
+    {
+      "word": "barba",
+      "hint": "rasoio"
+    },
+    {
+      "word": "polpaccio",
+      "hint": "corsa"
+    },
+    {
+      "word": "gola",
+      "hint": "sciroppo"
+    }
+  ]
+}

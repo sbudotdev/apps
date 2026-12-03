@@ -1,0 +1,207 @@
+{
+  "id": "clothes",
+  "title": "Clothes",
+  "symbol": "tshirt",
+  "words": [
+    {
+      "word": "sock",
+      "hint": "pair"
+    },
+    {
+      "word": "sneaker",
+      "hint": "running"
+    },
+    {
+      "word": "boot",
+      "hint": "mud"
+    },
+    {
+      "word": "sandal",
+      "hint": "toes"
+    },
+    {
+      "word": "slipper",
+      "hint": "bedroom"
+    },
+    {
+      "word": "hat",
+      "hint": "sun"
+    },
+    {
+      "word": "cap",
+      "hint": "baseball"
+    },
+    {
+      "word": "scarf",
+      "hint": "neck"
+    },
+    {
+      "word": "glove",
+      "hint": "cold"
+    },
+    {
+      "word": "mitten",
+      "hint": "snowball"
+    },
+    {
+      "word": "coat",
+      "hint": "hanger"
+    },
+    {
+      "word": "jacket",
+      "hint": "fall"
+    },
+    {
+      "word": "sweater",
+      "hint": "itchy"
+    },
+    {
+      "word": "hoodie",
+      "hint": "comfy"
+    },
+    {
+      "word": "jeans",
+      "hint": "blue"
+    },
+    {
+      "word": "shorts",
+      "hint": "knees"
+    },
+    {
+      "word": "skirt",
+      "hint": "twirl"
+    },
+    {
+      "word": "dress",
+      "hint": "wedding"
+    },
+    {
+      "word": "pajamas",
+      "hint": "bedtime"
+    },
+    {
+      "word": "belt",
+      "hint": "waist"
+    },
+    {
+      "word": "tie",
+      "hint": "office"
+    },
+    {
+      "word": "bow tie",
+      "hint": "fancy"
+    },
+    {
+      "word": "vest",
+      "hint": "layer"
+    },
+    {
+      "word": "raincoat",
+      "hint": "yellow"
+    },
+    {
+      "word": "leggings",
+      "hint": "yoga"
+    },
+    {
+      "word": "tights",
+      "hint": "ballet"
+    },
+    {
+      "word": "overalls",
+      "hint": "farmer"
+    },
+    {
+      "word": "beanie",
+      "hint": "winter"
+    },
+    {
+      "word": "watch",
+      "hint": "time"
+    },
+    {
+      "word": "necklace",
+      "hint": "jewelry box"
+    },
+    {
+      "word": "bracelet",
+      "hint": "charm"
+    },
+    {
+      "word": "ring",
+      "hint": "finger"
+    },
+    {
+      "word": "earring",
+      "hint": "pierced"
+    },
+    {
+      "word": "handbag",
+      "hint": "shoulder"
+    },
+    {
+      "word": "pocket",
+      "hint": "hands"
+    },
+    {
+      "word": "button",
+      "hint": "hole"
+    },
+    {
+      "word": "zipper",
+      "hint": "stuck"
+    },
+    {
+      "word": "collar",
+      "hint": "dog"
+    },
+    {
+      "word": "sleeve",
+      "hint": "arm"
+    },
+    {
+      "word": "shoelace",
+      "hint": "knot"
+    },
+    {
+      "word": "high heels",
+      "hint": "tall"
+    },
+    {
+      "word": "cardigan",
+      "hint": "grandma"
+    },
+    {
+      "word": "tracksuit",
+      "hint": "jogging"
+    },
+    {
+      "word": "suit",
+      "hint": "interview"
+    },
+    {
+      "word": "underwear",
+      "hint": "laundry"
+    },
+    {
+      "word": "bathrobe",
+      "hint": "spa"
+    },
+    {
+      "word": "nightgown",
+      "hint": "pillow"
+    },
+    {
+      "word": "poncho",
+      "hint": "Mexico"
+    },
+    {
+      "word": "t-shirt",
+      "hint": "cotton"
+    },
+    {
+      "word": "earmuffs",
+      "hint": "snow"
+    }
+  ]
+}

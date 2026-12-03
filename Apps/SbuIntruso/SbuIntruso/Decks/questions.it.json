@@ -1,0 +1,502 @@
+[
+  {
+    "id": "q001",
+    "crew": "Quante ore dormi di notte?",
+    "impostor": "Quante ore passi al telefono in un giorno?"
+  },
+  {
+    "id": "q002",
+    "crew": "In che città vorresti vivere?",
+    "impostor": "In che città sei stato l'ultima volta in vacanza?"
+  },
+  {
+    "id": "q003",
+    "crew": "Quanti fratelli e sorelle vorresti avere?",
+    "impostor": "Quanti animali hai avuto in vita tua?"
+  },
+  {
+    "id": "q004",
+    "crew": "Qual è il tuo colore preferito?",
+    "impostor": "Di che colore è il tuo spazzolino?"
+  },
+  {
+    "id": "q005",
+    "crew": "A che età hai imparato ad andare in bici?",
+    "impostor": "A che età vorresti andare in pensione?"
+  },
+  {
+    "id": "q006",
+    "crew": "Quanti anni avevi quando hai perso il primo dente?",
+    "impostor": "Quanti anni avevi la prima volta che hai visto il mare?"
+  },
+  {
+    "id": "q007",
+    "crew": "Qual è il tuo animale preferito?",
+    "impostor": "Che animale avresti paura di toccare?"
+  },
+  {
+    "id": "q008",
+    "crew": "Che cosa mangi di solito a colazione?",
+    "impostor": "Che cosa mangeresti per la merenda perfetta?"
+  },
+  {
+    "id": "q009",
+    "crew": "Quante volte al giorno ti lavi i denti?",
+    "impostor": "Quante volte a settimana mangi la pasta?"
+  },
+  {
+    "id": "q010",
+    "crew": "Qual è il tuo giorno preferito della settimana?",
+    "impostor": "In che giorno della settimana sei più stanco?"
+  },
+  {
+    "id": "q011",
+    "crew": "In che stagione compi gli anni?",
+    "impostor": "Qual è la stagione che ti piace di meno?"
+  },
+  {
+    "id": "q012",
+    "crew": "Qual è il tuo gusto di gelato preferito?",
+    "impostor": "Che gusto di gelato non hai mai assaggiato?"
+  },
+  {
+    "id": "q013",
+    "crew": "Che sport ti piacerebbe provare?",
+    "impostor": "Che sport guardi più volentieri in tv?"
+  },
+  {
+    "id": "q014",
+    "crew": "In che stanza di casa passi più tempo?",
+    "impostor": "In che stanza di casa fa più freddo?"
+  },
+  {
+    "id": "q015",
+    "crew": "Che lavoro vorresti fare da grande?",
+    "impostor": "Che lavoro non faresti mai?"
+  },
+  {
+    "id": "q016",
+    "crew": "Quanti cuscini hai sul letto?",
+    "impostor": "Quante paia di scarpe hai?"
+  },
+  {
+    "id": "q017",
+    "crew": "Quale superpotere vorresti avere?",
+    "impostor": "Quale superpotere ti sembra più inutile?"
+  },
+  {
+    "id": "q018",
+    "crew": "Che animale vorresti tenere in casa?",
+    "impostor": "Che animale sai imitare meglio?"
+  },
+  {
+    "id": "q019",
+    "crew": "Quanti minuti ci metti a vestirti la mattina?",
+    "impostor": "Quanti minuti ci metti ad arrivare a scuola o al lavoro?"
+  },
+  {
+    "id": "q020",
+    "crew": "Che frutto mangi più spesso?",
+    "impostor": "Che frutto porteresti su un'isola deserta?"
+  },
+  {
+    "id": "q021",
+    "crew": "Qual è il tuo piatto preferito?",
+    "impostor": "Che piatto sapresti cucinare da solo?"
+  },
+  {
+    "id": "q022",
+    "crew": "Di che colore vorresti dipingere la tua camera?",
+    "impostor": "Di che colore è la tua giacca invernale?"
+  },
+  {
+    "id": "q023",
+    "crew": "Quante ore al giorno guardi la tv?",
+    "impostor": "Quante ore passi all'aperto in un giorno?"
+  },
+  {
+    "id": "q024",
+    "crew": "Che strumento musicale vorresti suonare?",
+    "impostor": "Che strumento musicale ti dà più fastidio?"
+  },
+  {
+    "id": "q025",
+    "crew": "In che paese del mondo vorresti andare?",
+    "impostor": "In che paese del mondo pensi che si mangi meglio?"
+  },
+  {
+    "id": "q026",
+    "crew": "Qual è il tuo numero preferito?",
+    "impostor": "Che numero vorresti sulla maglia da calciatore?"
+  },
+  {
+    "id": "q027",
+    "crew": "Che cosa porteresti su un'isola deserta?",
+    "impostor": "Che cosa non dimentichi mai quando esci di casa?"
+  },
+  {
+    "id": "q028",
+    "crew": "A che ora ti svegli la domenica?",
+    "impostor": "A che ora fai colazione il sabato?"
+  },
+  {
+    "id": "q029",
+    "crew": "A che ora vai a dormire di solito?",
+    "impostor": "A che ora ceni d'estate?"
+  },
+  {
+    "id": "q030",
+    "crew": "Qual è il tuo cartone animato preferito?",
+    "impostor": "Quale cartone animato guardavi da piccolo?"
+  },
+  {
+    "id": "q031",
+    "crew": "Come chiameresti un cane?",
+    "impostor": "Come chiameresti una barca?"
+  },
+  {
+    "id": "q032",
+    "crew": "Che soprannome ti davano da piccolo?",
+    "impostor": "Che soprannome daresti a un pirata?"
+  },
+  {
+    "id": "q033",
+    "crew": "Quanti amici inviteresti al tuo compleanno?",
+    "impostor": "Quanti cugini hai?"
+  },
+  {
+    "id": "q034",
+    "crew": "Qual è il tuo dolce preferito?",
+    "impostor": "Che dolce porteresti a una festa?"
+  },
+  {
+    "id": "q035",
+    "crew": "Che cosa ti piace fare la domenica pomeriggio?",
+    "impostor": "Che cosa fai quando piove?"
+  },
+  {
+    "id": "q036",
+    "crew": "Che verdura non ti piace?",
+    "impostor": "Che verdura metteresti sulla pizza?"
+  },
+  {
+    "id": "q037",
+    "crew": "Quanti piani avrebbe la casa dei tuoi sogni?",
+    "impostor": "Quanti piani di scale fai ogni giorno?"
+  },
+  {
+    "id": "q038",
+    "crew": "In che città è nato tuo nonno?",
+    "impostor": "In che città vorresti vedere una partita?"
+  },
+  {
+    "id": "q039",
+    "crew": "Qual è la materia scolastica più bella?",
+    "impostor": "Quale materia scolastica toglieresti?"
+  },
+  {
+    "id": "q040",
+    "crew": "Che cosa hai mangiato ieri sera?",
+    "impostor": "Che cosa ordineresti al ristorante stasera?"
+  },
+  {
+    "id": "q041",
+    "crew": "Quanti tuffi fai in una giornata al mare?",
+    "impostor": "Quanti gelati mangi in una settimana d'estate?"
+  },
+  {
+    "id": "q042",
+    "crew": "Quale animale vorresti essere per un giorno?",
+    "impostor": "Quale animale vedi più spesso dalla finestra?"
+  },
+  {
+    "id": "q043",
+    "crew": "Qual è la cosa più bella della tua camera?",
+    "impostor": "Che cosa c'è sotto il tuo letto?"
+  },
+  {
+    "id": "q044",
+    "crew": "Dove vorresti fare la prossima vacanza?",
+    "impostor": "Dove sei andato in gita l'ultima volta?"
+  },
+  {
+    "id": "q045",
+    "crew": "Che cosa prendi sempre al bar?",
+    "impostor": "Che cosa mangi al cinema?"
+  },
+  {
+    "id": "q046",
+    "crew": "Quanti minuti cammini per arrivare al negozio più vicino?",
+    "impostor": "Quanti minuti dura la tua doccia?"
+  },
+  {
+    "id": "q047",
+    "crew": "Che cosa ti fa ridere sempre?",
+    "impostor": "Che cosa ti fa arrabbiare subito?"
+  },
+  {
+    "id": "q048",
+    "crew": "Qual è il primo regalo che ricordi?",
+    "impostor": "Che regalo vorresti ricevere quest'anno?"
+  },
+  {
+    "id": "q049",
+    "crew": "A che gioco giocavi in cortile da piccolo?",
+    "impostor": "A che gioco faresti giocare questo gruppo?"
+  },
+  {
+    "id": "q050",
+    "crew": "Di che colore sono i tuoi calzini oggi?",
+    "impostor": "Di che colore sarebbe la macchina dei tuoi sogni?"
+  },
+  {
+    "id": "q051",
+    "crew": "Qual è il tuo fiore preferito?",
+    "impostor": "Che fiore regaleresti a una nonna?"
+  },
+  {
+    "id": "q052",
+    "crew": "In che mese è il tuo compleanno?",
+    "impostor": "In che mese andresti in montagna?"
+  },
+  {
+    "id": "q053",
+    "crew": "Quanti anni avevi quando hai imparato a nuotare?",
+    "impostor": "Quanti anni avevi la prima volta che sei andato al cinema?"
+  },
+  {
+    "id": "q054",
+    "crew": "Che lingua vorresti saper parlare?",
+    "impostor": "Che lingua ti sembra più difficile?"
+  },
+  {
+    "id": "q055",
+    "crew": "Quante volte sei andato al mare quest'anno?",
+    "impostor": "Quante pizze mangi in un mese?"
+  },
+  {
+    "id": "q056",
+    "crew": "Che cosa hai in tasca adesso?",
+    "impostor": "Che cosa metti sempre nello zaino?"
+  },
+  {
+    "id": "q057",
+    "crew": "Qual è il tuo personaggio delle fiabe preferito?",
+    "impostor": "Quale personaggio delle fiabe ti faceva paura?"
+  },
+  {
+    "id": "q058",
+    "crew": "Che oggetto di casa usi più spesso?",
+    "impostor": "Che oggetto di casa rompi più spesso?"
+  },
+  {
+    "id": "q059",
+    "crew": "Quale cibo non mangeresti mai?",
+    "impostor": "Quale cibo mangeresti ogni giorno?"
+  },
+  {
+    "id": "q060",
+    "crew": "Che cosa vedi dalla finestra della tua camera?",
+    "impostor": "Che cosa vedi dal finestrino durante un viaggio?"
+  },
+  {
+    "id": "q061",
+    "crew": "Quante sedie ci sono nella tua cucina?",
+    "impostor": "Quante finestre ha la tua camera?"
+  },
+  {
+    "id": "q062",
+    "crew": "Dove vai per prima cosa in una città nuova?",
+    "impostor": "Dove andresti con un'ora libera?"
+  },
+  {
+    "id": "q063",
+    "crew": "Che animale ti piacerebbe vedere dal vivo?",
+    "impostor": "Che animale disegneresti per primo?"
+  },
+  {
+    "id": "q064",
+    "crew": "Che colore non metteresti mai addosso?",
+    "impostor": "Di che colore sono le pareti della tua camera?"
+  },
+  {
+    "id": "q065",
+    "crew": "Che cosa prepareresti per un picnic?",
+    "impostor": "Che cosa sai cucinare meglio?"
+  },
+  {
+    "id": "q066",
+    "crew": "Quanti minuti ci metti a mangiare la cena?",
+    "impostor": "Quanti minuti riesci a stare senza parlare?"
+  },
+  {
+    "id": "q067",
+    "crew": "Chi è il più simpatico della tua famiglia?",
+    "impostor": "Chi cucina meglio nella tua famiglia?"
+  },
+  {
+    "id": "q068",
+    "crew": "Chi chiameresti se ti perdessi in una città?",
+    "impostor": "Chi si sveglia per primo a casa tua?"
+  },
+  {
+    "id": "q069",
+    "crew": "Quale pianeta vorresti visitare?",
+    "impostor": "Quale pianeta ti sembra il più freddo?"
+  },
+  {
+    "id": "q070",
+    "crew": "Che mezzo di trasporto preferisci?",
+    "impostor": "Con che mezzo sei arrivato qui oggi?"
+  },
+  {
+    "id": "q071",
+    "crew": "Quante volte hai preso l'aereo?",
+    "impostor": "Quante cadute dalla bici ricordi?"
+  },
+  {
+    "id": "q072",
+    "crew": "Che cosa collezioni o hai collezionato?",
+    "impostor": "Che cosa tieni nel cassetto del comodino?"
+  },
+  {
+    "id": "q073",
+    "crew": "Qual è il gioco da tavolo che preferisci?",
+    "impostor": "Quale gioco da tavolo ti fa litigare di più?"
+  },
+  {
+    "id": "q074",
+    "crew": "Dove ti piace leggere?",
+    "impostor": "Dove ti metti per fare un pisolino?"
+  },
+  {
+    "id": "q075",
+    "crew": "Quanti anni vorresti avere per un giorno?",
+    "impostor": "Quanti anni aveva il tuo insegnante preferito?"
+  },
+  {
+    "id": "q076",
+    "crew": "Che cosa fai appena torni a casa?",
+    "impostor": "Che cosa fai prima di andare a dormire?"
+  },
+  {
+    "id": "q077",
+    "crew": "Che pizza ordini sempre?",
+    "impostor": "Che pizza non hai mai provato?"
+  },
+  {
+    "id": "q078",
+    "crew": "Qual è il tuo numero di scarpe?",
+    "impostor": "Quanti gradi faceva nel giorno più caldo che ricordi?"
+  },
+  {
+    "id": "q079",
+    "crew": "Quante ricette sai preparare?",
+    "impostor": "Quante canzoni sai a memoria?"
+  },
+  {
+    "id": "q080",
+    "crew": "Che cosa porti sempre in gita?",
+    "impostor": "Che cosa metti nella borsa per il mare?"
+  },
+  {
+    "id": "q081",
+    "crew": "Che cosa disegneresti su una maglietta?",
+    "impostor": "Che cosa disegni quando ti annoi?"
+  },
+  {
+    "id": "q082",
+    "crew": "Qual è il posto più bello dove hai dormito?",
+    "impostor": "Dove dormiresti per una notte avventurosa?"
+  },
+  {
+    "id": "q083",
+    "crew": "Quanti libri hai letto quest'anno?",
+    "impostor": "Quanti film hai visto al cinema quest'anno?"
+  },
+  {
+    "id": "q084",
+    "crew": "Che cosa faresti se fossi invisibile per un giorno?",
+    "impostor": "Che cosa faresti se fossi il preside per un giorno?"
+  },
+  {
+    "id": "q085",
+    "crew": "Che parola dici più spesso?",
+    "impostor": "Che parola ti fa ridere?"
+  },
+  {
+    "id": "q086",
+    "crew": "Qual è la tua canzone dell'estate?",
+    "impostor": "Quale canzone canti sotto la doccia?"
+  },
+  {
+    "id": "q087",
+    "crew": "Che cosa ti fa paura?",
+    "impostor": "Che cosa ti dà fastidio?"
+  },
+  {
+    "id": "q088",
+    "crew": "Quanti messaggi mandi in un giorno?",
+    "impostor": "Quanti gradini ci sono a casa tua?"
+  },
+  {
+    "id": "q089",
+    "crew": "Dove passi le vacanze d'inverno?",
+    "impostor": "Dove ti piacerebbe festeggiare il compleanno?"
+  },
+  {
+    "id": "q090",
+    "crew": "Che cosa vorresti trovare sotto il cuscino?",
+    "impostor": "Che cosa tieni sulla scrivania?"
+  },
+  {
+    "id": "q091",
+    "crew": "Che ingrediente metteresti dappertutto?",
+    "impostor": "Che ingrediente toglieresti dal mondo?"
+  },
+  {
+    "id": "q092",
+    "crew": "Quale personaggio di un libro vorresti essere?",
+    "impostor": "Quale personaggio di un film ti somiglia?"
+  },
+  {
+    "id": "q093",
+    "crew": "Quante persone vivono a casa tua?",
+    "impostor": "Quanti posti ha il tavolo della tua cucina?"
+  },
+  {
+    "id": "q094",
+    "crew": "Che cosa sai fare che gli altri non sanno?",
+    "impostor": "Che cosa vorresti imparare quest'anno?"
+  },
+  {
+    "id": "q095",
+    "crew": "Qual è il tuo gioco preferito di sempre?",
+    "impostor": "Qual è il primo gioco che hai imparato?"
+  },
+  {
+    "id": "q096",
+    "crew": "Che animale ti somiglia di più?",
+    "impostor": "Che animale faresti parlare se potessi?"
+  },
+  {
+    "id": "q097",
+    "crew": "Quale odore ti piace di più?",
+    "impostor": "Quale odore ti ricorda la casa dei nonni?"
+  },
+  {
+    "id": "q098",
+    "crew": "Quanti anni avevi la prima volta che hai dormito fuori casa?",
+    "impostor": "Quanti anni avevi quando hai imparato a leggere?"
+  },
+  {
+    "id": "q099",
+    "crew": "Quale città italiana ti piace di più?",
+    "impostor": "Quale città italiana hai visitato per ultima?"
+  },
+  {
+    "id": "q100",
+    "crew": "Che cosa ti fa venire sonno?",
+    "impostor": "Che cosa ti mette di buonumore?"
+  }
+]

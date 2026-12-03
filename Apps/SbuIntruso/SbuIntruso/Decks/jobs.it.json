@@ -1,0 +1,207 @@
+{
+  "id": "jobs",
+  "title": "Lavori",
+  "symbol": "briefcase",
+  "words": [
+    {
+      "word": "medico",
+      "hint": "visita"
+    },
+    {
+      "word": "infermiere",
+      "hint": "turno"
+    },
+    {
+      "word": "dentista",
+      "hint": "trapano"
+    },
+    {
+      "word": "veterinario",
+      "hint": "cuccioli"
+    },
+    {
+      "word": "cuoco",
+      "hint": "cappello"
+    },
+    {
+      "word": "cameriere",
+      "hint": "tavoli"
+    },
+    {
+      "word": "pompiere",
+      "hint": "incendio"
+    },
+    {
+      "word": "poliziotto",
+      "hint": "divisa"
+    },
+    {
+      "word": "vigile urbano",
+      "hint": "fischietto"
+    },
+    {
+      "word": "postino",
+      "hint": "lettere"
+    },
+    {
+      "word": "muratore",
+      "hint": "mattoni"
+    },
+    {
+      "word": "idraulico",
+      "hint": "tubi"
+    },
+    {
+      "word": "elettricista",
+      "hint": "cavi"
+    },
+    {
+      "word": "falegname",
+      "hint": "segatura"
+    },
+    {
+      "word": "meccanico",
+      "hint": "officina"
+    },
+    {
+      "word": "contadino",
+      "hint": "zappa"
+    },
+    {
+      "word": "fornaio",
+      "hint": "farina"
+    },
+    {
+      "word": "pescatore",
+      "hint": "barca"
+    },
+    {
+      "word": "giardiniere",
+      "hint": "cesoie"
+    },
+    {
+      "word": "parrucchiere",
+      "hint": "phon"
+    },
+    {
+      "word": "sarto",
+      "hint": "ago"
+    },
+    {
+      "word": "calzolaio",
+      "hint": "suole"
+    },
+    {
+      "word": "fioraio",
+      "hint": "mazzo"
+    },
+    {
+      "word": "architetto",
+      "hint": "progetto"
+    },
+    {
+      "word": "ingegnere",
+      "hint": "calcoli"
+    },
+    {
+      "word": "avvocato",
+      "hint": "tribunale"
+    },
+    {
+      "word": "giudice",
+      "hint": "martelletto"
+    },
+    {
+      "word": "farmacista",
+      "hint": "ricetta"
+    },
+    {
+      "word": "pilota",
+      "hint": "cabina"
+    },
+    {
+      "word": "astronauta",
+      "hint": "spazio"
+    },
+    {
+      "word": "scienziato",
+      "hint": "provetta"
+    },
+    {
+      "word": "giornalista",
+      "hint": "intervista"
+    },
+    {
+      "word": "fotografo",
+      "hint": "flash"
+    },
+    {
+      "word": "attore",
+      "hint": "palco"
+    },
+    {
+      "word": "pittore",
+      "hint": "pennello"
+    },
+    {
+      "word": "scrittore",
+      "hint": "romanzo"
+    },
+    {
+      "word": "autista",
+      "hint": "volante"
+    },
+    {
+      "word": "tassista",
+      "hint": "corsa"
+    },
+    {
+      "word": "camionista",
+      "hint": "autostrada"
+    },
+    {
+      "word": "benzinaio",
+      "hint": "pompa"
+    },
+    {
+      "word": "commesso",
+      "hint": "scaffali"
+    },
+    {
+      "word": "spazzino",
+      "hint": "ramazza"
+    },
+    {
+      "word": "operaio",
+      "hint": "tuta blu"
+    },
+    {
+      "word": "segretaria",
+      "hint": "agenda"
+    },
+    {
+      "word": "bibliotecario",
+      "hint": "libri"
+    },
+    {
+      "word": "gelataio",
+      "hint": "carretto"
+    },
+    {
+      "word": "pizzaiolo",
+      "hint": "forno a legna"
+    },
+    {
+      "word": "allevatore",
+      "hint": "recinto"
+    },
+    {
+      "word": "archeologo",
+      "hint": "scavi"
+    },
+    {
+      "word": "chirurgo",
+      "hint": "bisturi"
+    }
+  ]
+}

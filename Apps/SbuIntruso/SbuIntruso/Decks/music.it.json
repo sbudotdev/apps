@@ -1,0 +1,207 @@
+{
+  "id": "music",
+  "title": "Musica",
+  "symbol": "music.note",
+  "words": [
+    {
+      "word": "chitarra",
+      "hint": "falò"
+    },
+    {
+      "word": "pianoforte",
+      "hint": "tasti"
+    },
+    {
+      "word": "violino",
+      "hint": "archetto"
+    },
+    {
+      "word": "batteria",
+      "hint": "bacchette"
+    },
+    {
+      "word": "tamburo",
+      "hint": "marcia"
+    },
+    {
+      "word": "flauto",
+      "hint": "soffiare"
+    },
+    {
+      "word": "tromba",
+      "hint": "squillo"
+    },
+    {
+      "word": "sassofono",
+      "hint": "jazz"
+    },
+    {
+      "word": "arpa",
+      "hint": "dita"
+    },
+    {
+      "word": "fisarmonica",
+      "hint": "valzer"
+    },
+    {
+      "word": "microfono",
+      "hint": "palco"
+    },
+    {
+      "word": "concerto",
+      "hint": "biglietto"
+    },
+    {
+      "word": "orchestra",
+      "hint": "direttore"
+    },
+    {
+      "word": "coro",
+      "hint": "voci"
+    },
+    {
+      "word": "nota",
+      "hint": "pentagramma"
+    },
+    {
+      "word": "ritornello",
+      "hint": "ripetere"
+    },
+    {
+      "word": "ritmo",
+      "hint": "battere"
+    },
+    {
+      "word": "melodia",
+      "hint": "fischiettare"
+    },
+    {
+      "word": "canzone",
+      "hint": "radio"
+    },
+    {
+      "word": "cuffie",
+      "hint": "silenzio"
+    },
+    {
+      "word": "giradischi",
+      "hint": "puntina"
+    },
+    {
+      "word": "metronomo",
+      "hint": "tic tac"
+    },
+    {
+      "word": "triangolo",
+      "hint": "ding"
+    },
+    {
+      "word": "xilofono",
+      "hint": "martelletti"
+    },
+    {
+      "word": "maracas",
+      "hint": "scuotere"
+    },
+    {
+      "word": "nacchere",
+      "hint": "Spagna"
+    },
+    {
+      "word": "armonica",
+      "hint": "tasca"
+    },
+    {
+      "word": "clarinetto",
+      "hint": "legno"
+    },
+    {
+      "word": "trombone",
+      "hint": "gomito"
+    },
+    {
+      "word": "ukulele",
+      "hint": "Hawaii"
+    },
+    {
+      "word": "contrabbasso",
+      "hint": "enorme"
+    },
+    {
+      "word": "violoncello",
+      "hint": "seduto"
+    },
+    {
+      "word": "karaoke",
+      "hint": "serata"
+    },
+    {
+      "word": "applauso",
+      "hint": "mani"
+    },
+    {
+      "word": "spartito",
+      "hint": "leggio"
+    },
+    {
+      "word": "plettro",
+      "hint": "unghia"
+    },
+    {
+      "word": "carillon",
+      "hint": "ballerina"
+    },
+    {
+      "word": "tamburello",
+      "hint": "spiaggia"
+    },
+    {
+      "word": "rap",
+      "hint": "rime"
+    },
+    {
+      "word": "rock",
+      "hint": "capelli lunghi"
+    },
+    {
+      "word": "opera",
+      "hint": "teatro"
+    },
+    {
+      "word": "altoparlante",
+      "hint": "volume"
+    },
+    {
+      "word": "registratore",
+      "hint": "cassetta"
+    },
+    {
+      "word": "dj",
+      "hint": "discoteca"
+    },
+    {
+      "word": "ninnananna",
+      "hint": "culla"
+    },
+    {
+      "word": "stonato",
+      "hint": "doccia"
+    },
+    {
+      "word": "assolo",
+      "hint": "riflettori"
+    },
+    {
+      "word": "accordo",
+      "hint": "plettro"
+    },
+    {
+      "word": "banda",
+      "hint": "divisa"
+    },
+    {
+      "word": "inno",
+      "hint": "stadio"
+    }
+  ]
+}

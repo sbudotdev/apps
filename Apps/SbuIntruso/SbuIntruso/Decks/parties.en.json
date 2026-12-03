@@ -1,0 +1,207 @@
+{
+  "id": "parties",
+  "title": "Parties",
+  "symbol": "party.popper",
+  "words": [
+    {
+      "word": "birthday",
+      "hint": "calendar"
+    },
+    {
+      "word": "balloon",
+      "hint": "helium"
+    },
+    {
+      "word": "candle",
+      "hint": "wish"
+    },
+    {
+      "word": "present",
+      "hint": "unwrap"
+    },
+    {
+      "word": "wrapping paper",
+      "hint": "tape"
+    },
+    {
+      "word": "ribbon",
+      "hint": "curl"
+    },
+    {
+      "word": "confetti",
+      "hint": "cannon"
+    },
+    {
+      "word": "streamers",
+      "hint": "ceiling"
+    },
+    {
+      "word": "piñata",
+      "hint": "blindfold"
+    },
+    {
+      "word": "party hat",
+      "hint": "elastic"
+    },
+    {
+      "word": "invitation",
+      "hint": "mailbox"
+    },
+    {
+      "word": "guest",
+      "hint": "doorbell"
+    },
+    {
+      "word": "costume",
+      "hint": "dress up"
+    },
+    {
+      "word": "mask",
+      "hint": "masquerade"
+    },
+    {
+      "word": "fireworks",
+      "hint": "boom"
+    },
+    {
+      "word": "sparkler",
+      "hint": "night"
+    },
+    {
+      "word": "christmas",
+      "hint": "December"
+    },
+    {
+      "word": "christmas tree",
+      "hint": "tinsel"
+    },
+    {
+      "word": "stocking",
+      "hint": "fireplace"
+    },
+    {
+      "word": "ornament",
+      "hint": "branch"
+    },
+    {
+      "word": "easter",
+      "hint": "bunny"
+    },
+    {
+      "word": "egg hunt",
+      "hint": "basket"
+    },
+    {
+      "word": "halloween",
+      "hint": "October"
+    },
+    {
+      "word": "trick or treat",
+      "hint": "neighbors"
+    },
+    {
+      "word": "jack-o'-lantern",
+      "hint": "carving"
+    },
+    {
+      "word": "new year's eve",
+      "hint": "midnight"
+    },
+    {
+      "word": "countdown",
+      "hint": "ten"
+    },
+    {
+      "word": "thanksgiving",
+      "hint": "gravy"
+    },
+    {
+      "word": "parade",
+      "hint": "float"
+    },
+    {
+      "word": "valentine's day",
+      "hint": "roses"
+    },
+    {
+      "word": "greeting card",
+      "hint": "envelope"
+    },
+    {
+      "word": "wedding",
+      "hint": "veil"
+    },
+    {
+      "word": "anniversary",
+      "hint": "years"
+    },
+    {
+      "word": "baby shower",
+      "hint": "rattle"
+    },
+    {
+      "word": "sleepover",
+      "hint": "sleeping bag"
+    },
+    {
+      "word": "dance floor",
+      "hint": "moves"
+    },
+    {
+      "word": "goody bag",
+      "hint": "sweets"
+    },
+    {
+      "word": "punch",
+      "hint": "ladle"
+    },
+    {
+      "word": "noisemaker",
+      "hint": "blow"
+    },
+    {
+      "word": "banner",
+      "hint": "string"
+    },
+    {
+      "word": "decorations",
+      "hint": "hang"
+    },
+    {
+      "word": "guest list",
+      "hint": "names"
+    },
+    {
+      "word": "surprise party",
+      "hint": "hiding"
+    },
+    {
+      "word": "fourth of july",
+      "hint": "stars"
+    },
+    {
+      "word": "musical chairs",
+      "hint": "circle"
+    },
+    {
+      "word": "face paint",
+      "hint": "cheek"
+    },
+    {
+      "word": "candy cane",
+      "hint": "stripes"
+    },
+    {
+      "word": "mother's day",
+      "hint": "flowers"
+    },
+    {
+      "word": "father's day",
+      "hint": "tie"
+    },
+    {
+      "word": "party popper",
+      "hint": "bang"
+    }
+  ]
+}

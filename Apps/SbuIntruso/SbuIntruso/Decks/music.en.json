@@ -1,0 +1,207 @@
+{
+  "id": "music",
+  "title": "Music",
+  "symbol": "music.note",
+  "words": [
+    {
+      "word": "guitar",
+      "hint": "campfire"
+    },
+    {
+      "word": "piano",
+      "hint": "lessons"
+    },
+    {
+      "word": "drum",
+      "hint": "loud"
+    },
+    {
+      "word": "violin",
+      "hint": "bow"
+    },
+    {
+      "word": "trumpet",
+      "hint": "elephant"
+    },
+    {
+      "word": "flute",
+      "hint": "silver"
+    },
+    {
+      "word": "harp",
+      "hint": "pluck"
+    },
+    {
+      "word": "saxophone",
+      "hint": "smooth"
+    },
+    {
+      "word": "cello",
+      "hint": "deep"
+    },
+    {
+      "word": "tuba",
+      "hint": "heavy"
+    },
+    {
+      "word": "trombone",
+      "hint": "slide"
+    },
+    {
+      "word": "clarinet",
+      "hint": "school band"
+    },
+    {
+      "word": "harmonica",
+      "hint": "cowboy"
+    },
+    {
+      "word": "accordion",
+      "hint": "squeeze"
+    },
+    {
+      "word": "ukulele",
+      "hint": "Hawaii"
+    },
+    {
+      "word": "banjo",
+      "hint": "porch"
+    },
+    {
+      "word": "xylophone",
+      "hint": "mallet"
+    },
+    {
+      "word": "tambourine",
+      "hint": "jingle"
+    },
+    {
+      "word": "cymbal",
+      "hint": "crash"
+    },
+    {
+      "word": "maracas",
+      "hint": "shake"
+    },
+    {
+      "word": "bagpipes",
+      "hint": "Scotland"
+    },
+    {
+      "word": "recorder",
+      "hint": "classroom"
+    },
+    {
+      "word": "microphone",
+      "hint": "voice"
+    },
+    {
+      "word": "concert",
+      "hint": "tickets"
+    },
+    {
+      "word": "band",
+      "hint": "garage"
+    },
+    {
+      "word": "choir",
+      "hint": "robes"
+    },
+    {
+      "word": "orchestra",
+      "hint": "pit"
+    },
+    {
+      "word": "song",
+      "hint": "radio"
+    },
+    {
+      "word": "melody",
+      "hint": "hum"
+    },
+    {
+      "word": "rhythm",
+      "hint": "clap"
+    },
+    {
+      "word": "note",
+      "hint": "sharp"
+    },
+    {
+      "word": "chord",
+      "hint": "strum"
+    },
+    {
+      "word": "lyrics",
+      "hint": "memorize"
+    },
+    {
+      "word": "stage",
+      "hint": "curtain"
+    },
+    {
+      "word": "encore",
+      "hint": "one more"
+    },
+    {
+      "word": "solo",
+      "hint": "spotlight"
+    },
+    {
+      "word": "duet",
+      "hint": "two"
+    },
+    {
+      "word": "karaoke",
+      "hint": "screen"
+    },
+    {
+      "word": "record",
+      "hint": "needle"
+    },
+    {
+      "word": "metronome",
+      "hint": "tick"
+    },
+    {
+      "word": "drumsticks",
+      "hint": "snare"
+    },
+    {
+      "word": "guitar pick",
+      "hint": "pocket"
+    },
+    {
+      "word": "sheet music",
+      "hint": "stand"
+    },
+    {
+      "word": "lullaby",
+      "hint": "crib"
+    },
+    {
+      "word": "opera",
+      "hint": "theater"
+    },
+    {
+      "word": "rap",
+      "hint": "rhyme"
+    },
+    {
+      "word": "jazz",
+      "hint": "New Orleans"
+    },
+    {
+      "word": "disco",
+      "hint": "seventies"
+    },
+    {
+      "word": "audience",
+      "hint": "seats"
+    },
+    {
+      "word": "rehearsal",
+      "hint": "mistakes"
+    }
+  ]
+}

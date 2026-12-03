@@ -1,0 +1,207 @@
+{
+  "id": "clothes",
+  "title": "Vestiti",
+  "symbol": "tshirt",
+  "words": [
+    {
+      "word": "maglietta",
+      "hint": "estate"
+    },
+    {
+      "word": "pantaloni",
+      "hint": "tasca"
+    },
+    {
+      "word": "gonna",
+      "hint": "ginocchia"
+    },
+    {
+      "word": "camicia",
+      "hint": "bottoni"
+    },
+    {
+      "word": "maglione",
+      "hint": "lana"
+    },
+    {
+      "word": "felpa",
+      "hint": "cappuccio"
+    },
+    {
+      "word": "giacca",
+      "hint": "attaccapanni"
+    },
+    {
+      "word": "cappotto",
+      "hint": "inverno"
+    },
+    {
+      "word": "giubbotto",
+      "hint": "cerniera"
+    },
+    {
+      "word": "jeans",
+      "hint": "strappi"
+    },
+    {
+      "word": "pigiama",
+      "hint": "letto"
+    },
+    {
+      "word": "calzini",
+      "hint": "cassetto"
+    },
+    {
+      "word": "mutande",
+      "hint": "elastico"
+    },
+    {
+      "word": "canottiera",
+      "hint": "nonno"
+    },
+    {
+      "word": "scarpe",
+      "hint": "lacci"
+    },
+    {
+      "word": "stivali",
+      "hint": "fango"
+    },
+    {
+      "word": "sandali",
+      "hint": "caldo"
+    },
+    {
+      "word": "ciabatte",
+      "hint": "casa"
+    },
+    {
+      "word": "infradito",
+      "hint": "spiaggia"
+    },
+    {
+      "word": "cappello",
+      "hint": "sole"
+    },
+    {
+      "word": "berretto",
+      "hint": "pompon"
+    },
+    {
+      "word": "sciarpa",
+      "hint": "collo"
+    },
+    {
+      "word": "guanti",
+      "hint": "mani"
+    },
+    {
+      "word": "cintura",
+      "hint": "fibbia"
+    },
+    {
+      "word": "cravatta",
+      "hint": "nodo"
+    },
+    {
+      "word": "papillon",
+      "hint": "elegante"
+    },
+    {
+      "word": "occhiali",
+      "hint": "vista"
+    },
+    {
+      "word": "bretelle",
+      "hint": "spalle"
+    },
+    {
+      "word": "borsa",
+      "hint": "tracolla"
+    },
+    {
+      "word": "tuta",
+      "hint": "palestra"
+    },
+    {
+      "word": "accappatoio",
+      "hint": "doccia"
+    },
+    {
+      "word": "vestaglia",
+      "hint": "mattina"
+    },
+    {
+      "word": "impermeabile",
+      "hint": "pozzanghera"
+    },
+    {
+      "word": "piumino",
+      "hint": "freddo"
+    },
+    {
+      "word": "gilet",
+      "hint": "taschino"
+    },
+    {
+      "word": "smoking",
+      "hint": "cerimonia"
+    },
+    {
+      "word": "tacchi",
+      "hint": "altezza"
+    },
+    {
+      "word": "collant",
+      "hint": "smagliatura"
+    },
+    {
+      "word": "polo",
+      "hint": "colletto"
+    },
+    {
+      "word": "orecchini",
+      "hint": "gioielli"
+    },
+    {
+      "word": "collana",
+      "hint": "perle"
+    },
+    {
+      "word": "braccialetto",
+      "hint": "polso"
+    },
+    {
+      "word": "anello",
+      "hint": "dito"
+    },
+    {
+      "word": "fermaglio",
+      "hint": "capelli"
+    },
+    {
+      "word": "cerchietto",
+      "hint": "testa"
+    },
+    {
+      "word": "mocassini",
+      "hint": "scarpiera"
+    },
+    {
+      "word": "bermuda",
+      "hint": "vacanza"
+    },
+    {
+      "word": "salopette",
+      "hint": "contadino"
+    },
+    {
+      "word": "tutù",
+      "hint": "danza"
+    },
+    {
+      "word": "divisa",
+      "hint": "squadra"
+    }
+  ]
+}

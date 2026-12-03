@@ -1,0 +1,207 @@
+{
+  "id": "body",
+  "title": "Body",
+  "symbol": "figure.stand",
+  "words": [
+    {
+      "word": "head",
+      "hint": "haircut"
+    },
+    {
+      "word": "hair",
+      "hint": "shampoo"
+    },
+    {
+      "word": "eye",
+      "hint": "glasses"
+    },
+    {
+      "word": "eyebrow",
+      "hint": "tweezers"
+    },
+    {
+      "word": "eyelash",
+      "hint": "mascara"
+    },
+    {
+      "word": "nose",
+      "hint": "smell"
+    },
+    {
+      "word": "ear",
+      "hint": "headphones"
+    },
+    {
+      "word": "mouth",
+      "hint": "talk"
+    },
+    {
+      "word": "lip",
+      "hint": "pout"
+    },
+    {
+      "word": "tooth",
+      "hint": "floss"
+    },
+    {
+      "word": "tongue",
+      "hint": "taste"
+    },
+    {
+      "word": "chin",
+      "hint": "beard"
+    },
+    {
+      "word": "cheek",
+      "hint": "blush"
+    },
+    {
+      "word": "forehead",
+      "hint": "bangs"
+    },
+    {
+      "word": "neck",
+      "hint": "giraffe"
+    },
+    {
+      "word": "shoulder",
+      "hint": "backpack"
+    },
+    {
+      "word": "arm",
+      "hint": "hug"
+    },
+    {
+      "word": "elbow",
+      "hint": "table"
+    },
+    {
+      "word": "wrist",
+      "hint": "bracelet"
+    },
+    {
+      "word": "hand",
+      "hint": "wave"
+    },
+    {
+      "word": "finger",
+      "hint": "count"
+    },
+    {
+      "word": "thumb",
+      "hint": "texting"
+    },
+    {
+      "word": "fingernail",
+      "hint": "polish"
+    },
+    {
+      "word": "chest",
+      "hint": "t-shirt"
+    },
+    {
+      "word": "belly",
+      "hint": "full"
+    },
+    {
+      "word": "belly button",
+      "hint": "lint"
+    },
+    {
+      "word": "back",
+      "hint": "scratch"
+    },
+    {
+      "word": "hip",
+      "hint": "hula hoop"
+    },
+    {
+      "word": "leg",
+      "hint": "kick"
+    },
+    {
+      "word": "knee",
+      "hint": "bend"
+    },
+    {
+      "word": "ankle",
+      "hint": "sprain"
+    },
+    {
+      "word": "foot",
+      "hint": "sock"
+    },
+    {
+      "word": "heel",
+      "hint": "blister"
+    },
+    {
+      "word": "toe",
+      "hint": "stub"
+    },
+    {
+      "word": "skin",
+      "hint": "sunburn"
+    },
+    {
+      "word": "bone",
+      "hint": "dog"
+    },
+    {
+      "word": "muscle",
+      "hint": "gym"
+    },
+    {
+      "word": "heart",
+      "hint": "beat"
+    },
+    {
+      "word": "brain",
+      "hint": "think"
+    },
+    {
+      "word": "stomach",
+      "hint": "growl"
+    },
+    {
+      "word": "lungs",
+      "hint": "air"
+    },
+    {
+      "word": "skeleton",
+      "hint": "x-ray"
+    },
+    {
+      "word": "freckle",
+      "hint": "sun"
+    },
+    {
+      "word": "dimple",
+      "hint": "smile"
+    },
+    {
+      "word": "jaw",
+      "hint": "chew"
+    },
+    {
+      "word": "throat",
+      "hint": "swallow"
+    },
+    {
+      "word": "armpit",
+      "hint": "sweaty"
+    },
+    {
+      "word": "spine",
+      "hint": "book"
+    },
+    {
+      "word": "knuckle",
+      "hint": "crack"
+    },
+    {
+      "word": "eyelid",
+      "hint": "blink"
+    }
+  ]
+}

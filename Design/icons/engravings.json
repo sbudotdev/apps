@@ -262,5 +262,13 @@
       "it": "Racchetta da padel",
       "en": "Padel racket"
     }
+  },
+  "intruso": {
+    "accent": "accent-intruso",
+    "subject": "three small folded paper slips on a table, one of them turned over",
+    "name": {
+      "it": "Foglietti piegati",
+      "en": "Folded slips"
+    }
   }
 }

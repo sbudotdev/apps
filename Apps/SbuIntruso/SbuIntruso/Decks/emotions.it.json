@@ -1,0 +1,207 @@
+{
+  "id": "emotions",
+  "title": "Emozioni",
+  "symbol": "face.smiling",
+  "words": [
+    {
+      "word": "felicità",
+      "hint": "sorriso"
+    },
+    {
+      "word": "tristezza",
+      "hint": "pioggia"
+    },
+    {
+      "word": "gioia",
+      "hint": "salti"
+    },
+    {
+      "word": "rabbia",
+      "hint": "pugni"
+    },
+    {
+      "word": "paura",
+      "hint": "buio"
+    },
+    {
+      "word": "noia",
+      "hint": "pomeriggio"
+    },
+    {
+      "word": "vergogna",
+      "hint": "guance"
+    },
+    {
+      "word": "gelosia",
+      "hint": "fratellino"
+    },
+    {
+      "word": "invidia",
+      "hint": "giocattolo"
+    },
+    {
+      "word": "sorpresa",
+      "hint": "regalo"
+    },
+    {
+      "word": "orgoglio",
+      "hint": "pagella"
+    },
+    {
+      "word": "imbarazzo",
+      "hint": "figuraccia"
+    },
+    {
+      "word": "ansia",
+      "hint": "esame"
+    },
+    {
+      "word": "calma",
+      "hint": "respiro"
+    },
+    {
+      "word": "nostalgia",
+      "hint": "vecchie foto"
+    },
+    {
+      "word": "speranza",
+      "hint": "stella cadente"
+    },
+    {
+      "word": "delusione",
+      "hint": "pareggio"
+    },
+    {
+      "word": "entusiasmo",
+      "hint": "vacanze"
+    },
+    {
+      "word": "stupore",
+      "hint": "bocca aperta"
+    },
+    {
+      "word": "curiosità",
+      "hint": "domande"
+    },
+    {
+      "word": "fiducia",
+      "hint": "amico"
+    },
+    {
+      "word": "timidezza",
+      "hint": "nascondersi"
+    },
+    {
+      "word": "allegria",
+      "hint": "festa"
+    },
+    {
+      "word": "malinconia",
+      "hint": "autunno"
+    },
+    {
+      "word": "coraggio",
+      "hint": "leone"
+    },
+    {
+      "word": "solitudine",
+      "hint": "stanza vuota"
+    },
+    {
+      "word": "gratitudine",
+      "hint": "grazie"
+    },
+    {
+      "word": "sollievo",
+      "hint": "sospiro"
+    },
+    {
+      "word": "disgusto",
+      "hint": "puzza"
+    },
+    {
+      "word": "panico",
+      "hint": "ascensore"
+    },
+    {
+      "word": "agitazione",
+      "hint": "gambe"
+    },
+    {
+      "word": "tenerezza",
+      "hint": "cucciolo"
+    },
+    {
+      "word": "affetto",
+      "hint": "nonna"
+    },
+    {
+      "word": "simpatia",
+      "hint": "battuta"
+    },
+    {
+      "word": "antipatia",
+      "hint": "vicino"
+    },
+    {
+      "word": "stanchezza",
+      "hint": "divano"
+    },
+    {
+      "word": "pazienza",
+      "hint": "attesa"
+    },
+    {
+      "word": "soddisfazione",
+      "hint": "traguardo"
+    },
+    {
+      "word": "frustrazione",
+      "hint": "compiti"
+    },
+    {
+      "word": "senso di colpa",
+      "hint": "bugia"
+    },
+    {
+      "word": "spavento",
+      "hint": "urlo"
+    },
+    {
+      "word": "terrore",
+      "hint": "incubo"
+    },
+    {
+      "word": "nervosismo",
+      "hint": "unghie"
+    },
+    {
+      "word": "euforia",
+      "hint": "gol"
+    },
+    {
+      "word": "serenità",
+      "hint": "prato"
+    },
+    {
+      "word": "dispiacere",
+      "hint": "scuse"
+    },
+    {
+      "word": "meraviglia",
+      "hint": "stelle"
+    },
+    {
+      "word": "buonumore",
+      "hint": "mattina"
+    },
+    {
+      "word": "malumore",
+      "hint": "lunedì"
+    },
+    {
+      "word": "broncio",
+      "hint": "labbro"
+    }
+  ]
+}

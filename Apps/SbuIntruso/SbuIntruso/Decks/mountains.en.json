@@ -1,0 +1,207 @@
+{
+  "id": "mountains",
+  "title": "Mountains",
+  "symbol": "mountain.2",
+  "words": [
+    {
+      "word": "summit",
+      "hint": "flag"
+    },
+    {
+      "word": "hiking",
+      "hint": "blisters"
+    },
+    {
+      "word": "skiing",
+      "hint": "poles"
+    },
+    {
+      "word": "chairlift",
+      "hint": "dangling"
+    },
+    {
+      "word": "snowboard",
+      "hint": "tricks"
+    },
+    {
+      "word": "snowman",
+      "hint": "carrot"
+    },
+    {
+      "word": "snowball",
+      "hint": "fight"
+    },
+    {
+      "word": "sled",
+      "hint": "slope"
+    },
+    {
+      "word": "cable car",
+      "hint": "swinging"
+    },
+    {
+      "word": "chalet",
+      "hint": "wooden"
+    },
+    {
+      "word": "hut",
+      "hint": "hikers"
+    },
+    {
+      "word": "cabin",
+      "hint": "woods"
+    },
+    {
+      "word": "hot chocolate",
+      "hint": "mug"
+    },
+    {
+      "word": "avalanche",
+      "hint": "rumble"
+    },
+    {
+      "word": "glacier",
+      "hint": "melting"
+    },
+    {
+      "word": "cave",
+      "hint": "flashlight"
+    },
+    {
+      "word": "cliff",
+      "hint": "edge"
+    },
+    {
+      "word": "valley",
+      "hint": "down below"
+    },
+    {
+      "word": "pine tree",
+      "hint": "needles"
+    },
+    {
+      "word": "pinecone",
+      "hint": "crafts"
+    },
+    {
+      "word": "compass",
+      "hint": "north"
+    },
+    {
+      "word": "tent",
+      "hint": "pegs"
+    },
+    {
+      "word": "sleeping bag",
+      "hint": "zipper"
+    },
+    {
+      "word": "campfire",
+      "hint": "ghost stories"
+    },
+    {
+      "word": "walking stick",
+      "hint": "uphill"
+    },
+    {
+      "word": "rock climbing",
+      "hint": "harness"
+    },
+    {
+      "word": "goggles",
+      "hint": "snow glare"
+    },
+    {
+      "word": "snowflake",
+      "hint": "unique"
+    },
+    {
+      "word": "icicle",
+      "hint": "drip"
+    },
+    {
+      "word": "blizzard",
+      "hint": "stuck inside"
+    },
+    {
+      "word": "igloo",
+      "hint": "arctic"
+    },
+    {
+      "word": "lodge",
+      "hint": "fireplace"
+    },
+    {
+      "word": "binoculars",
+      "hint": "birdwatching"
+    },
+    {
+      "word": "echo",
+      "hint": "shout"
+    },
+    {
+      "word": "trail mix",
+      "hint": "snack bag"
+    },
+    {
+      "word": "rope bridge",
+      "hint": "wobbly"
+    },
+    {
+      "word": "cowbell",
+      "hint": "pasture"
+    },
+    {
+      "word": "ski pass",
+      "hint": "barcode"
+    },
+    {
+      "word": "frozen lake",
+      "hint": "skates"
+    },
+    {
+      "word": "altitude",
+      "hint": "thin air"
+    },
+    {
+      "word": "snow chains",
+      "hint": "tires"
+    },
+    {
+      "word": "base camp",
+      "hint": "expedition"
+    },
+    {
+      "word": "thermos",
+      "hint": "hot tea"
+    },
+    {
+      "word": "headlamp",
+      "hint": "night hike"
+    },
+    {
+      "word": "ski jump",
+      "hint": "flying"
+    },
+    {
+      "word": "snowdrift",
+      "hint": "shovel"
+    },
+    {
+      "word": "mountain pass",
+      "hint": "winding road"
+    },
+    {
+      "word": "lookout",
+      "hint": "panorama"
+    },
+    {
+      "word": "signpost",
+      "hint": "directions"
+    },
+    {
+      "word": "snow angel",
+      "hint": "lying down"
+    }
+  ]
+}
