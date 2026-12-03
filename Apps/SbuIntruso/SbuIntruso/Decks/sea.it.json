@@ -1,0 +1,207 @@
+{
+  "id": "sea",
+  "title": "Mare",
+  "symbol": "water.waves",
+  "words": [
+    {
+      "word": "spiaggia",
+      "hint": "asciugamano"
+    },
+    {
+      "word": "sabbia",
+      "hint": "granelli"
+    },
+    {
+      "word": "onda",
+      "hint": "schiuma"
+    },
+    {
+      "word": "ombrellone",
+      "hint": "fila"
+    },
+    {
+      "word": "sdraio",
+      "hint": "pisolino"
+    },
+    {
+      "word": "crema solare",
+      "hint": "scottatura"
+    },
+    {
+      "word": "conchiglia",
+      "hint": "collana"
+    },
+    {
+      "word": "castello di sabbia",
+      "hint": "secchiello"
+    },
+    {
+      "word": "salvagente",
+      "hint": "galleggiare"
+    },
+    {
+      "word": "materassino",
+      "hint": "gonfiare"
+    },
+    {
+      "word": "pinne",
+      "hint": "piedi"
+    },
+    {
+      "word": "maschera da sub",
+      "hint": "vetro"
+    },
+    {
+      "word": "boccaglio",
+      "hint": "respiro"
+    },
+    {
+      "word": "scoglio",
+      "hint": "cozze"
+    },
+    {
+      "word": "faro",
+      "hint": "luce"
+    },
+    {
+      "word": "porto",
+      "hint": "banchina"
+    },
+    {
+      "word": "barca a vela",
+      "hint": "vento"
+    },
+    {
+      "word": "delfino",
+      "hint": "acrobazie"
+    },
+    {
+      "word": "balena",
+      "hint": "spruzzo"
+    },
+    {
+      "word": "squalo",
+      "hint": "denti"
+    },
+    {
+      "word": "polpo",
+      "hint": "tentacoli"
+    },
+    {
+      "word": "medusa",
+      "hint": "trasparente"
+    },
+    {
+      "word": "granchio",
+      "hint": "chele"
+    },
+    {
+      "word": "stella marina",
+      "hint": "braccia"
+    },
+    {
+      "word": "cavalluccio marino",
+      "hint": "coda"
+    },
+    {
+      "word": "riccio di mare",
+      "hint": "scarpette"
+    },
+    {
+      "word": "gabbiano",
+      "hint": "strilli"
+    },
+    {
+      "word": "racchettoni",
+      "hint": "pallina"
+    },
+    {
+      "word": "foca",
+      "hint": "baffi"
+    },
+    {
+      "word": "pinguino",
+      "hint": "polo"
+    },
+    {
+      "word": "aragosta",
+      "hint": "ristorante"
+    },
+    {
+      "word": "corallo",
+      "hint": "barriera"
+    },
+    {
+      "word": "alga",
+      "hint": "viscida"
+    },
+    {
+      "word": "perla",
+      "hint": "ostrica"
+    },
+    {
+      "word": "orca",
+      "hint": "acquario"
+    },
+    {
+      "word": "murena",
+      "hint": "buco"
+    },
+    {
+      "word": "marea",
+      "hint": "luna"
+    },
+    {
+      "word": "molo",
+      "hint": "passeggiata"
+    },
+    {
+      "word": "rete da pesca",
+      "hint": "nodi"
+    },
+    {
+      "word": "canna da pesca",
+      "hint": "galleggiante"
+    },
+    {
+      "word": "ancora",
+      "hint": "catena"
+    },
+    {
+      "word": "bagnino",
+      "hint": "torretta"
+    },
+    {
+      "word": "stabilimento balneare",
+      "hint": "cabine"
+    },
+    {
+      "word": "pedalò",
+      "hint": "scivolo"
+    },
+    {
+      "word": "gommone",
+      "hint": "motore"
+    },
+    {
+      "word": "tuffo",
+      "hint": "trampolino"
+    },
+    {
+      "word": "tavola da surf",
+      "hint": "onde"
+    },
+    {
+      "word": "isola",
+      "hint": "naufrago"
+    },
+    {
+      "word": "orizzonte",
+      "hint": "linea"
+    },
+    {
+      "word": "abbronzatura",
+      "hint": "sole"
+    }
+  ]
+}

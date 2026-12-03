@@ -1,0 +1,207 @@
+{
+  "id": "travel",
+  "title": "Viaggi",
+  "symbol": "suitcase",
+  "words": [
+    {
+      "word": "valigia",
+      "hint": "ruote"
+    },
+    {
+      "word": "passaporto",
+      "hint": "timbro"
+    },
+    {
+      "word": "carta d'identità",
+      "hint": "foto tessera"
+    },
+    {
+      "word": "mappa",
+      "hint": "legenda"
+    },
+    {
+      "word": "guida turistica",
+      "hint": "gruppo"
+    },
+    {
+      "word": "albergo",
+      "hint": "stelle"
+    },
+    {
+      "word": "ostello",
+      "hint": "camerata"
+    },
+    {
+      "word": "campeggio",
+      "hint": "picchetti"
+    },
+    {
+      "word": "sacco a pelo",
+      "hint": "tenda"
+    },
+    {
+      "word": "prenotazione",
+      "hint": "telefonata"
+    },
+    {
+      "word": "check-in",
+      "hint": "banco"
+    },
+    {
+      "word": "chiave magnetica",
+      "hint": "stanza"
+    },
+    {
+      "word": "souvenir",
+      "hint": "bancarella"
+    },
+    {
+      "word": "cartolina",
+      "hint": "saluti"
+    },
+    {
+      "word": "turista",
+      "hint": "cappellino"
+    },
+    {
+      "word": "vacanza",
+      "hint": "agosto"
+    },
+    {
+      "word": "gita",
+      "hint": "panino"
+    },
+    {
+      "word": "crociera",
+      "hint": "nave"
+    },
+    {
+      "word": "dogana",
+      "hint": "controllo"
+    },
+    {
+      "word": "frontiera",
+      "hint": "stato"
+    },
+    {
+      "word": "aeroporto",
+      "hint": "aerei"
+    },
+    {
+      "word": "bagaglio a mano",
+      "hint": "borsa"
+    },
+    {
+      "word": "imbarco",
+      "hint": "gate"
+    },
+    {
+      "word": "ritardo",
+      "hint": "attesa"
+    },
+    {
+      "word": "fuso orario",
+      "hint": "lancette"
+    },
+    {
+      "word": "itinerario",
+      "hint": "tappe"
+    },
+    {
+      "word": "agenzia di viaggi",
+      "hint": "catalogo"
+    },
+    {
+      "word": "agriturismo",
+      "hint": "campagna"
+    },
+    {
+      "word": "pensione completa",
+      "hint": "pasti"
+    },
+    {
+      "word": "camera doppia",
+      "hint": "due letti"
+    },
+    {
+      "word": "minibar",
+      "hint": "bibite"
+    },
+    {
+      "word": "panorama",
+      "hint": "foto"
+    },
+    {
+      "word": "diario di viaggio",
+      "hint": "penna"
+    },
+    {
+      "word": "bussola",
+      "hint": "nord"
+    },
+    {
+      "word": "lucchetto",
+      "hint": "combinazione"
+    },
+    {
+      "word": "etichetta",
+      "hint": "nome"
+    },
+    {
+      "word": "andata e ritorno",
+      "hint": "biglietto"
+    },
+    {
+      "word": "coincidenza",
+      "hint": "binario"
+    },
+    {
+      "word": "partenza",
+      "hint": "orario"
+    },
+    {
+      "word": "arrivo",
+      "hint": "abbraccio"
+    },
+    {
+      "word": "destinazione",
+      "hint": "navigatore"
+    },
+    {
+      "word": "estero",
+      "hint": "lingua"
+    },
+    {
+      "word": "capitale",
+      "hint": "nazione"
+    },
+    {
+      "word": "visita guidata",
+      "hint": "auricolari"
+    },
+    {
+      "word": "frasario",
+      "hint": "pronuncia"
+    },
+    {
+      "word": "moneta straniera",
+      "hint": "portafoglio"
+    },
+    {
+      "word": "mancia",
+      "hint": "cameriere"
+    },
+    {
+      "word": "buffet",
+      "hint": "piatto"
+    },
+    {
+      "word": "foto ricordo",
+      "hint": "sorriso"
+    },
+    {
+      "word": "noleggio",
+      "hint": "bici"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "school",
+  "title": "School",
+  "symbol": "graduationcap",
+  "words": [
+    {
+      "word": "classroom",
+      "hint": "posters"
+    },
+    {
+      "word": "chalkboard",
+      "hint": "screech"
+    },
+    {
+      "word": "whiteboard",
+      "hint": "wipe"
+    },
+    {
+      "word": "desk",
+      "hint": "doodles"
+    },
+    {
+      "word": "pencil",
+      "hint": "yellow"
+    },
+    {
+      "word": "eraser",
+      "hint": "mistake"
+    },
+    {
+      "word": "ruler",
+      "hint": "straight line"
+    },
+    {
+      "word": "sharpener",
+      "hint": "shavings"
+    },
+    {
+      "word": "notebook",
+      "hint": "lines"
+    },
+    {
+      "word": "textbook",
+      "hint": "chapter"
+    },
+    {
+      "word": "backpack",
+      "hint": "heavy"
+    },
+    {
+      "word": "pencil case",
+      "hint": "pens"
+    },
+    {
+      "word": "glue stick",
+      "hint": "collage"
+    },
+    {
+      "word": "attendance",
+      "hint": "present"
+    },
+    {
+      "word": "marker",
+      "hint": "smell"
+    },
+    {
+      "word": "homework",
+      "hint": "evening"
+    },
+    {
+      "word": "report card",
+      "hint": "parents"
+    },
+    {
+      "word": "recess",
+      "hint": "hopscotch"
+    },
+    {
+      "word": "math",
+      "hint": "calculator"
+    },
+    {
+      "word": "history",
+      "hint": "dates"
+    },
+    {
+      "word": "geography",
+      "hint": "maps"
+    },
+    {
+      "word": "science",
+      "hint": "lab coat"
+    },
+    {
+      "word": "art",
+      "hint": "easel"
+    },
+    {
+      "word": "reading",
+      "hint": "bookmark"
+    },
+    {
+      "word": "locker",
+      "hint": "combination"
+    },
+    {
+      "word": "cafeteria",
+      "hint": "trays"
+    },
+    {
+      "word": "principal",
+      "hint": "office"
+    },
+    {
+      "word": "classmate",
+      "hint": "seat"
+    },
+    {
+      "word": "field trip",
+      "hint": "permission slip"
+    },
+    {
+      "word": "school bus",
+      "hint": "yellow"
+    },
+    {
+      "word": "globe",
+      "hint": "spin"
+    },
+    {
+      "word": "microscope",
+      "hint": "cells"
+    },
+    {
+      "word": "science fair",
+      "hint": "volcano"
+    },
+    {
+      "word": "spelling bee",
+      "hint": "stage"
+    },
+    {
+      "word": "book report",
+      "hint": "summary"
+    },
+    {
+      "word": "detention",
+      "hint": "after school"
+    },
+    {
+      "word": "hall pass",
+      "hint": "bathroom"
+    },
+    {
+      "word": "show and tell",
+      "hint": "favorite toy"
+    },
+    {
+      "word": "quiz",
+      "hint": "friday"
+    },
+    {
+      "word": "timetable",
+      "hint": "monday"
+    },
+    {
+      "word": "alphabet",
+      "hint": "kindergarten"
+    },
+    {
+      "word": "times tables",
+      "hint": "nine"
+    },
+    {
+      "word": "dictionary",
+      "hint": "thick"
+    },
+    {
+      "word": "gold star",
+      "hint": "sticker"
+    },
+    {
+      "word": "graduation",
+      "hint": "gown"
+    },
+    {
+      "word": "highlighter",
+      "hint": "neon"
+    },
+    {
+      "word": "lunchbox",
+      "hint": "sandwich"
+    },
+    {
+      "word": "school play",
+      "hint": "costume"
+    },
+    {
+      "word": "class photo",
+      "hint": "smile"
+    },
+    {
+      "word": "flash cards",
+      "hint": "practice"
+    }
+  ]
+}

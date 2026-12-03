@@ -1,0 +1,207 @@
+{
+  "id": "travel",
+  "title": "Travel",
+  "symbol": "suitcase",
+  "words": [
+    {
+      "word": "suitcase",
+      "hint": "packing"
+    },
+    {
+      "word": "passport",
+      "hint": "stamps"
+    },
+    {
+      "word": "ticket",
+      "hint": "seat number"
+    },
+    {
+      "word": "boarding pass",
+      "hint": "gate"
+    },
+    {
+      "word": "hotel",
+      "hint": "front desk"
+    },
+    {
+      "word": "motel",
+      "hint": "roadside"
+    },
+    {
+      "word": "hostel",
+      "hint": "dorm"
+    },
+    {
+      "word": "campsite",
+      "hint": "marshmallows"
+    },
+    {
+      "word": "postcard",
+      "hint": "mailbox"
+    },
+    {
+      "word": "souvenir",
+      "hint": "keychain"
+    },
+    {
+      "word": "map",
+      "hint": "lost"
+    },
+    {
+      "word": "guidebook",
+      "hint": "sights"
+    },
+    {
+      "word": "tourist",
+      "hint": "camera"
+    },
+    {
+      "word": "sightseeing",
+      "hint": "landmarks"
+    },
+    {
+      "word": "vacation",
+      "hint": "summer"
+    },
+    {
+      "word": "road trip",
+      "hint": "snacks"
+    },
+    {
+      "word": "check-in",
+      "hint": "queue"
+    },
+    {
+      "word": "room service",
+      "hint": "tray"
+    },
+    {
+      "word": "jet lag",
+      "hint": "sleepy"
+    },
+    {
+      "word": "time zone",
+      "hint": "clock"
+    },
+    {
+      "word": "customs",
+      "hint": "declare"
+    },
+    {
+      "word": "visa",
+      "hint": "embassy"
+    },
+    {
+      "word": "currency",
+      "hint": "exchange"
+    },
+    {
+      "word": "airport",
+      "hint": "departures"
+    },
+    {
+      "word": "luggage tag",
+      "hint": "name"
+    },
+    {
+      "word": "carry-on",
+      "hint": "overhead bin"
+    },
+    {
+      "word": "duty free",
+      "hint": "perfume"
+    },
+    {
+      "word": "baggage claim",
+      "hint": "carousel"
+    },
+    {
+      "word": "metal detector",
+      "hint": "beep"
+    },
+    {
+      "word": "travel pillow",
+      "hint": "neck"
+    },
+    {
+      "word": "phrasebook",
+      "hint": "accent"
+    },
+    {
+      "word": "theme park",
+      "hint": "roller coaster"
+    },
+    {
+      "word": "water park",
+      "hint": "wave pool"
+    },
+    {
+      "word": "bed and breakfast",
+      "hint": "countryside"
+    },
+    {
+      "word": "wake-up call",
+      "hint": "phone"
+    },
+    {
+      "word": "snow globe",
+      "hint": "shake"
+    },
+    {
+      "word": "landmark",
+      "hint": "photo"
+    },
+    {
+      "word": "monument",
+      "hint": "plaza"
+    },
+    {
+      "word": "tour guide",
+      "hint": "flag"
+    },
+    {
+      "word": "cruise",
+      "hint": "deck"
+    },
+    {
+      "word": "reservation",
+      "hint": "phone call"
+    },
+    {
+      "word": "packing list",
+      "hint": "night before"
+    },
+    {
+      "word": "toiletry bag",
+      "hint": "toothpaste"
+    },
+    {
+      "word": "layover",
+      "hint": "connection"
+    },
+    {
+      "word": "window seat",
+      "hint": "clouds"
+    },
+    {
+      "word": "backpacking",
+      "hint": "gap year"
+    },
+    {
+      "word": "day trip",
+      "hint": "lunch"
+    },
+    {
+      "word": "photo album",
+      "hint": "memories"
+    },
+    {
+      "word": "gift shop",
+      "hint": "exit"
+    },
+    {
+      "word": "travel journal",
+      "hint": "sketches"
+    }
+  ]
+}

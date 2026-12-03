@@ -1,0 +1,207 @@
+{
+  "id": "mountains",
+  "title": "Montagna",
+  "symbol": "mountain.2",
+  "words": [
+    {
+      "word": "vetta",
+      "hint": "conquista"
+    },
+    {
+      "word": "ghiacciaio",
+      "hint": "eterno"
+    },
+    {
+      "word": "valanga",
+      "hint": "soccorso"
+    },
+    {
+      "word": "slittino",
+      "hint": "scivolata"
+    },
+    {
+      "word": "sci",
+      "hint": "discesa"
+    },
+    {
+      "word": "seggiovia",
+      "hint": "penzoloni"
+    },
+    {
+      "word": "funivia",
+      "hint": "sospesa"
+    },
+    {
+      "word": "skilift",
+      "hint": "piattello"
+    },
+    {
+      "word": "pista",
+      "hint": "nera"
+    },
+    {
+      "word": "rifugio",
+      "hint": "minestra"
+    },
+    {
+      "word": "baita",
+      "hint": "legno"
+    },
+    {
+      "word": "neve",
+      "hint": "guanti"
+    },
+    {
+      "word": "sentiero",
+      "hint": "cartelli"
+    },
+    {
+      "word": "borraccia",
+      "hint": "sete"
+    },
+    {
+      "word": "picozza",
+      "hint": "scalata"
+    },
+    {
+      "word": "corda",
+      "hint": "nodo"
+    },
+    {
+      "word": "maestro di sci",
+      "hint": "bambini"
+    },
+    {
+      "word": "arrampicata",
+      "hint": "appigli"
+    },
+    {
+      "word": "escursione",
+      "hint": "scarponi"
+    },
+    {
+      "word": "cioccolata calda",
+      "hint": "tazza"
+    },
+    {
+      "word": "camoscio",
+      "hint": "salti"
+    },
+    {
+      "word": "stambecco",
+      "hint": "corna"
+    },
+    {
+      "word": "marmotta",
+      "hint": "fischio"
+    },
+    {
+      "word": "abete",
+      "hint": "Natale"
+    },
+    {
+      "word": "settimana bianca",
+      "hint": "gennaio"
+    },
+    {
+      "word": "stella alpina",
+      "hint": "rara"
+    },
+    {
+      "word": "pigna",
+      "hint": "caminetto"
+    },
+    {
+      "word": "torrente",
+      "hint": "trote"
+    },
+    {
+      "word": "pupazzo di neve",
+      "hint": "carota"
+    },
+    {
+      "word": "palla di neve",
+      "hint": "battaglia"
+    },
+    {
+      "word": "igloo",
+      "hint": "blocchi"
+    },
+    {
+      "word": "tornante",
+      "hint": "pullman"
+    },
+    {
+      "word": "valle",
+      "hint": "fondo"
+    },
+    {
+      "word": "passo",
+      "hint": "curve"
+    },
+    {
+      "word": "altitudine",
+      "hint": "ossigeno"
+    },
+    {
+      "word": "ghiaccio",
+      "hint": "scivolare"
+    },
+    {
+      "word": "parete rocciosa",
+      "hint": "verticale"
+    },
+    {
+      "word": "eco",
+      "hint": "grido"
+    },
+    {
+      "word": "vertigini",
+      "hint": "vuoto"
+    },
+    {
+      "word": "binocolo",
+      "hint": "lontano"
+    },
+    {
+      "word": "spazzaneve",
+      "hint": "pala"
+    },
+    {
+      "word": "catene da neve",
+      "hint": "gomme"
+    },
+    {
+      "word": "gatto delle nevi",
+      "hint": "cingoli"
+    },
+    {
+      "word": "fiocco di neve",
+      "hint": "cristallo"
+    },
+    {
+      "word": "bufera",
+      "hint": "raffiche"
+    },
+    {
+      "word": "campanaccio",
+      "hint": "mucca"
+    },
+    {
+      "word": "sciatore",
+      "hint": "occhiali"
+    },
+    {
+      "word": "ciaspole",
+      "hint": "impronte"
+    },
+    {
+      "word": "roccia",
+      "hint": "scalatore"
+    },
+    {
+      "word": "frana",
+      "hint": "sassi"
+    }
+  ]
+}

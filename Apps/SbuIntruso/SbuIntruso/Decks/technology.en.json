@@ -1,0 +1,207 @@
+{
+  "id": "technology",
+  "title": "Technology",
+  "symbol": "desktopcomputer",
+  "words": [
+    {
+      "word": "computer",
+      "hint": "desk"
+    },
+    {
+      "word": "laptop",
+      "hint": "homework"
+    },
+    {
+      "word": "tablet",
+      "hint": "swipe"
+    },
+    {
+      "word": "phone",
+      "hint": "pocket"
+    },
+    {
+      "word": "keyboard",
+      "hint": "typing"
+    },
+    {
+      "word": "computer mouse",
+      "hint": "click"
+    },
+    {
+      "word": "screen",
+      "hint": "cracked"
+    },
+    {
+      "word": "printer",
+      "hint": "ink"
+    },
+    {
+      "word": "speaker",
+      "hint": "volume"
+    },
+    {
+      "word": "headphones",
+      "hint": "noise"
+    },
+    {
+      "word": "earbuds",
+      "hint": "lost"
+    },
+    {
+      "word": "podcast",
+      "hint": "episode"
+    },
+    {
+      "word": "charger",
+      "hint": "bedside"
+    },
+    {
+      "word": "cable",
+      "hint": "tangled"
+    },
+    {
+      "word": "battery",
+      "hint": "percent"
+    },
+    {
+      "word": "plug",
+      "hint": "socket"
+    },
+    {
+      "word": "remote",
+      "hint": "couch"
+    },
+    {
+      "word": "television",
+      "hint": "cartoons"
+    },
+    {
+      "word": "video game",
+      "hint": "level"
+    },
+    {
+      "word": "game controller",
+      "hint": "thumbs"
+    },
+    {
+      "word": "robot",
+      "hint": "beep"
+    },
+    {
+      "word": "drone",
+      "hint": "park"
+    },
+    {
+      "word": "smartwatch",
+      "hint": "steps"
+    },
+    {
+      "word": "email",
+      "hint": "inbox"
+    },
+    {
+      "word": "password",
+      "hint": "forgot"
+    },
+    {
+      "word": "website",
+      "hint": "link"
+    },
+    {
+      "word": "internet",
+      "hint": "search"
+    },
+    {
+      "word": "wifi",
+      "hint": "café"
+    },
+    {
+      "word": "app",
+      "hint": "install"
+    },
+    {
+      "word": "download",
+      "hint": "loading"
+    },
+    {
+      "word": "selfie",
+      "hint": "pose"
+    },
+    {
+      "word": "emoji",
+      "hint": "texting"
+    },
+    {
+      "word": "text message",
+      "hint": "reply"
+    },
+    {
+      "word": "video call",
+      "hint": "grandma"
+    },
+    {
+      "word": "flash drive",
+      "hint": "backup"
+    },
+    {
+      "word": "screenshot",
+      "hint": "save"
+    },
+    {
+      "word": "router",
+      "hint": "lights"
+    },
+    {
+      "word": "touchscreen",
+      "hint": "fingerprints"
+    },
+    {
+      "word": "radio",
+      "hint": "car"
+    },
+    {
+      "word": "projector",
+      "hint": "movie night"
+    },
+    {
+      "word": "scanner",
+      "hint": "documents"
+    },
+    {
+      "word": "webcam",
+      "hint": "meeting"
+    },
+    {
+      "word": "cursor",
+      "hint": "arrow"
+    },
+    {
+      "word": "folder",
+      "hint": "desktop"
+    },
+    {
+      "word": "login",
+      "hint": "username"
+    },
+    {
+      "word": "virus",
+      "hint": "slow"
+    },
+    {
+      "word": "ringtone",
+      "hint": "silent mode"
+    },
+    {
+      "word": "notification",
+      "hint": "red dot"
+    },
+    {
+      "word": "power bank",
+      "hint": "backpack"
+    },
+    {
+      "word": "virtual reality",
+      "hint": "goggles"
+    }
+  ]
+}

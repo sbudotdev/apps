@@ -1,0 +1,207 @@
+{
+  "id": "fairy-tales",
+  "title": "Fairy tales",
+  "symbol": "wand.and.stars",
+  "words": [
+    {
+      "word": "dragon",
+      "hint": "fire"
+    },
+    {
+      "word": "witch",
+      "hint": "black cat"
+    },
+    {
+      "word": "wizard",
+      "hint": "beard"
+    },
+    {
+      "word": "castle",
+      "hint": "hill"
+    },
+    {
+      "word": "princess",
+      "hint": "pea"
+    },
+    {
+      "word": "prince",
+      "hint": "horse"
+    },
+    {
+      "word": "king",
+      "hint": "feast"
+    },
+    {
+      "word": "queen",
+      "hint": "palace"
+    },
+    {
+      "word": "knight",
+      "hint": "armor"
+    },
+    {
+      "word": "giant",
+      "hint": "footsteps"
+    },
+    {
+      "word": "dwarf",
+      "hint": "pickaxe"
+    },
+    {
+      "word": "elf",
+      "hint": "ears"
+    },
+    {
+      "word": "fairy",
+      "hint": "wings"
+    },
+    {
+      "word": "troll",
+      "hint": "bridge"
+    },
+    {
+      "word": "ogre",
+      "hint": "swamp"
+    },
+    {
+      "word": "unicorn",
+      "hint": "rainbow"
+    },
+    {
+      "word": "goblin",
+      "hint": "green"
+    },
+    {
+      "word": "ghost",
+      "hint": "sheet"
+    },
+    {
+      "word": "magic wand",
+      "hint": "sparkles"
+    },
+    {
+      "word": "spell",
+      "hint": "frog"
+    },
+    {
+      "word": "potion",
+      "hint": "sip"
+    },
+    {
+      "word": "cauldron",
+      "hint": "bubbling"
+    },
+    {
+      "word": "crystal ball",
+      "hint": "future"
+    },
+    {
+      "word": "magic carpet",
+      "hint": "desert"
+    },
+    {
+      "word": "broomstick",
+      "hint": "moon"
+    },
+    {
+      "word": "crown",
+      "hint": "gold"
+    },
+    {
+      "word": "throne",
+      "hint": "velvet"
+    },
+    {
+      "word": "tower",
+      "hint": "braid"
+    },
+    {
+      "word": "dungeon",
+      "hint": "dark"
+    },
+    {
+      "word": "moat",
+      "hint": "crocodile"
+    },
+    {
+      "word": "drawbridge",
+      "hint": "chains"
+    },
+    {
+      "word": "treasure chest",
+      "hint": "key"
+    },
+    {
+      "word": "glass slipper",
+      "hint": "stairs"
+    },
+    {
+      "word": "magic mirror",
+      "hint": "wall"
+    },
+    {
+      "word": "beanstalk",
+      "hint": "clouds"
+    },
+    {
+      "word": "golden egg",
+      "hint": "goose"
+    },
+    {
+      "word": "gingerbread house",
+      "hint": "candy"
+    },
+    {
+      "word": "enchanted forest",
+      "hint": "owl"
+    },
+    {
+      "word": "spinning wheel",
+      "hint": "straw"
+    },
+    {
+      "word": "carriage",
+      "hint": "pumpkin"
+    },
+    {
+      "word": "fairy godmother",
+      "hint": "ball gown"
+    },
+    {
+      "word": "genie",
+      "hint": "lamp"
+    },
+    {
+      "word": "three wishes",
+      "hint": "fisherman"
+    },
+    {
+      "word": "curse",
+      "hint": "sleep"
+    },
+    {
+      "word": "once upon a time",
+      "hint": "storybook"
+    },
+    {
+      "word": "happily ever after",
+      "hint": "last page"
+    },
+    {
+      "word": "big bad wolf",
+      "hint": "chimney"
+    },
+    {
+      "word": "wishing well",
+      "hint": "echo"
+    },
+    {
+      "word": "breadcrumbs",
+      "hint": "trail"
+    },
+    {
+      "word": "jester",
+      "hint": "bells"
+    }
+  ]
+}

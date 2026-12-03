@@ -1,0 +1,207 @@
+{
+  "id": "home-cooking",
+  "title": "Cucina di casa",
+  "symbol": "frying.pan",
+  "words": [
+    {
+      "word": "lasagna",
+      "hint": "besciamella"
+    },
+    {
+      "word": "risotto",
+      "hint": "mestolo"
+    },
+    {
+      "word": "polenta",
+      "hint": "paiolo"
+    },
+    {
+      "word": "arancino",
+      "hint": "rosticceria"
+    },
+    {
+      "word": "parmigiana",
+      "hint": "teglia"
+    },
+    {
+      "word": "tortellini",
+      "hint": "Bologna"
+    },
+    {
+      "word": "minestrone",
+      "hint": "verdure"
+    },
+    {
+      "word": "frittata",
+      "hint": "padella"
+    },
+    {
+      "word": "cotoletta",
+      "hint": "Milano"
+    },
+    {
+      "word": "polpette",
+      "hint": "sugo"
+    },
+    {
+      "word": "gnocchi",
+      "hint": "giovedì"
+    },
+    {
+      "word": "carbonara",
+      "hint": "tuorlo"
+    },
+    {
+      "word": "amatriciana",
+      "hint": "bucatini"
+    },
+    {
+      "word": "pesto",
+      "hint": "Genova"
+    },
+    {
+      "word": "ragù",
+      "hint": "macinato"
+    },
+    {
+      "word": "spezzatino",
+      "hint": "cubetti"
+    },
+    {
+      "word": "brodo",
+      "hint": "raffreddore"
+    },
+    {
+      "word": "pastina",
+      "hint": "febbre"
+    },
+    {
+      "word": "crocchette",
+      "hint": "frittura"
+    },
+    {
+      "word": "supplì",
+      "hint": "Roma"
+    },
+    {
+      "word": "focaccia",
+      "hint": "rosmarino"
+    },
+    {
+      "word": "piadina",
+      "hint": "Romagna"
+    },
+    {
+      "word": "calzone",
+      "hint": "piegato"
+    },
+    {
+      "word": "bruschetta",
+      "hint": "antipasto"
+    },
+    {
+      "word": "caponata",
+      "hint": "agrodolce"
+    },
+    {
+      "word": "vitello tonnato",
+      "hint": "salsa"
+    },
+    {
+      "word": "caprese",
+      "hint": "estate"
+    },
+    {
+      "word": "involtini",
+      "hint": "stuzzicadenti"
+    },
+    {
+      "word": "arrosto",
+      "hint": "domenica"
+    },
+    {
+      "word": "bollito",
+      "hint": "inverno"
+    },
+    {
+      "word": "peperonata",
+      "hint": "contorno"
+    },
+    {
+      "word": "tiramisù",
+      "hint": "caffè"
+    },
+    {
+      "word": "panna cotta",
+      "hint": "caramello"
+    },
+    {
+      "word": "crostata",
+      "hint": "nonna"
+    },
+    {
+      "word": "ciambellone",
+      "hint": "colazione"
+    },
+    {
+      "word": "cannelloni",
+      "hint": "tubo"
+    },
+    {
+      "word": "ravioli",
+      "hint": "ripieno"
+    },
+    {
+      "word": "tagliatelle",
+      "hint": "mattarello"
+    },
+    {
+      "word": "orecchiette",
+      "hint": "Puglia"
+    },
+    {
+      "word": "polpettone",
+      "hint": "fetta"
+    },
+    {
+      "word": "cotechino",
+      "hint": "lenticchie"
+    },
+    {
+      "word": "zuppa",
+      "hint": "cucchiaio"
+    },
+    {
+      "word": "tramezzino",
+      "hint": "bar"
+    },
+    {
+      "word": "fritto misto",
+      "hint": "sagra"
+    },
+    {
+      "word": "macedonia",
+      "hint": "ciotola"
+    },
+    {
+      "word": "cappelletti",
+      "hint": "brodo"
+    },
+    {
+      "word": "cannolo",
+      "hint": "Sicilia"
+    },
+    {
+      "word": "babà",
+      "hint": "Napoli"
+    },
+    {
+      "word": "budino",
+      "hint": "cucchiaino"
+    },
+    {
+      "word": "purè",
+      "hint": "forchetta"
+    }
+  ]
+}

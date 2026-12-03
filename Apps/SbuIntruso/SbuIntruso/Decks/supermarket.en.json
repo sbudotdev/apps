@@ -1,0 +1,207 @@
+{
+  "id": "supermarket",
+  "title": "Supermarket",
+  "symbol": "cart",
+  "words": [
+    {
+      "word": "shopping cart",
+      "hint": "squeaky"
+    },
+    {
+      "word": "shopping basket",
+      "hint": "arm"
+    },
+    {
+      "word": "checkout",
+      "hint": "line"
+    },
+    {
+      "word": "receipt",
+      "hint": "crumpled"
+    },
+    {
+      "word": "aisle",
+      "hint": "number"
+    },
+    {
+      "word": "barcode",
+      "hint": "beep"
+    },
+    {
+      "word": "shopping list",
+      "hint": "pen"
+    },
+    {
+      "word": "reusable bag",
+      "hint": "trunk"
+    },
+    {
+      "word": "conveyor belt",
+      "hint": "moving"
+    },
+    {
+      "word": "self-checkout",
+      "hint": "scan"
+    },
+    {
+      "word": "frozen section",
+      "hint": "glass doors"
+    },
+    {
+      "word": "deli counter",
+      "hint": "slices"
+    },
+    {
+      "word": "bakery section",
+      "hint": "warm"
+    },
+    {
+      "word": "produce section",
+      "hint": "mist"
+    },
+    {
+      "word": "automatic doors",
+      "hint": "sensor"
+    },
+    {
+      "word": "loyalty card",
+      "hint": "points"
+    },
+    {
+      "word": "free sample",
+      "hint": "toothpick"
+    },
+    {
+      "word": "special offer",
+      "hint": "flyer"
+    },
+    {
+      "word": "toilet paper",
+      "hint": "roll"
+    },
+    {
+      "word": "paper towels",
+      "hint": "spill"
+    },
+    {
+      "word": "dish soap",
+      "hint": "lemon"
+    },
+    {
+      "word": "laundry detergent",
+      "hint": "stain"
+    },
+    {
+      "word": "bleach",
+      "hint": "pool"
+    },
+    {
+      "word": "sponge",
+      "hint": "scrub"
+    },
+    {
+      "word": "trash bags",
+      "hint": "curb"
+    },
+    {
+      "word": "aluminum foil",
+      "hint": "shiny"
+    },
+    {
+      "word": "plastic wrap",
+      "hint": "see-through"
+    },
+    {
+      "word": "napkins",
+      "hint": "lap"
+    },
+    {
+      "word": "shampoo",
+      "hint": "lather"
+    },
+    {
+      "word": "conditioner",
+      "hint": "silky"
+    },
+    {
+      "word": "soap",
+      "hint": "slippery"
+    },
+    {
+      "word": "diapers",
+      "hint": "toddler"
+    },
+    {
+      "word": "cat food",
+      "hint": "meow"
+    },
+    {
+      "word": "dog food",
+      "hint": "bowl"
+    },
+    {
+      "word": "cotton balls",
+      "hint": "soft"
+    },
+    {
+      "word": "air freshener",
+      "hint": "lavender"
+    },
+    {
+      "word": "express lane",
+      "hint": "hurry"
+    },
+    {
+      "word": "bag of ice",
+      "hint": "cooler"
+    },
+    {
+      "word": "wet floor sign",
+      "hint": "mop"
+    },
+    {
+      "word": "loudspeaker",
+      "hint": "announcement"
+    },
+    {
+      "word": "rubber gloves",
+      "hint": "cleaning"
+    },
+    {
+      "word": "kitty litter",
+      "hint": "scoop"
+    },
+    {
+      "word": "paper plates",
+      "hint": "picnic"
+    },
+    {
+      "word": "straws",
+      "hint": "milkshake"
+    },
+    {
+      "word": "toilet cleaner",
+      "hint": "bathroom"
+    },
+    {
+      "word": "fabric softener",
+      "hint": "fluffy"
+    },
+    {
+      "word": "hand sanitizer",
+      "hint": "germs"
+    },
+    {
+      "word": "mouthwash",
+      "hint": "gargle"
+    },
+    {
+      "word": "glass cleaner",
+      "hint": "window"
+    },
+    {
+      "word": "baby wipes",
+      "hint": "sticky hands"
+    }
+  ]
+}

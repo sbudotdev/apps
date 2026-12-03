@@ -1,0 +1,207 @@
+{
+  "id": "sports",
+  "title": "Sports",
+  "symbol": "sportscourt",
+  "words": [
+    {
+      "word": "soccer",
+      "hint": "pitch"
+    },
+    {
+      "word": "rugby",
+      "hint": "scrum"
+    },
+    {
+      "word": "basketball",
+      "hint": "hoop"
+    },
+    {
+      "word": "tennis",
+      "hint": "court"
+    },
+    {
+      "word": "baseball",
+      "hint": "diamond"
+    },
+    {
+      "word": "volleyball",
+      "hint": "beach"
+    },
+    {
+      "word": "swimming",
+      "hint": "lanes"
+    },
+    {
+      "word": "running",
+      "hint": "track"
+    },
+    {
+      "word": "cycling",
+      "hint": "jersey"
+    },
+    {
+      "word": "golf",
+      "hint": "caddie"
+    },
+    {
+      "word": "hockey",
+      "hint": "ice"
+    },
+    {
+      "word": "karate",
+      "hint": "black belt"
+    },
+    {
+      "word": "gymnastics",
+      "hint": "cartwheel"
+    },
+    {
+      "word": "ice skating",
+      "hint": "rink"
+    },
+    {
+      "word": "skateboarding",
+      "hint": "ramp"
+    },
+    {
+      "word": "bowling",
+      "hint": "strike"
+    },
+    {
+      "word": "badminton",
+      "hint": "garden"
+    },
+    {
+      "word": "table tennis",
+      "hint": "basement"
+    },
+    {
+      "word": "cricket",
+      "hint": "tea break"
+    },
+    {
+      "word": "racket",
+      "hint": "grip"
+    },
+    {
+      "word": "goal",
+      "hint": "net"
+    },
+    {
+      "word": "referee",
+      "hint": "whistle"
+    },
+    {
+      "word": "coach",
+      "hint": "clipboard"
+    },
+    {
+      "word": "goalkeeper",
+      "hint": "gloves"
+    },
+    {
+      "word": "trophy",
+      "hint": "shelf"
+    },
+    {
+      "word": "medal",
+      "hint": "podium"
+    },
+    {
+      "word": "stadium",
+      "hint": "crowd"
+    },
+    {
+      "word": "scoreboard",
+      "hint": "points"
+    },
+    {
+      "word": "shin guards",
+      "hint": "kick"
+    },
+    {
+      "word": "finish line",
+      "hint": "tape"
+    },
+    {
+      "word": "relay",
+      "hint": "baton"
+    },
+    {
+      "word": "marathon",
+      "hint": "miles"
+    },
+    {
+      "word": "high jump",
+      "hint": "mattress"
+    },
+    {
+      "word": "long jump",
+      "hint": "sandpit"
+    },
+    {
+      "word": "hurdles",
+      "hint": "leap"
+    },
+    {
+      "word": "dumbbell",
+      "hint": "muscles"
+    },
+    {
+      "word": "cheerleader",
+      "hint": "pom-poms"
+    },
+    {
+      "word": "home run",
+      "hint": "fence"
+    },
+    {
+      "word": "touchdown",
+      "hint": "helmets"
+    },
+    {
+      "word": "slam dunk",
+      "hint": "rim"
+    },
+    {
+      "word": "penalty",
+      "hint": "spot"
+    },
+    {
+      "word": "puck",
+      "hint": "stick"
+    },
+    {
+      "word": "yoga",
+      "hint": "mat"
+    },
+    {
+      "word": "horse riding",
+      "hint": "stables"
+    },
+    {
+      "word": "rowing",
+      "hint": "river"
+    },
+    {
+      "word": "diving board",
+      "hint": "splash"
+    },
+    {
+      "word": "yellow card",
+      "hint": "foul"
+    },
+    {
+      "word": "halftime",
+      "hint": "oranges"
+    },
+    {
+      "word": "tug of war",
+      "hint": "rope"
+    },
+    {
+      "word": "pole vault",
+      "hint": "bendy"
+    }
+  ]
+}

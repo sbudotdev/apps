@@ -1,0 +1,207 @@
+{
+  "id": "everyday-things",
+  "title": "Oggetti di tutti i giorni",
+  "symbol": "scissors",
+  "words": [
+    {
+      "word": "chiavi",
+      "hint": "porta"
+    },
+    {
+      "word": "ombrello",
+      "hint": "pioggia"
+    },
+    {
+      "word": "portafoglio",
+      "hint": "tasca"
+    },
+    {
+      "word": "orologio",
+      "hint": "lancette"
+    },
+    {
+      "word": "spazzolino",
+      "hint": "dentifricio"
+    },
+    {
+      "word": "dentifricio",
+      "hint": "tubetto"
+    },
+    {
+      "word": "pettine",
+      "hint": "nodi"
+    },
+    {
+      "word": "spazzola",
+      "hint": "capelli"
+    },
+    {
+      "word": "phon",
+      "hint": "aria calda"
+    },
+    {
+      "word": "sapone",
+      "hint": "mani"
+    },
+    {
+      "word": "shampoo",
+      "hint": "doccia"
+    },
+    {
+      "word": "asciugamano",
+      "hint": "bagno"
+    },
+    {
+      "word": "fazzoletto",
+      "hint": "raffreddore"
+    },
+    {
+      "word": "candela",
+      "hint": "buio"
+    },
+    {
+      "word": "torcia",
+      "hint": "grotta"
+    },
+    {
+      "word": "pila",
+      "hint": "telecomando"
+    },
+    {
+      "word": "forcina",
+      "hint": "chignon"
+    },
+    {
+      "word": "sveglia",
+      "hint": "comodino"
+    },
+    {
+      "word": "spago",
+      "hint": "nodo"
+    },
+    {
+      "word": "ago",
+      "hint": "filo"
+    },
+    {
+      "word": "ditale",
+      "hint": "cucito"
+    },
+    {
+      "word": "spilla",
+      "hint": "giacca"
+    },
+    {
+      "word": "molletta",
+      "hint": "stendino"
+    },
+    {
+      "word": "gruccia",
+      "hint": "armadio"
+    },
+    {
+      "word": "ferro da stiro",
+      "hint": "pieghe"
+    },
+    {
+      "word": "cerotto",
+      "hint": "graffio"
+    },
+    {
+      "word": "nastro adesivo",
+      "hint": "pacco"
+    },
+    {
+      "word": "lima",
+      "hint": "unghie"
+    },
+    {
+      "word": "pinzetta",
+      "hint": "sopracciglia"
+    },
+    {
+      "word": "rasoio",
+      "hint": "schiuma"
+    },
+    {
+      "word": "deodorante",
+      "hint": "ascelle"
+    },
+    {
+      "word": "profumo",
+      "hint": "spruzzo"
+    },
+    {
+      "word": "fiammifero",
+      "hint": "scatola"
+    },
+    {
+      "word": "lampadina",
+      "hint": "interruttore"
+    },
+    {
+      "word": "prolunga",
+      "hint": "presa"
+    },
+    {
+      "word": "busta",
+      "hint": "francobollo"
+    },
+    {
+      "word": "calendario",
+      "hint": "mesi"
+    },
+    {
+      "word": "agenda",
+      "hint": "appuntamenti"
+    },
+    {
+      "word": "termometro",
+      "hint": "febbre"
+    },
+    {
+      "word": "borsa dell'acqua calda",
+      "hint": "letto"
+    },
+    {
+      "word": "tappi per le orecchie",
+      "hint": "rumore"
+    },
+    {
+      "word": "spazzatura",
+      "hint": "bidone"
+    },
+    {
+      "word": "ventaglio",
+      "hint": "caldo"
+    },
+    {
+      "word": "ciuccio",
+      "hint": "neonato"
+    },
+    {
+      "word": "pannolino",
+      "hint": "fasciatoio"
+    },
+    {
+      "word": "specchietto",
+      "hint": "borsetta"
+    },
+    {
+      "word": "smalto",
+      "hint": "colore"
+    },
+    {
+      "word": "elastico per capelli",
+      "hint": "polso"
+    },
+    {
+      "word": "salvietta",
+      "hint": "bagnato"
+    },
+    {
+      "word": "portachiavi",
+      "hint": "anello"
+    }
+  ]
+}

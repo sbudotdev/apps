@@ -1,0 +1,207 @@
+{
+  "id": "technology",
+  "title": "Tecnologia",
+  "symbol": "desktopcomputer",
+  "words": [
+    {
+      "word": "computer",
+      "hint": "scrivania"
+    },
+    {
+      "word": "portatile",
+      "hint": "zaino"
+    },
+    {
+      "word": "cellulare",
+      "hint": "squillo"
+    },
+    {
+      "word": "tablet",
+      "hint": "disegnare"
+    },
+    {
+      "word": "televisione",
+      "hint": "canali"
+    },
+    {
+      "word": "telecomando",
+      "hint": "divano"
+    },
+    {
+      "word": "stampante",
+      "hint": "foglio"
+    },
+    {
+      "word": "mouse",
+      "hint": "tappetino"
+    },
+    {
+      "word": "tastiera",
+      "hint": "lettere"
+    },
+    {
+      "word": "schermo",
+      "hint": "luminosità"
+    },
+    {
+      "word": "auricolari",
+      "hint": "custodia"
+    },
+    {
+      "word": "caricabatterie",
+      "hint": "presa"
+    },
+    {
+      "word": "cavo",
+      "hint": "spina"
+    },
+    {
+      "word": "chiavetta",
+      "hint": "file"
+    },
+    {
+      "word": "internet",
+      "hint": "ricerca"
+    },
+    {
+      "word": "wifi",
+      "hint": "password"
+    },
+    {
+      "word": "password",
+      "hint": "segreto"
+    },
+    {
+      "word": "email",
+      "hint": "posta"
+    },
+    {
+      "word": "messaggio",
+      "hint": "notifica"
+    },
+    {
+      "word": "videogioco",
+      "hint": "livello"
+    },
+    {
+      "word": "joystick",
+      "hint": "levetta"
+    },
+    {
+      "word": "console",
+      "hint": "controller"
+    },
+    {
+      "word": "app",
+      "hint": "icona"
+    },
+    {
+      "word": "sito",
+      "hint": "indirizzo"
+    },
+    {
+      "word": "drone",
+      "hint": "volare"
+    },
+    {
+      "word": "fotocamera",
+      "hint": "flash"
+    },
+    {
+      "word": "selfie",
+      "hint": "braccio"
+    },
+    {
+      "word": "videochiamata",
+      "hint": "nonni"
+    },
+    {
+      "word": "smartwatch",
+      "hint": "passi"
+    },
+    {
+      "word": "radio",
+      "hint": "antenna"
+    },
+    {
+      "word": "proiettore",
+      "hint": "parete"
+    },
+    {
+      "word": "emoji",
+      "hint": "faccina"
+    },
+    {
+      "word": "telecamera",
+      "hint": "riprese"
+    },
+    {
+      "word": "aggiornamento",
+      "hint": "attesa"
+    },
+    {
+      "word": "download",
+      "hint": "barra"
+    },
+    {
+      "word": "bluetooth",
+      "hint": "collegare"
+    },
+    {
+      "word": "codice qr",
+      "hint": "menu"
+    },
+    {
+      "word": "navigatore",
+      "hint": "strada"
+    },
+    {
+      "word": "satellite",
+      "hint": "orbita"
+    },
+    {
+      "word": "chat",
+      "hint": "gruppo"
+    },
+    {
+      "word": "profilo",
+      "hint": "avatar"
+    },
+    {
+      "word": "link",
+      "hint": "clic"
+    },
+    {
+      "word": "virus",
+      "hint": "allarme"
+    },
+    {
+      "word": "memoria",
+      "hint": "spazio"
+    },
+    {
+      "word": "nome utente",
+      "hint": "accesso"
+    },
+    {
+      "word": "batteria scarica",
+      "hint": "rosso"
+    },
+    {
+      "word": "assistente vocale",
+      "hint": "domande"
+    },
+    {
+      "word": "webcam",
+      "hint": "riunione"
+    },
+    {
+      "word": "lettore cd",
+      "hint": "cassetto"
+    },
+    {
+      "word": "pixel",
+      "hint": "quadratini"
+    }
+  ]
+}

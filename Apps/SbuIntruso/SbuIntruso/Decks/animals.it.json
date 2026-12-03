@@ -1,0 +1,207 @@
+{
+  "id": "animals",
+  "title": "Animali",
+  "symbol": "pawprint",
+  "words": [
+    {
+      "word": "cane",
+      "hint": "guinzaglio"
+    },
+    {
+      "word": "gatto",
+      "hint": "fusa"
+    },
+    {
+      "word": "cavallo",
+      "hint": "zoccoli"
+    },
+    {
+      "word": "mucca",
+      "hint": "pascolo"
+    },
+    {
+      "word": "maiale",
+      "hint": "fango"
+    },
+    {
+      "word": "pecora",
+      "hint": "lana"
+    },
+    {
+      "word": "capra",
+      "hint": "rupe"
+    },
+    {
+      "word": "gallina",
+      "hint": "pollaio"
+    },
+    {
+      "word": "coniglio",
+      "hint": "orecchie"
+    },
+    {
+      "word": "topo",
+      "hint": "trappola"
+    },
+    {
+      "word": "leone",
+      "hint": "criniera"
+    },
+    {
+      "word": "tigre",
+      "hint": "strisce"
+    },
+    {
+      "word": "elefante",
+      "hint": "zanne"
+    },
+    {
+      "word": "giraffa",
+      "hint": "macchie"
+    },
+    {
+      "word": "zebra",
+      "hint": "savana"
+    },
+    {
+      "word": "scimmia",
+      "hint": "liana"
+    },
+    {
+      "word": "orso",
+      "hint": "letargo"
+    },
+    {
+      "word": "lupo",
+      "hint": "branco"
+    },
+    {
+      "word": "volpe",
+      "hint": "astuta"
+    },
+    {
+      "word": "scoiattolo",
+      "hint": "nocciola"
+    },
+    {
+      "word": "riccio",
+      "hint": "siepe"
+    },
+    {
+      "word": "tartaruga",
+      "hint": "guscio"
+    },
+    {
+      "word": "rana",
+      "hint": "stagno"
+    },
+    {
+      "word": "serpente",
+      "hint": "sibilo"
+    },
+    {
+      "word": "lucertola",
+      "hint": "muretto"
+    },
+    {
+      "word": "coccodrillo",
+      "hint": "palude"
+    },
+    {
+      "word": "ape",
+      "hint": "alveare"
+    },
+    {
+      "word": "farfalla",
+      "hint": "prato"
+    },
+    {
+      "word": "formica",
+      "hint": "briciola"
+    },
+    {
+      "word": "ragno",
+      "hint": "angolo"
+    },
+    {
+      "word": "mosca",
+      "hint": "ronzio"
+    },
+    {
+      "word": "zanzara",
+      "hint": "puntura"
+    },
+    {
+      "word": "coccinella",
+      "hint": "puntini"
+    },
+    {
+      "word": "lumaca",
+      "hint": "lenta"
+    },
+    {
+      "word": "aquila",
+      "hint": "artigli"
+    },
+    {
+      "word": "gufo",
+      "hint": "notte"
+    },
+    {
+      "word": "pappagallo",
+      "hint": "gabbia"
+    },
+    {
+      "word": "piccione",
+      "hint": "piazza"
+    },
+    {
+      "word": "passero",
+      "hint": "grondaia"
+    },
+    {
+      "word": "rondine",
+      "hint": "primavera"
+    },
+    {
+      "word": "canguro",
+      "hint": "Australia"
+    },
+    {
+      "word": "koala",
+      "hint": "eucalipto"
+    },
+    {
+      "word": "panda",
+      "hint": "bambù"
+    },
+    {
+      "word": "cammello",
+      "hint": "deserto"
+    },
+    {
+      "word": "ippopotamo",
+      "hint": "fiume"
+    },
+    {
+      "word": "rinoceronte",
+      "hint": "corno"
+    },
+    {
+      "word": "asino",
+      "hint": "testardo"
+    },
+    {
+      "word": "cervo",
+      "hint": "bosco"
+    },
+    {
+      "word": "pipistrello",
+      "hint": "grotta"
+    },
+    {
+      "word": "gallo",
+      "hint": "alba"
+    }
+  ]
+}

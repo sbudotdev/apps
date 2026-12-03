@@ -1,0 +1,207 @@
+{
+  "id": "city",
+  "title": "City",
+  "symbol": "building.2",
+  "words": [
+    {
+      "word": "bakery",
+      "hint": "croissant"
+    },
+    {
+      "word": "pharmacy",
+      "hint": "medicine"
+    },
+    {
+      "word": "post office",
+      "hint": "stamps"
+    },
+    {
+      "word": "bank",
+      "hint": "savings"
+    },
+    {
+      "word": "library",
+      "hint": "quiet"
+    },
+    {
+      "word": "hospital",
+      "hint": "ambulance"
+    },
+    {
+      "word": "fire station",
+      "hint": "siren"
+    },
+    {
+      "word": "police station",
+      "hint": "handcuffs"
+    },
+    {
+      "word": "museum",
+      "hint": "paintings"
+    },
+    {
+      "word": "movie theater",
+      "hint": "popcorn"
+    },
+    {
+      "word": "park",
+      "hint": "benches"
+    },
+    {
+      "word": "playground",
+      "hint": "slide"
+    },
+    {
+      "word": "sidewalk",
+      "hint": "chalk"
+    },
+    {
+      "word": "streetlight",
+      "hint": "night"
+    },
+    {
+      "word": "fountain",
+      "hint": "coins"
+    },
+    {
+      "word": "statue",
+      "hint": "pigeons"
+    },
+    {
+      "word": "skyscraper",
+      "hint": "elevator"
+    },
+    {
+      "word": "apartment",
+      "hint": "neighbors"
+    },
+    {
+      "word": "town hall",
+      "hint": "mayor"
+    },
+    {
+      "word": "mall",
+      "hint": "escalator"
+    },
+    {
+      "word": "restaurant",
+      "hint": "menu"
+    },
+    {
+      "word": "café",
+      "hint": "latte"
+    },
+    {
+      "word": "bookstore",
+      "hint": "shelves"
+    },
+    {
+      "word": "barbershop",
+      "hint": "haircut"
+    },
+    {
+      "word": "flower shop",
+      "hint": "bouquet"
+    },
+    {
+      "word": "laundromat",
+      "hint": "quarters"
+    },
+    {
+      "word": "gym",
+      "hint": "treadmill"
+    },
+    {
+      "word": "zoo",
+      "hint": "cages"
+    },
+    {
+      "word": "graffiti",
+      "hint": "spray can"
+    },
+    {
+      "word": "billboard",
+      "hint": "highway"
+    },
+    {
+      "word": "alley",
+      "hint": "cats"
+    },
+    {
+      "word": "downtown",
+      "hint": "offices"
+    },
+    {
+      "word": "suburb",
+      "hint": "lawns"
+    },
+    {
+      "word": "construction site",
+      "hint": "crane"
+    },
+    {
+      "word": "fire hydrant",
+      "hint": "dog"
+    },
+    {
+      "word": "manhole",
+      "hint": "sewer"
+    },
+    {
+      "word": "newsstand",
+      "hint": "magazines"
+    },
+    {
+      "word": "farmers market",
+      "hint": "stalls"
+    },
+    {
+      "word": "pet shop",
+      "hint": "puppies"
+    },
+    {
+      "word": "car wash",
+      "hint": "sponges"
+    },
+    {
+      "word": "food truck",
+      "hint": "festival"
+    },
+    {
+      "word": "dry cleaner",
+      "hint": "suits"
+    },
+    {
+      "word": "fire escape",
+      "hint": "stairs outside"
+    },
+    {
+      "word": "bus shelter",
+      "hint": "waiting"
+    },
+    {
+      "word": "rooftop",
+      "hint": "view"
+    },
+    {
+      "word": "dog park",
+      "hint": "frisbee"
+    },
+    {
+      "word": "pizzeria",
+      "hint": "delivery"
+    },
+    {
+      "word": "ice cream parlor",
+      "hint": "sprinkles"
+    },
+    {
+      "word": "parking meter",
+      "hint": "ticket"
+    },
+    {
+      "word": "clock tower",
+      "hint": "noon"
+    }
+  ]
+}

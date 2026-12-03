@@ -1,0 +1,207 @@
+{
+  "id": "supermarket",
+  "title": "Supermercato",
+  "symbol": "cart",
+  "words": [
+    {
+      "word": "carrello",
+      "hint": "ruote"
+    },
+    {
+      "word": "cestello",
+      "hint": "braccio"
+    },
+    {
+      "word": "cassa",
+      "hint": "coda"
+    },
+    {
+      "word": "scontrino",
+      "hint": "uscita"
+    },
+    {
+      "word": "sacchetto",
+      "hint": "manici"
+    },
+    {
+      "word": "banco frigo",
+      "hint": "freddo"
+    },
+    {
+      "word": "surgelati",
+      "hint": "gelo"
+    },
+    {
+      "word": "salumeria",
+      "hint": "affettatrice"
+    },
+    {
+      "word": "ortofrutta",
+      "hint": "bilancia"
+    },
+    {
+      "word": "cartellino",
+      "hint": "prezzo"
+    },
+    {
+      "word": "codice a barre",
+      "hint": "lettore"
+    },
+    {
+      "word": "offerta",
+      "hint": "convenienza"
+    },
+    {
+      "word": "volantino",
+      "hint": "sconti"
+    },
+    {
+      "word": "scaffale",
+      "hint": "ripiani"
+    },
+    {
+      "word": "corsia",
+      "hint": "numero"
+    },
+    {
+      "word": "detersivo",
+      "hint": "lavatrice"
+    },
+    {
+      "word": "ammorbidente",
+      "hint": "bucato"
+    },
+    {
+      "word": "candeggina",
+      "hint": "bianco"
+    },
+    {
+      "word": "spugna",
+      "hint": "piatti"
+    },
+    {
+      "word": "straccio",
+      "hint": "pavimento"
+    },
+    {
+      "word": "sgrassatore",
+      "hint": "fornelli"
+    },
+    {
+      "word": "insetticida",
+      "hint": "zanzare"
+    },
+    {
+      "word": "carta igienica",
+      "hint": "rotolo"
+    },
+    {
+      "word": "carta da cucina",
+      "hint": "asciugare"
+    },
+    {
+      "word": "tovaglioli",
+      "hint": "tavola"
+    },
+    {
+      "word": "pellicola",
+      "hint": "avanzi"
+    },
+    {
+      "word": "carta stagnola",
+      "hint": "forno"
+    },
+    {
+      "word": "cibo per gatti",
+      "hint": "scatoletta"
+    },
+    {
+      "word": "cibo per cani",
+      "hint": "ciotola"
+    },
+    {
+      "word": "lista della spesa",
+      "hint": "frigorifero"
+    },
+    {
+      "word": "carta fedeltà",
+      "hint": "punti"
+    },
+    {
+      "word": "raccolta punti",
+      "hint": "catalogo"
+    },
+    {
+      "word": "numeretto",
+      "hint": "banco"
+    },
+    {
+      "word": "porta automatica",
+      "hint": "sensore"
+    },
+    {
+      "word": "vaschetta",
+      "hint": "polistirolo"
+    },
+    {
+      "word": "pescheria",
+      "hint": "ghiaccio"
+    },
+    {
+      "word": "scadenza",
+      "hint": "calendario"
+    },
+    {
+      "word": "confezione",
+      "hint": "cartone"
+    },
+    {
+      "word": "assaggio",
+      "hint": "stecchino"
+    },
+    {
+      "word": "magazzino",
+      "hint": "camion"
+    },
+    {
+      "word": "gettone",
+      "hint": "catenella"
+    },
+    {
+      "word": "annuncio",
+      "hint": "altoparlante"
+    },
+    {
+      "word": "nastro della cassa",
+      "hint": "divisorio"
+    },
+    {
+      "word": "bagnoschiuma",
+      "hint": "vasca"
+    },
+    {
+      "word": "anticalcare",
+      "hint": "rubinetto"
+    },
+    {
+      "word": "cassa automatica",
+      "hint": "schermo"
+    },
+    {
+      "word": "reparto casalinghi",
+      "hint": "pentole"
+    },
+    {
+      "word": "reparto giocattoli",
+      "hint": "bambini"
+    },
+    {
+      "word": "bollino",
+      "hint": "raccolta"
+    },
+    {
+      "word": "spesa a domicilio",
+      "hint": "consegna"
+    }
+  ]
+}

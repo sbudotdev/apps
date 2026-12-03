@@ -1,0 +1,207 @@
+{
+  "id": "jobs",
+  "title": "Jobs",
+  "symbol": "briefcase",
+  "words": [
+    {
+      "word": "teacher",
+      "hint": "red pen"
+    },
+    {
+      "word": "doctor",
+      "hint": "waiting room"
+    },
+    {
+      "word": "nurse",
+      "hint": "night shift"
+    },
+    {
+      "word": "firefighter",
+      "hint": "ladder"
+    },
+    {
+      "word": "police officer",
+      "hint": "badge"
+    },
+    {
+      "word": "chef",
+      "hint": "tall hat"
+    },
+    {
+      "word": "baker",
+      "hint": "dough"
+    },
+    {
+      "word": "farmer",
+      "hint": "tractor"
+    },
+    {
+      "word": "pilot",
+      "hint": "cockpit"
+    },
+    {
+      "word": "astronaut",
+      "hint": "space station"
+    },
+    {
+      "word": "dentist",
+      "hint": "drill"
+    },
+    {
+      "word": "vet",
+      "hint": "pets"
+    },
+    {
+      "word": "mechanic",
+      "hint": "oil"
+    },
+    {
+      "word": "plumber",
+      "hint": "leaky pipe"
+    },
+    {
+      "word": "electrician",
+      "hint": "wires"
+    },
+    {
+      "word": "carpenter",
+      "hint": "sawdust"
+    },
+    {
+      "word": "builder",
+      "hint": "bricks"
+    },
+    {
+      "word": "painter",
+      "hint": "overalls"
+    },
+    {
+      "word": "mail carrier",
+      "hint": "parcels"
+    },
+    {
+      "word": "librarian",
+      "hint": "shush"
+    },
+    {
+      "word": "waiter",
+      "hint": "order"
+    },
+    {
+      "word": "hairdresser",
+      "hint": "salon"
+    },
+    {
+      "word": "fisherman",
+      "hint": "bait"
+    },
+    {
+      "word": "gardener",
+      "hint": "hose"
+    },
+    {
+      "word": "scientist",
+      "hint": "lab"
+    },
+    {
+      "word": "judge",
+      "hint": "courtroom"
+    },
+    {
+      "word": "lawyer",
+      "hint": "case"
+    },
+    {
+      "word": "architect",
+      "hint": "blueprint"
+    },
+    {
+      "word": "photographer",
+      "hint": "wedding"
+    },
+    {
+      "word": "actor",
+      "hint": "script"
+    },
+    {
+      "word": "artist",
+      "hint": "studio"
+    },
+    {
+      "word": "writer",
+      "hint": "deadline"
+    },
+    {
+      "word": "journalist",
+      "hint": "newspaper"
+    },
+    {
+      "word": "bus driver",
+      "hint": "timetable"
+    },
+    {
+      "word": "taxi driver",
+      "hint": "meter"
+    },
+    {
+      "word": "zookeeper",
+      "hint": "feeding time"
+    },
+    {
+      "word": "tailor",
+      "hint": "tape measure"
+    },
+    {
+      "word": "janitor",
+      "hint": "mop"
+    },
+    {
+      "word": "detective",
+      "hint": "clues"
+    },
+    {
+      "word": "security guard",
+      "hint": "cameras"
+    },
+    {
+      "word": "pharmacist",
+      "hint": "prescription"
+    },
+    {
+      "word": "programmer",
+      "hint": "code"
+    },
+    {
+      "word": "lifeguard",
+      "hint": "tower"
+    },
+    {
+      "word": "babysitter",
+      "hint": "bedtime"
+    },
+    {
+      "word": "dog walker",
+      "hint": "park"
+    },
+    {
+      "word": "locksmith",
+      "hint": "keys"
+    },
+    {
+      "word": "beekeeper",
+      "hint": "smoke"
+    },
+    {
+      "word": "flight attendant",
+      "hint": "trolley"
+    },
+    {
+      "word": "sailor",
+      "hint": "knots"
+    },
+    {
+      "word": "cowboy",
+      "hint": "ranch"
+    }
+  ]
+}

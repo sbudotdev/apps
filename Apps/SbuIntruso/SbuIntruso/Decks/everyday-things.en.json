@@ -1,0 +1,207 @@
+{
+  "id": "everyday-things",
+  "title": "Everyday things",
+  "symbol": "scissors",
+  "words": [
+    {
+      "word": "key",
+      "hint": "lock"
+    },
+    {
+      "word": "wallet",
+      "hint": "leather"
+    },
+    {
+      "word": "umbrella",
+      "hint": "rain"
+    },
+    {
+      "word": "glasses",
+      "hint": "blurry"
+    },
+    {
+      "word": "comb",
+      "hint": "teeth"
+    },
+    {
+      "word": "hairbrush",
+      "hint": "tangles"
+    },
+    {
+      "word": "toothbrush",
+      "hint": "sink"
+    },
+    {
+      "word": "toothpaste",
+      "hint": "mint"
+    },
+    {
+      "word": "tissue",
+      "hint": "cold"
+    },
+    {
+      "word": "envelope",
+      "hint": "stamp"
+    },
+    {
+      "word": "newspaper",
+      "hint": "headlines"
+    },
+    {
+      "word": "magazine",
+      "hint": "waiting room"
+    },
+    {
+      "word": "book",
+      "hint": "shelf"
+    },
+    {
+      "word": "diary",
+      "hint": "secrets"
+    },
+    {
+      "word": "flashlight",
+      "hint": "blackout"
+    },
+    {
+      "word": "hammer",
+      "hint": "nail"
+    },
+    {
+      "word": "screwdriver",
+      "hint": "toolbox"
+    },
+    {
+      "word": "tape measure",
+      "hint": "inches"
+    },
+    {
+      "word": "padlock",
+      "hint": "locker"
+    },
+    {
+      "word": "hanger",
+      "hint": "closet"
+    },
+    {
+      "word": "clothespin",
+      "hint": "wind"
+    },
+    {
+      "word": "safety pin",
+      "hint": "diaper"
+    },
+    {
+      "word": "needle",
+      "hint": "haystack"
+    },
+    {
+      "word": "thread",
+      "hint": "spool"
+    },
+    {
+      "word": "rubber band",
+      "hint": "stretch"
+    },
+    {
+      "word": "sticky note",
+      "hint": "reminder"
+    },
+    {
+      "word": "paper clip",
+      "hint": "office"
+    },
+    {
+      "word": "hair tie",
+      "hint": "ponytail"
+    },
+    {
+      "word": "nail clipper",
+      "hint": "snip"
+    },
+    {
+      "word": "lip balm",
+      "hint": "chapped"
+    },
+    {
+      "word": "perfume",
+      "hint": "spray"
+    },
+    {
+      "word": "deodorant",
+      "hint": "gym bag"
+    },
+    {
+      "word": "cotton swab",
+      "hint": "ear"
+    },
+    {
+      "word": "handkerchief",
+      "hint": "old-fashioned"
+    },
+    {
+      "word": "earplugs",
+      "hint": "noisy"
+    },
+    {
+      "word": "water bottle",
+      "hint": "refill"
+    },
+    {
+      "word": "alarm clock",
+      "hint": "snooze"
+    },
+    {
+      "word": "light bulb",
+      "hint": "idea"
+    },
+    {
+      "word": "bobby pin",
+      "hint": "bun"
+    },
+    {
+      "word": "razor",
+      "hint": "shave"
+    },
+    {
+      "word": "hairdryer",
+      "hint": "salon"
+    },
+    {
+      "word": "nail file",
+      "hint": "manicure"
+    },
+    {
+      "word": "stamp",
+      "hint": "post office"
+    },
+    {
+      "word": "flyswatter",
+      "hint": "buzz"
+    },
+    {
+      "word": "magnifying glass",
+      "hint": "detective"
+    },
+    {
+      "word": "sewing kit",
+      "hint": "buttons"
+    },
+    {
+      "word": "mousetrap",
+      "hint": "cheese"
+    },
+    {
+      "word": "shoe polish",
+      "hint": "shine"
+    },
+    {
+      "word": "shoehorn",
+      "hint": "heel"
+    },
+    {
+      "word": "hand mirror",
+      "hint": "makeup"
+    }
+  ]
+}
