@@ -262,5 +262,13 @@
       "it": "Racchetta da padel",
       "en": "Padel racket"
     }
+  },
+  "binder": {
+    "accent": "accent-binder",
+    "subject": "an open three-ring collector's binder with a nine-pocket sleeve page holding blank playing cards",
+    "name": {
+      "it": "Raccoglitore di carte",
+      "en": "Card binder"
+    }
   }
 }
