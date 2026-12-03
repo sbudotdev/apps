@@ -13,19 +13,19 @@
     },
     {
       "word": "banana",
-      "hint": "monkey"
+      "hint": "split"
     },
     {
       "word": "cheese",
-      "hint": "mouse"
+      "hint": "macaroni"
     },
     {
       "word": "egg",
-      "hint": "hen"
+      "hint": "carton"
     },
     {
       "word": "milk",
-      "hint": "cow"
+      "hint": "mustache"
     },
     {
       "word": "butter",
@@ -33,7 +33,7 @@
     },
     {
       "word": "honey",
-      "hint": "bee"
+      "hint": "bear"
     },
     {
       "word": "chocolate",
@@ -45,7 +45,7 @@
     },
     {
       "word": "lemon",
-      "hint": "sour"
+      "hint": "squeeze"
     },
     {
       "word": "orange",
@@ -61,15 +61,15 @@
     },
     {
       "word": "carrot",
-      "hint": "rabbit"
+      "hint": "snowman"
     },
     {
       "word": "onion",
-      "hint": "tears"
+      "hint": "rings"
     },
     {
       "word": "garlic",
-      "hint": "vampire"
+      "hint": "breath"
     },
     {
       "word": "rice",
@@ -89,7 +89,7 @@
     },
     {
       "word": "cake",
-      "hint": "candles"
+      "hint": "frosting"
     },
     {
       "word": "ice cream",
@@ -125,7 +125,7 @@
     },
     {
       "word": "watermelon",
-      "hint": "seeds"
+      "hint": "porch"
     },
     {
       "word": "cherry",
@@ -145,7 +145,7 @@
     },
     {
       "word": "popcorn",
-      "hint": "cinema"
+      "hint": "movies"
     },
     {
       "word": "jam",
@@ -157,7 +157,7 @@
     },
     {
       "word": "salt",
-      "hint": "sea"
+      "hint": "shaker"
     },
     {
       "word": "pepper",
@@ -181,11 +181,11 @@
     },
     {
       "word": "mushroom",
-      "hint": "forest"
+      "hint": "rain"
     },
     {
       "word": "peas",
-      "hint": "pod"
+      "hint": "frozen bag"
     },
     {
       "word": "beans",
@@ -197,7 +197,7 @@
     },
     {
       "word": "candy",
-      "hint": "dentist"
+      "hint": "trick or treat"
     },
     {
       "word": "pickle",

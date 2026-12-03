@@ -39,6 +39,8 @@ Tutto lo stato (giocatori, impostazioni, storico del sorteggio, gruppi, categori
 - **Un file JSON invece di SwiftData**: sono pochi dati, sempre letti tutti insieme; un file `Codable` è più semplice da testare e non ha migrazioni.
 - **Storico del sorteggio per nome, non per gruppo**: vale anche fra gruppi diversi e senza gruppo salvato.
 - **Niente tentativo dell'intruso in modalità Domanda**: non c'è una parola da indovinare; se il gruppo lo scopre, vince il gruppo.
+- **Con più intrusi si accusa una persona sola**, come dice la spec («tap the accused»): se è un intruso vince il gruppo (salvo il suo tentativo), e la rivelazione mostra comunque tutti gli intrusi. I mazzi hanno un indizio per parola, quindi più intrusi vedono lo stesso indizio, e la preparazione lo dice.
+- **Il timer usa una data di fine assoluta**, fissata quando si apre la discussione: se l'app va in background il conto alla rovescia resta giusto.
 
 In DEBUG gli argomenti `-resetForUITests` (installazione vuota) e `-firstPlayerIsImpostor` (round noto) li usano i test UI.
 

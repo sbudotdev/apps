@@ -21,11 +21,12 @@ Le parole sono il cuore del gioco e la cosa che le altre app fanno pagare. Le sc
 
 ## Regole per le parole
 
-1. **50 parole per categoria**, comuni: un ragazzo di 10 anni le conosce. Contenuti 4+: niente alcol, armi, sesso, politica, religione, morte, droghe.
+1. **50 parole per categoria**, comuni: un ragazzo di 10 anni le conosce. Contenuti 4+: niente alcol, armi, sesso, politica, religione, morte, droghe. Le feste del calendario (Natale, Pasqua, Halloween, Thanksgiving) restano: si giocano come ricorrenze, non come religione.
 2. Niente marchi, persone vere, titoli di film, libri, canzoni o giochi, personaggi protetti (niente Pinocchio di Disney, Pokémon, Lego, Barbie).
-3. Parole in minuscolo, al singolare quando si può, senza articolo. Al massimo 24 caratteri. Le parole di più termini vanno bene («ferro da stiro», «ice cream»).
+3. Parole in minuscolo, anche i nomi delle feste («natale», «christmas»; in inglese resta maiuscolo solo il pronome «I», come in «I spy»), al singolare quando si può, senza articolo. Al massimo 24 caratteri. Le parole di più termini vanno bene («ferro da stiro», «ice cream»).
 4. **Una parola non si ripete nella stessa lingua**, nemmeno in categorie diverse: controlla gli altri file prima di usarla.
-5. **L'inglese non è una traduzione.** Stessi id di categoria, ma parole del posto, americane o inglesi: «s'more» sì, «arancino» no.
+5. **L'inglese non è una traduzione**, né nelle parole né negli indizi. Stessi id di categoria, ma parole e associazioni del posto, americane o inglesi: «s'more» sì, «arancino» no; «popcorn» → «movies», non «cinema» tradotto da «cinema».
+6. Nello stesso mazzo niente quasi sinonimi che al tavolo non si distinguono («bambola» e «bambolotto», «burattino» e «marionetta»): tienine una.
 
 ## Regole per l'indizio
 

@@ -51,7 +51,7 @@
   },
   {
     "id": "q011",
-    "crew": "In che stagione sei nato?",
+    "crew": "In che stagione compi gli anni?",
     "impostor": "Qual è la stagione che ti piace di meno?"
   },
   {
@@ -352,7 +352,7 @@
   {
     "id": "q071",
     "crew": "Quante volte hai preso l'aereo?",
-    "impostor": "Quante volte sei caduto dalla bici?"
+    "impostor": "Quante cadute dalla bici ricordi?"
   },
   {
     "id": "q072",

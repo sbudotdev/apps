@@ -7,7 +7,15 @@ struct DiscussionView: View {
     let round: Round
     /// 0 when the timer is off.
     let minutes: Int
-    @State private var end = Date.distantFuture
+    /// An absolute end: the countdown stays right if the app goes to the background.
+    @State private var end: Date
+
+    init(store: GameStore, round: Round, minutes: Int) {
+        self.store = store
+        self.round = round
+        self.minutes = minutes
+        _end = State(initialValue: .now.addingTimeInterval(Double(minutes * 60)))
+    }
 
     private var firstSpeaker: String { round.players[round.firstSpeaker] }
 
@@ -34,6 +42,5 @@ struct DiscussionView: View {
                 .controlSize(.large)
                 .accessibilityIdentifier("vote")
         }
-        .onAppear { end = .now.addingTimeInterval(Double(minutes * 60)) }
     }
 }

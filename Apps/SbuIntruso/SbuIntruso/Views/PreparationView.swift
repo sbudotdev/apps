@@ -96,7 +96,7 @@ struct PreparationView: View {
     }
 
     private var game: some View {
-        Section("Partita") {
+        Section {
             Picker("Modalità", selection: $store.state.settings.mode) {
                 Text("Parola").tag(RoundSettings.Mode.word)
                 Text("Domanda").tag(RoundSettings.Mode.question)
@@ -119,6 +119,13 @@ struct PreparationView: View {
                 ForEach(1...10, id: \.self) { minutes in
                     Text(Duration.seconds(minutes * 60).formatted(.units(allowed: [.minutes], width: .abbreviated))).tag(minutes)
                 }
+            }
+        } header: {
+            Text("Partita")
+        } footer: {
+            // Each bundled word has one hint, so several impostors share it (spec: the setting says so).
+            if settings.mode == .word && settings.showsHint && settings.impostors > 1 {
+                Text("Con più intrusi, l'indizio è lo stesso per tutti.")
             }
         }
     }
