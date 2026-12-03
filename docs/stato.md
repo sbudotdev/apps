@@ -54,7 +54,7 @@ Ogni app è su `main`, tranne ZTL. "Prossimo passo" è l'unica cosa che sblocca 
 |---|---|
 | Shrink, Grid, Tidy, Libretto | test sul device, record ASC, TestFlight |
 | Meds | test del task in background sul device, record ASC, TestFlight |
-| Intruso (gioco) | icona definitiva con Gemini (credito finito), campione di due categorie per lingua approvato da Matteo, record ASC, pagina sul sito; codice in [SBU-523](/SBU/issues/SBU-523) |
+| Intruso (gioco) | record ASC, pagina sul sito, prova sul telefono; codice in [SBU-523](/SBU/issues/SBU-523) |
 | Remote | prova su una TV vera, richiesta entitlement multicast (Matteo, `docs/remote-multicast-entitlement.md`), record ASC |
 
 ### Pianificate, non iniziate

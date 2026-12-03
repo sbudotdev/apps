@@ -46,6 +46,4 @@ In DEBUG gli argomenti `-resetForUITests` (installazione vuota) e `-firstPlayerI
 
 ## Da fare prima dell'invio
 
-- Icona: quella nel repo è un'incisione provvisoria disegnata a mano (`Design/icons/source/sbu-intruso.png`), perché Gemini ha risposto 402. Rigenerarla con `python3 Tools/make_icons.py intruso --generate --appiconset … --artwork … --inverse …` quando il credito torna.
-- Matteo approva un campione di due categorie per lingua (regola «le idee passano da Matteo», `research/niches/impostore.md` §8).
 - Record su App Store Connect (`fastlane create_app`, login di Matteo), pagina sul sito, invio ad Apple con la sua approvazione; nota per la review in `research/niches/impostore.md` §9.
