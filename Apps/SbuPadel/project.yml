@@ -105,6 +105,13 @@ schemes:
         SbuPadel: all
     test:
       targets: [SbuPadelTests, SbuPadelUITests]
+  # The App Store screenshots, for fastlane snapshot.
+  SbuPadelSnapshots:
+    build:
+      targets:
+        SbuPadel: all
+    test:
+      targets: [SbuPadelUITests]
   # The Apple Watch app alone, to run it on a watch simulator.
   SbuPadelWatch:
     build:

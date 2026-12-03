@@ -1,0 +1,16 @@
+Keep the score of your padel match from Apple Watch or iPhone: tap the half of the pair that won the point.
+
+- Two large halves, one per pair, easy to hit even at the end of a rally
+- 15, 30, 40, games and best-of-three sets, with a tiebreak to 7 at 6 all
+- At 40 all, choose before you start: golden point or advantages
+- Choose the pair that serves first; the serve then changes on its own, in the tiebreak too
+- Undo the last point as many times as you need
+- On Apple Watch the match is a tennis workout in Health, with duration, heart rate and calories, and the app stays in front while you play
+- A different vibration for a point, a game and a set
+- The score stays saved even if you close the app
+- At the end of the match, the result set by set
+- Light and dark theme, Dynamic Type, VoiceOver
+
+Sbu does one thing: it keeps the score of your padel match.
+
+No subscription. No in-app purchases. No account. No ads. No tracking. Data only on your device.

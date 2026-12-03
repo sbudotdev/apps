@@ -14,6 +14,34 @@ platform :ios do
     run_tests(scheme: "SbuPadel", devices: ["iPhone 17"])
   end
 
+  desc "App Store screenshots of the iPhone (Snapfile), Italian and English"
+  lane :snapshot do
+    capture_screenshots
+  end
+
+  desc "The Apple Watch screenshot, which App Store Connect requires with a Watch app (Tools/watch_screenshots.sh)"
+  lane :watch_snapshot do
+    Dir.chdir("../../..") { sh("Tools/watch_screenshots.sh", "Apps/SbuPadel", "SbuPadelWatch", "dev.sbu.padel.watchkitapp", "SBU_WATCH_DEMO") }
+  end
+
+  desc "The iPhone slides on paper with the icon engraving (Tools/make_screenshots.py)"
+  lane :frames do
+    sh("python3", File.expand_path("../../../Tools/make_screenshots.py", __dir__), "padel")
+  end
+
+  desc "Upload only metadata and framed screenshots to the App Store listing, without a build or submitting"
+  lane :metadata do
+    api_key
+    ensure_review_detail
+    upload_to_app_store(
+      skip_binary_upload: true,
+      submit_for_review: false,
+      force: true,
+      overwrite_screenshots: true,
+      precheck_include_in_app_purchases: false
+    )
+  end
+
   # The App Store Connect API can't create apps, so this lane logs in with the Apple ID in
   # FASTLANE_USER: 2FA the first time, then the session cached in ~/.fastlane/spaceship.
   desc "Register the bundle ID and create the App Store Connect record, Italian primary language"
@@ -31,8 +59,10 @@ platform :ios do
   desc "Build and upload to TestFlight"
   lane :beta do
     api_key
-    increment_build_number(build_number: latest_testflight_build_number + 1, xcodeproj: "SbuPadel.xcodeproj")
-    build_app(scheme: "SbuPadel", export_method: "app-store", xcargs: signing_args)
+    # The build number goes to xcodebuild: increment_build_number (agvtool) writes it as a literal
+    # into the Watch Info.plist, which then stays modified in the worktree (SBU-537).
+    build = latest_testflight_build_number + 1
+    build_app(scheme: "SbuPadel", export_method: "app-store", xcargs: "#{signing_args} CURRENT_PROJECT_VERSION=#{build}")
     upload_to_testflight(skip_waiting_for_build_processing: true)
     internal_testers
   end
@@ -41,6 +71,18 @@ platform :ios do
   def signing_args
     "-allowProvisioningUpdates -authenticationKeyPath #{ENV.fetch("ASC_KEY_PATH")} " \
       "-authenticationKeyID #{ENV.fetch("ASC_KEY_ID")} -authenticationKeyIssuerID #{ENV.fetch("ASC_ISSUER_ID")}"
+  end
+
+  # A first version has no App Review details yet, and deliver fails reading them ("No data",
+  # fastlane#20538): create the empty record first.
+  private_lane :ensure_review_detail do
+    app = Spaceship::ConnectAPI::App.find(CredentialsManager::AppfileConfig.try_fetch_value(:app_identifier))
+    version = app.get_edit_app_store_version
+    begin
+      version.fetch_app_store_review_detail
+    rescue StandardError
+      version.create_app_store_review_detail(attributes: { notes: "No account needed. All data stays on the device." })
+    end
   end
 
   private_lane :api_key do
