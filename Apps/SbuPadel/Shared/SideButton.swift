@@ -59,12 +59,12 @@ struct SideButton: View {
 #Preview("Light") {
     SideButton(side: .us, score: PadelMatch().score, figureSize: SbuTheme.figureWidget) {}
         .frame(width: 180, height: 220)
-        .environment(\.sbuAccent, .steps)
+        .environment(\.sbuAccent, .padel)
 }
 
 #Preview("Dark") {
     SideButton(side: .them, score: PadelMatch().score, figureSize: SbuTheme.figureWidget) {}
         .frame(width: 180, height: 220)
-        .environment(\.sbuAccent, .steps)
+        .environment(\.sbuAccent, .padel)
         .preferredColorScheme(.dark)
 }

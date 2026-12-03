@@ -8,7 +8,11 @@ struct SbuPadelApp: App {
     init() {
         // UI tests start from an empty match.
         if CommandLine.arguments.contains("-resetMatch") { UserDefaults.standard.removeObject(forKey: "match") }
-        _board = State(initialValue: Scoreboard())
+        let board = Scoreboard()
+        // The App Store screenshots: a match in play, or one just won.
+        if CommandLine.arguments.contains("-demoMatch") { board.load(.preview) }
+        if CommandLine.arguments.contains("-demoFinished") { board.load(.finishedPreview) }
+        _board = State(initialValue: board)
     }
 
     var body: some Scene {

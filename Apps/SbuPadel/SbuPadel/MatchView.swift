@@ -85,11 +85,11 @@ struct MatchView: View {
 
 #Preview("Light") {
     MatchView(board: Scoreboard(defaults: UserDefaults(suiteName: "preview")!))
-        .environment(\.sbuAccent, .steps)
+        .environment(\.sbuAccent, .padel)
 }
 
 #Preview("Dark") {
     MatchView(board: Scoreboard(defaults: UserDefaults(suiteName: "preview")!))
-        .environment(\.sbuAccent, .steps)
+        .environment(\.sbuAccent, .padel)
         .preferredColorScheme(.dark)
 }

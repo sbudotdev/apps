@@ -6,8 +6,7 @@ struct RootView: View {
     let board: Scoreboard
 
     var body: some View {
-        // shortcut: borrows Sbu Steps' accent, as there is no accent-padel token yet; add one with the real icon.
-        SbuAppShell("Sbu Padel", slug: "padel", accent: .steps, appIcon: Image(.appIconArtwork)) {
+        SbuAppShell("Sbu Padel", slug: "padel", accent: .padel, appIcon: Image(.appIconArtwork)) {
             MatchView(board: board)
         } settings: {
             EmptyView()
