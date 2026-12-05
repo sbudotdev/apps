@@ -38,12 +38,4 @@ nonisolated enum Symbology: String, Codable, CaseIterable, Sendable {
         default: false
         }
     }
-
-    /// Squares in two dimensions rather than a row of bars.
-    var isTwoDimensional: Bool {
-        switch self {
-        case .qr, .aztec, .dataMatrix, .pdf417: true
-        default: false
-        }
-    }
 }

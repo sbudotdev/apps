@@ -21,9 +21,6 @@ nonisolated struct Tinta: Sendable {
     /// Il valore chiaro, fisso: per la neve, che è sempre bianco carta qualunque sia l'aspetto.
     var lightColor: NSColor { Self.color(light) }
 
-    /// Il valore scuro, fisso.
-    var darkColor: NSColor { Self.color(dark) }
-
     private static func color(_ hex: UInt32) -> NSColor {
         NSColor(
             srgbRed: CGFloat(hex >> 16 & 0xff) / 255,

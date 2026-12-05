@@ -364,7 +364,6 @@ final class SeasonScene: SKScene {
         bolts.append(bolt)
         sky.strikeNow()
     }
-    var boltCount: Int { bolts.count }
 
     /// I pezzi staccati da un mucchio sono foglie o petali interi (non polvere): volano e cadono piano.
     private var piecesAreWhole: Bool { season.pieceSize.upperBound > 4 }
