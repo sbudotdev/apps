@@ -177,11 +177,6 @@ private extension MainView {
         }
     }
 
-    func endInteraction() {
-        drag = nil
-        selectedSlot = nil
-    }
-
     /// Each emptied cell waits a little more the farther it is from the piece that completed its line.
     static func wave(of placement: Placement) -> [Cell: Double] {
         let center = placement.covered.reduce((row: 0.0, column: 0.0)) { sum, cell in

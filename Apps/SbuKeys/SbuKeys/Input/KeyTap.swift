@@ -18,9 +18,6 @@ final class KeyTap {
 
     var isRunning: Bool { port != nil }
 
-    /// Whether Input Monitoring is granted, without asking.
-    static var hasAccess: Bool { CGPreflightListenEventAccess() }
-
     /// Shows the system prompt the first time; later it only answers.
     @discardableResult
     static func requestAccess() -> Bool { CGRequestListenEventAccess() }

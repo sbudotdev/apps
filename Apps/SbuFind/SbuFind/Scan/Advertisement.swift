@@ -4,8 +4,6 @@ import Foundation
 nonisolated struct Advertisement: Equatable, Sendable {
     /// Apple's company identifier in manufacturer data, little-endian.
     static let appleCompanyID: UInt16 = 0x004C
-    /// Core Bluetooth reports 127 when it could not read the signal strength.
-    static let unavailableRSSI = 127
 
     /// The identifier iOS gives this peripheral for this app; it can change when the device rotates its address.
     let id: UUID

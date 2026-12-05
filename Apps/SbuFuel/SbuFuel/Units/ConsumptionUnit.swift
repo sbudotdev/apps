@@ -39,9 +39,6 @@ nonisolated enum ConsumptionUnit: String, CaseIterable, Identifiable, Sendable {
         }
     }
 
-    /// Whether a smaller number means less fuel burned: true only for L/100 km.
-    var lowerIsBetter: Bool { self == .litresPer100Km }
-
     /// The consumption in this unit, from kilometres per litre.
     func value(fromKmPerLitre kmPerLitre: Double) -> Double {
         guard kmPerLitre > 0 else { return 0 }
