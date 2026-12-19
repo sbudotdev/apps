@@ -1080,18 +1080,18 @@
         }
       }
     },
-    "Le carte sono ancora su questo iPhone. Non eliminare l'app: chiudila e riaprila, oppure installa l'aggiornamento più recente.": {
+    "Le carte sono ancora su questo iPhone. Non eliminare l'app. Libera spazio sull'iPhone, poi chiudi e riapri l'app, oppure installa l'aggiornamento più recente.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Your cards are still on this iPhone. Don't delete the app: close it and open it again, or install the latest update."
+            "value": "Your cards are still on this iPhone. Do not delete the app. Free up space on your iPhone, then close and reopen the app, or install the latest update."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le carte sono ancora su questo iPhone. Non eliminare l'app: chiudila e riaprila, oppure installa l'aggiornamento più recente."
+            "value": "Le carte sono ancora su questo iPhone. Non eliminare l'app. Libera spazio sull'iPhone, poi chiudi e riapri l'app, oppure installa l'aggiornamento più recente."
           }
         }
       }

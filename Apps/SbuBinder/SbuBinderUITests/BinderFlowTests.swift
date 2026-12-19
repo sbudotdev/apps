@@ -154,6 +154,36 @@ final class BinderFlowTests: XCTestCase {
     }
 
     @MainActor
+    func testWithoutAFileThereIsNothingToShare() throws {
+        let app = XCUIApplication.binder(.empty)
+        app.element("search").tapWhenReady()
+        let field = app.searchFields.firstMatch
+        field.tapWhenReady()
+        field.typeText("patata\n")
+        // "Potato" could be taken for another card of its set, so its spare copy has no file to go in.
+        let add = app.buttons["Aggiungi una copia di Patata"]
+        add.tapWhenReady()
+        add.tap()
+        XCTAssertEqual(add.value as? String, "2 copie")
+        app.buttons["Chiudi"].tapWhenReady()
+        app.buttons["Fine"].tapWhenReady()
+
+        app.element("export").tapWhenReady()
+        app.element("continue").tapWhenReady()
+        let price = app.textFields["price-Common"]
+        price.tapWhenReady()
+        price.typeText("1")
+        app.element("dismissKeyboard").tapWhenReady()
+        app.element("makeFiles").tapWhenReady()
+        XCTAssertTrue(app.staticTexts["Da inserire a mano"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.navigationBars["Esporta"].exists)
+        XCTAssertFalse(app.element("shareFiles").exists)
+        XCTAssertFalse(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'file CSV'")).firstMatch.exists)
+        try app.audit()
+        shot(app, "12-by-hand-only")
+    }
+
+    @MainActor
     private func shot(_ app: XCUIApplication, _ name: String) {
         guard let dir = Self.shots else { return }
         try? app.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(name).png"))

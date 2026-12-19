@@ -12,18 +12,25 @@ struct FilesScreen: View {
 
     private enum FileState {
         case writing
-        case ready([URL])
-        case failed
+        /// The export the files were written from, so the screen never shows another one.
+        case ready(CardmarketExport, [URL])
+        case failed(CardmarketExport)
 
         var urls: [URL] {
-            if case .ready(let urls) = self { urls } else { [] }
+            if case .ready(_, let urls) = self { urls } else { [] }
+        }
+
+        var byHand: [SaleLine] {
+            switch self {
+            case .writing: []
+            case .ready(let export, _), .failed(let export): export.byHand
+            }
         }
     }
 
     var body: some View {
-        let export = export
         List {
-            if case .ready = state {
+            if case .ready(let export, _) = state, !export.files.isEmpty {
                 Section {
                     SbuFigure(
                         value: export.files.count.formatted(),
@@ -33,13 +40,6 @@ struct FilesScreen: View {
                     .padding(.horizontal, SbuTheme.space4)
                     .listRowInsets(EdgeInsets())
                 }
-            }
-            if case .failed = state {
-                Section {
-                    Label("Non riesco a scrivere i file. Libera spazio sull'iPhone e riprova.", systemImage: "exclamationmark.triangle")
-                }
-            }
-            if case .ready = state, !export.files.isEmpty {
                 Section {
                     ForEach(export.files) { file in
                         VStack(alignment: .leading) {
@@ -57,9 +57,14 @@ struct FilesScreen: View {
                         .foregroundStyle(SbuTheme.inkMuted)
                 }
             }
-            if !export.byHand.isEmpty {
+            if case .failed = state {
                 Section {
-                    ForEach(export.byHand, id: \.self) { line in
+                    Label("Non riesco a scrivere i file. Libera spazio sull'iPhone e riprova.", systemImage: "exclamationmark.triangle")
+                }
+            }
+            if !state.byHand.isEmpty {
+                Section {
+                    ForEach(state.byHand, id: \.self) { line in
                         byHand(line)
                     }
                 } header: {
@@ -81,9 +86,7 @@ struct FilesScreen: View {
         }
         .safeAreaInset(edge: .bottom) {
             switch state {
-            case .writing:
-                EmptyView()
-            case .ready(let urls):
+            case .ready(_, let urls) where !urls.isEmpty:
                 ShareLink("Condividi i file", items: urls)
                     .buttonStyle(SbuButtonStyle(.primary))
                     .accessibilityIdentifier("shareFiles")
@@ -95,6 +98,8 @@ struct FilesScreen: View {
                     .accessibilityIdentifier("retryFiles")
                     .padding(SbuTheme.space4)
                     .background(SbuTheme.paper)
+            case .writing, .ready:
+                EmptyView()
             }
         }
         .task { writeFiles() }
@@ -103,15 +108,12 @@ struct FilesScreen: View {
     /// One state at a time, so a failure never outlives the success after it.
     private func writeFiles() {
         state = .writing
+        let export = CardmarketExport(draft.lines, plainFinish: library.pack.finishes.first?.id ?? "")
         do {
-            state = .ready(try write(export.files))
+            state = .ready(export, try write(export.files))
         } catch {
-            state = .failed
+            state = .failed(export)
         }
-    }
-
-    private var export: CardmarketExport {
-        CardmarketExport(draft.lines, plainFinish: library.pack.finishes.first?.id ?? "")
     }
 
     @ViewBuilder

@@ -24,8 +24,9 @@ struct RootView: View {
             Text(UnofficialNotice.text)
         }
         .task {
-            await library.load()
+            // First: loading can rebuild the illustration index for a minute, and this needs only the catalog.
             CollectionStore(context: context).correctFinishes(library.finishIDs)
+            await library.load()
         }
     }
 }

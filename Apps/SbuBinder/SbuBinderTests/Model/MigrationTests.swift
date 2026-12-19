@@ -72,6 +72,55 @@ struct MigrationTests {
         #expect(try Data(contentsOf: StoreBackup.folder(for: store).appending(path: "binder.store")) == before)
     }
 
+    @Test func aStoreAlreadyInTheNewShapeIsNotCopied() throws {
+        let folder = URL.temporaryDirectory.appending(path: UUID().uuidString, directoryHint: .isDirectory)
+        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        let store = folder.appending(path: "binder.store")
+        let first = try ModelContainer.binder(url: store)
+        first.mainContext.insert(CollectionEntry(CopyKey(game: "lorcana", cardID: "1", language: "it", finish: "normal"), quantity: 2))
+        try first.mainContext.save()
+        let second = try ModelContainer.binder(url: store)
+        #expect(try second.mainContext.fetch(FetchDescriptor<CollectionEntry>()).map(\.quantity) == [2])
+        #expect(!FileManager.default.fileExists(atPath: StoreBackup.folder(for: store).path(percentEncoded: false)))
+    }
+
+    @Test func theCopyTakesTheJournalAlong() throws {
+        let store = try storeWithEditInJournal()
+        let suffixes = ["", "-wal"]
+        func contents(of folder: URL) throws -> [Data] {
+            try suffixes.map { try Data(contentsOf: folder.appending(path: "binder.store" + $0)) }
+        }
+        let before = try contents(of: store.deletingLastPathComponent())
+        try StoreBackup.copyOnce(store)
+        #expect(try contents(of: StoreBackup.folder(for: store)) == before)
+        #expect(try contents(of: store.deletingLastPathComponent()) == before)
+    }
+
+    @Test func anOldStoreThatCannotBeCopiedIsNotMigrated() throws {
+        let store = try oldStore()
+        let before = try Data(contentsOf: store)
+        // A locked file where the copy starts: it can be neither removed nor replaced by a folder.
+        var blocker = StoreBackup.folder(for: store).appendingPathExtension("parziale")
+        try Data().write(to: blocker)
+        var locked = URLResourceValues()
+        locked.isUserImmutable = true
+        try blocker.setResourceValues(locked)
+        #expect(throws: (any Error).self) { try ModelContainer.binder(url: store) }
+        #expect(try Data(contentsOf: store) == before)
+        locked.isUserImmutable = false
+        try blocker.setResourceValues(locked)
+    }
+
+    @Test func aStoreThatCannotBeReadIsNeitherCopiedNorChanged() throws {
+        let store = try oldStore()
+        // Cut short, as a failed restore leaves it: the header says database, the pages are gone.
+        let cut = try Data(contentsOf: store).prefix(10_000)
+        try cut.write(to: store)
+        #expect(throws: (any Error).self) { try StoreBackup.copyOnce(store) }
+        #expect(try Data(contentsOf: store) == cut)
+        #expect(!FileManager.default.fileExists(atPath: StoreBackup.folder(for: store).path(percentEncoded: false)))
+    }
+
     @Test func theModelWorksWithCloudKit() throws {
         let schema = Schema(versionedSchema: BinderSchemaV2.self)
         let url = URL.temporaryDirectory.appending(path: "cloud-\(UUID().uuidString).store")
