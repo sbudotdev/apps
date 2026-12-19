@@ -48,6 +48,17 @@ final class Library {
                        finish: printed.contains(finish) ? finish : printed.first ?? finish)
     }
 
+    /// Whether the user can pick between finishes for any of these cards.
+    func offersFinishChoice(among cardIDs: [String]) -> Bool {
+        cardIDs.contains { finishIDs(of: $0).count > 1 }
+    }
+
+    /// Whether every one of these cards exists only in a special finish, so saving it is foil whatever the toggle.
+    func isFoilOnly(among cardIDs: [String]) -> Bool {
+        let normal = pack.finishes.first?.id
+        return !cardIDs.isEmpty && cardIDs.allSatisfy { finishIDs(of: $0).allSatisfy { $0 != normal } }
+    }
+
     /// The collection's cards of this pack, each with every copy counted, whatever finish, language or condition.
     func ownedCards(_ entries: [CollectionEntry]) -> [OwnedCard] {
         let normal = pack.finishes.first?.id

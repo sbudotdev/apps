@@ -38,12 +38,18 @@ struct ProposalPanel: View {
                 .accessibilityLabel(Text("Lingua"))
                 .accessibilityValue(Text(LanguageName.of(language)))
                 .accessibilityIdentifier("proposalLanguage")
-                Toggle("Foil", isOn: $isFoil)
-                    .toggleStyle(.button)
-                    .buttonStyle(.bordered)
-                    .tint(SbuTheme.ink)
-                    .fixedSize()
-                    .accessibilityIdentifier("proposalFoil")
+                if library.offersFinishChoice(among: cards.map(\.id)) {
+                    Toggle("Foil", isOn: $isFoil)
+                        .toggleStyle(.button)
+                        .buttonStyle(.bordered)
+                        .tint(SbuTheme.ink)
+                        .fixedSize()
+                        .accessibilityIdentifier("proposalFoil")
+                } else if library.isFoilOnly(among: cards.map(\.id)) {
+                    Text("Foil")
+                        .font(.subheadline)
+                        .foregroundStyle(SbuTheme.inkMuted)
+                }
             }
             ForEach(cards) { card in
                 Button { confirm(card.id) } label: {

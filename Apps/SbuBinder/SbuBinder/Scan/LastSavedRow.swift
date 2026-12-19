@@ -25,10 +25,16 @@ struct LastSavedRow: View {
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel(Text("Salvata: \(card?.name ?? copy.cardID), \(LanguageName.of(copy.language))"))
                 HStack(spacing: SbuTheme.space2) {
-                    Toggle("Foil", isOn: isFoil)
-                        .toggleStyle(.button)
-                        .fixedSize()
-                        .accessibilityIdentifier("lastFoil")
+                    if model.library.offersFinishChoice(among: [copy.cardID]) {
+                        Toggle("Foil", isOn: isFoil)
+                            .toggleStyle(.button)
+                            .fixedSize()
+                            .accessibilityIdentifier("lastFoil")
+                    } else if model.isFoil(copy.finish) {
+                        Text("Foil")
+                            .font(.subheadline)
+                            .foregroundStyle(SbuTheme.inkMuted)
+                    }
                     // Its own key: "Annulla" alone is Cancel in the alerts, this one is Undo.
                     Button(String(localized: "scan.undo", defaultValue: "Annulla", comment: "Takes back the copy just saved."), action: model.undo)
                         .fixedSize()

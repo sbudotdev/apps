@@ -1,4 +1,5 @@
 import SbuKit
+import SwiftData
 import SwiftUI
 
 /// The app inside the standard Sbu shell, with the not-official notice once at first launch.

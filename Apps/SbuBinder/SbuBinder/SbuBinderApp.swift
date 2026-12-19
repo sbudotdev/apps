@@ -1,3 +1,4 @@
+import OSLog
 import SwiftData
 import SwiftUI
 
@@ -9,7 +10,12 @@ struct SbuBinderApp: App {
 
     init() {
         let isMadeUp = LaunchMode.isDemo || LaunchMode.isEmpty
-        container = try? .binder(inMemory: isMadeUp)
+        do {
+            container = try .binder(inMemory: isMadeUp)
+        } catch {
+            Logger(subsystem: "dev.sbu.binder", category: "store").error("Cannot open the store: \(error.localizedDescription, privacy: .public)")
+            container = nil
+        }
         if LaunchMode.isDemo, let container { SampleCollection.fill(container.mainContext) }
     }
 
