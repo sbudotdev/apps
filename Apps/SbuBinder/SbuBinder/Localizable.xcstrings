@@ -1498,18 +1498,18 @@
         }
       }
     },
-    "Queste carte hanno lo stesso nome di un'altra, o non hanno una pagina su Cardmarket: in un file finirebbero su quella sbagliata.": {
+    "Queste carte hanno un nome uguale o simile a quello di un'altra, o non hanno una pagina su Cardmarket: in un file finirebbero su quella sbagliata.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "These cards share their name with another one, or have no page on Cardmarket: in a file they would land on the wrong card."
+            "value": "These cards have a name the same as or similar to another card's, or have no page on Cardmarket: in a file they would land on the wrong card."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queste carte hanno lo stesso nome di un'altra, o non hanno una pagina su Cardmarket: in un file finirebbero su quella sbagliata."
+            "value": "Queste carte hanno un nome uguale o simile a quello di un'altra, o non hanno una pagina su Cardmarket: in un file finirebbero su quella sbagliata."
           }
         }
       }

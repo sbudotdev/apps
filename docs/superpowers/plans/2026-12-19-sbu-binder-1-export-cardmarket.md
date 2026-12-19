@@ -75,6 +75,8 @@ I file sono in `/Users/matteo/Downloads/sbu-binder-prova/`. Ogni riga costa 999 
 
 **Esito.** Se negli step 2 e 4 ogni riga è giusta, `repeatedNames` diventa `.withVersion` (task 4, step 5). Se lo step 4 abbina una carta sbagliata, ci si ferma: i file vanno divisi per pagina e la spec va rivista.
 
+I nomi simili vanno a mano qualunque sia l'esito: sono le carte il cui nome ha ogni parola contenuta in una parola del nome di un'altra carta dell'espansione ("Lantern" e "Rose Lantern"), più tre carte V.2 scambiate per la loro V.1 anche con la versione. La regola è stata confrontata con il motore di ricerca dell'estensione (fuse.js 7.5.0, estensione 1.4.4) in 2,2 milioni di ricerche su pagine a caso: 16 nomi unici sbagliati, gli stessi che trova la regola.
+
 ---
 
 ### Task 2: dati di vendita nel catalogo

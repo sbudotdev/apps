@@ -17,7 +17,10 @@ Tables:
   print is the Vision revision 2 feature print as little-endian float16
   card_search  FTS5 over every language's names, for the manual search
   card_set(code, lang, name, number, base_count)
-  card_sale(card_id, name, finishes, cardmarket_id, cardmarket_url, expansion, version, is_repeated)
+  card_sale(card_id, name, finishes, cardmarket_id, cardmarket_url, expansion, version, is_repeated, has_lookalike)
+            is_repeated: another card of the expansion has the same name
+            has_lookalike: the browser extension, which matches names word by word, can take it for a card with
+            another name ("Lantern" for "Rose Lantern")
   meta(key, value)
 
 line_key is the printed bottom line without the language ("1/204 • EN • 1" -> "1/204|1"), the same key the
@@ -54,6 +57,8 @@ USER_AGENT = "SbuBinderCatalogBuilder/1.0"
 ART_REGION = (0.04, 0.04, 0.92, 0.48)
 LINE = re.compile(r"^(?P<left>.*?)\s*[•·]\s*(?P<lang>[A-Z]{2})\s*[•·]\s*(?P<right>\S+)\s*$")
 CARDMARKET = re.compile(r"^https://www\.cardmarket\.com/en/Lorcana/Products/Singles/([^/]+)/[^/]+?(?:-V(\d+))?$")
+# (name, version) the extension still takes for their V.1: their own names hold a 2, so "(V.2)" adds nothing.
+LOOKALIKE_VERSIONS = {("Stitch - Experiment 626", 2), ("I2I", 2), ("Angel - Experiment 624", 2)}
 
 
 def line_key(full_identifier: str) -> str | None:
@@ -77,6 +82,19 @@ def sale_row(card: dict) -> tuple:
     ) if held]
     return (",".join(finishes), links.get("cardmarketId"), url,
             match[1] if match else None, int(match[2]) if match and match[2] else None)
+
+
+def name_words(name: str) -> list[str]:
+    return [re.sub(r"'s$|'$", "", word) for word in re.findall(r"[^\W_]+(?:'[^\W_]+)*", name.lower().replace("\u2019", "'"))]
+
+
+def has_lookalike(name: str, others: list[str]) -> bool:
+    """Whether every word of `name` is inside a word of another name: the extension's fuzzy search can pick that one.
+
+    On the catalog of November 2026 this gives exactly the names its matcher got wrong in 2.2 million searches.
+    """
+    words = name_words(name)
+    return any(all(any(word in part for part in name_words(other)) for word in words) for other in others if other != name)
 
 
 def fetch(url: str) -> bytes:
@@ -158,6 +176,17 @@ def deflate(text: str) -> bytes:
     return packer.compress(text.encode()) + packer.flush()
 
 
+def mark_lookalikes(db: sqlite3.Connection) -> None:
+    sale = db.execute("SELECT card_id, name, expansion, version, is_repeated FROM card_sale WHERE expansion IS NOT NULL").fetchall()
+    names: dict[str, list[str]] = {}
+    for _, name, expansion, _, _ in sale:
+        names.setdefault(expansion, []).append(name)
+    found = [card_id for card_id, name, expansion, version, is_repeated in sale
+             if (name, version) in LOOKALIKE_VERSIONS or not is_repeated and has_lookalike(name, names[expansion])]
+    db.executemany("UPDATE card_sale SET has_lookalike = 1 WHERE card_id = ?", [(card_id,) for card_id in found])
+    print(f"cards with a lookalike: {len(found)}")
+
+
 def build(args: argparse.Namespace) -> None:
     langs = languages()
     print("languages:", ", ".join(langs))
@@ -205,7 +234,7 @@ def build(args: argparse.Namespace) -> None:
         CREATE TABLE card_sale(
             card_id INTEGER PRIMARY KEY REFERENCES card(id), name TEXT NOT NULL, finishes TEXT NOT NULL,
             cardmarket_id INTEGER, cardmarket_url TEXT, expansion TEXT, version INTEGER,
-            is_repeated INTEGER NOT NULL DEFAULT 0);
+            is_repeated INTEGER NOT NULL DEFAULT 0, has_lookalike INTEGER NOT NULL DEFAULT 0);
         """
     )
     meta = {
@@ -238,7 +267,7 @@ def build(args: argparse.Namespace) -> None:
              (CACHE / "thumbs-heic" / f"{card_id}.heic").read_bytes(), half_floats(print_file.read_bytes())),
         )
         finishes, cardmarket_id, url, expansion, version = sale_row(base)
-        db.execute("INSERT INTO card_sale VALUES (?, ?, ?, ?, ?, ?, ?, 0)",
+        db.execute("INSERT INTO card_sale VALUES (?, ?, ?, ?, ?, ?, ?, 0, 0)",
                    (card_id, base["fullName"], finishes, cardmarket_id, url, expansion, version))
         for lang, card in by.items():
             key = line_key(card["fullIdentifier"])
@@ -257,6 +286,7 @@ def build(args: argparse.Namespace) -> None:
     db.execute("""
         UPDATE card_sale SET is_repeated = 1 WHERE expansion IS NOT NULL AND (version IS NOT NULL OR (expansion, name) IN
             (SELECT expansion, name FROM card_sale GROUP BY expansion, name HAVING count(*) > 1))""")
+    mark_lookalikes(db)
     db.commit()
     db.execute("INSERT INTO card_search(card_search) VALUES ('optimize')")
     db.commit()
@@ -317,6 +347,10 @@ def self_check() -> None:
         == ("foil", 9, link + "Hades-V2", "The-First-Chapter", 2)
     assert sale_row({"foilTypes": ["None", "Silver"]}) == ("normal,foil", None, None, None, None)
     assert sale_row({"foilTypes": ["None"]})[0] == "normal"
+    assert has_lookalike("Lantern", ["Lantern", "Rose Lantern"]) and not has_lookalike("Rose Lantern", ["Lantern", "Rose Lantern"])
+    donald, daisy = "Donald Duck - Daisy's Date", "Daisy Duck - Donald\u2019s Date"
+    assert has_lookalike(donald, [daisy]) and has_lookalike(daisy, [donald])
+    assert not has_lookalike("Ariel - On Human Legs", ["Ariel - On Human Legs", "Ariel - Spectacular Singer"])
 
 
 if __name__ == "__main__":

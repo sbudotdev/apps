@@ -60,7 +60,8 @@ nonisolated final class CardCatalog: Sendable {
     func saleCard(id: String) -> SaleCard? {
         guard let number = Int(id) else { return nil }
         let sql = """
-            SELECT s.name, c.rarity, s.finishes, s.cardmarket_id, s.cardmarket_url, s.expansion, s.version, s.is_repeated
+            SELECT s.name, c.rarity, s.finishes, s.cardmarket_id, s.cardmarket_url, s.expansion, s.version, s.is_repeated,
+                s.has_lookalike
             FROM card_sale s JOIN card c ON c.id = s.card_id WHERE s.card_id = ?
             """
         return (try? reader.rows(sql, [.integer(number)]) { row in
@@ -73,7 +74,8 @@ nonisolated final class CardCatalog: Sendable {
                 cardmarketURL: row.text(4).flatMap { URL(string: $0) },
                 expansion: row.text(5),
                 version: row.text(6).flatMap { Int($0) },
-                isNameRepeated: row.integer(7) != 0
+                isNameRepeated: row.integer(7) != 0,
+                hasLookalike: row.integer(8) != 0
             )
         })?.first
     }

@@ -16,4 +16,6 @@ nonisolated struct SaleCard: Sendable, Hashable {
     let version: Int?
     /// Whether the expansion has another card of this name, usually the Enchanted print.
     let isNameRepeated: Bool
+    /// Whether the browser extension can take this card for one with a similar name: "Lantern" for "Rose Lantern".
+    let hasLookalike: Bool
 }

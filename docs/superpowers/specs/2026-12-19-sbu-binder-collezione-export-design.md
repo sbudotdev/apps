@@ -1,6 +1,6 @@
 # Sbu Binder: una collezione, export per vendere — design
 
-**Stato: da approvare.** Matteo ha approvato le schermate il 19/12/2026: [Sbu Binder, schermate](https://claude.ai/artifact/JEhGfcpvX4Afwsuxj9fbiJ) (link privato). Le differenze rispetto alle schermate sono elencate in fondo.
+**Stato: approvato il 19/12/2026.** Schermate approvate da Matteo lo stesso giorno: [Sbu Binder, schermate](https://claude.ai/artifact/JEhGfcpvX4Afwsuxj9fbiJ) (link privato). Le differenze rispetto alle schermate sono elencate in fondo.
 
 ## Cosa cambia
 
@@ -89,6 +89,8 @@ Nel catalogo 382 nomi compaiono più volte nella stessa espansione, per 770 cart
 - Altrimenti le carte con nome ripetuto restano fuori dai file e compaiono in "Da inserire a mano", con il link alla loro pagina Cardmarket.
 
 Una coppia, "What Else Can I Do?" di Wilds Unknown, non ha una versione nel link di Cardmarket: va sempre a mano.
+
+Vanno sempre a mano anche le carte con un nome simile a quello di un'altra della stessa espansione, come "Lantern" e "Rose Lantern", e tre carte V.2 che l'estensione scambia per la loro V.1: 19 in tutto (ADR-0027).
 
 In entrambi i casi la schermata finale ricorda di controllare la pagina prima di pubblicare.
 

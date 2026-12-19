@@ -3,15 +3,17 @@ import Testing
 @testable import SbuBinder
 
 struct CardmarketExportTests {
-    private func card(_ id: String, _ name: String, rarity: String, version: Int? = nil, repeated: Bool = false, expansion: String? = "The-First-Chapter") -> SaleCard {
+    private func card(_ id: String, _ name: String, rarity: String, version: Int? = nil, repeated: Bool = false, lookalike: Bool = false, expansion: String? = "The-First-Chapter") -> SaleCard {
         SaleCard(id: id, name: name, rarity: rarity, finishes: ["normal", "foil"], cardmarketID: 1, cardmarketURL: nil,
-                 expansion: expansion, version: version, isNameRepeated: repeated)
+                 expansion: expansion, version: version, isNameRepeated: repeated, hasLookalike: lookalike)
     }
 
     private var cards: [String: SaleCard] {
         ["1": card("1", "Ariel - On Human Legs", rarity: "Uncommon"),
          "5": card("5", "Hades - King of Olympus", rarity: "Rare", version: 1, repeated: true),
          "205": card("205", "Hades - King of Olympus", rarity: "Enchanted", version: 2, repeated: true),
+         "1884": card("1884", "Stitch - Experiment 626", rarity: "Enchanted", version: 2, repeated: true, lookalike: true),
+         "1968": card("1968", "Lantern", rarity: "Rare", lookalike: true),
          "2878": card("2878", "What Else Can I Do?", rarity: "Rare", repeated: true),
          "3236": card("3236", "Woody - Helping a Friend", rarity: "Uncommon", expansion: nil)]
     }
@@ -61,6 +63,13 @@ struct CardmarketExportTests {
         let result = export(draft([(id, "normal", 1, nil)]), .withVersion)
         #expect(result.files.isEmpty)
         #expect(result.byHand.count == 1)
+    }
+
+    @Test(arguments: ["1884", "1968"], [CardmarketExport.RepeatedNames.byHand, .withVersion])
+    func aNameLikeAnotherIsAlwaysByHand(id: String, names: CardmarketExport.RepeatedNames) {
+        let result = export(draft([(id, "normal", 1, 2)]), names)
+        #expect(result.files.isEmpty)
+        #expect(result.byHand.map(\.card.id) == [id])
     }
 
     @Test func aFieldWithACommaOrAQuoteIsQuoted() {

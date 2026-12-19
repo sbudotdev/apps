@@ -36,6 +36,12 @@ struct SaleCardTests {
         #expect(card.isNameRepeated)
     }
 
+    /// "Lantern" is inside "Rose Lantern"; the other two are taken for their V.1 even with the version.
+    @Test(arguments: [("1968", true), ("1884", true), ("2152", true), ("1", false), ("5", false)])
+    func aNameTheExtensionCanTakeForAnotherHasALookalike(id: String, expected: Bool) throws {
+        #expect(try #require(catalog.saleCard(id: id)).hasLookalike == expected)
+    }
+
     @Test func everyCardHasAFinish() {
         let without = catalog.setCodes().keys.filter { catalog.saleCard(id: $0)?.finishes.isEmpty != false }
         #expect(without.isEmpty, "\(without.prefix(10))")

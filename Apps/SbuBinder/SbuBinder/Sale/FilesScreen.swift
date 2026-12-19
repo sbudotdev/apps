@@ -65,7 +65,7 @@ struct FilesScreen: View {
                 } header: {
                     Text("Da inserire a mano")
                 } footer: {
-                    Text("Queste carte hanno lo stesso nome di un'altra, o non hanno una pagina su Cardmarket: in un file finirebbero su quella sbagliata.")
+                    Text("Queste carte hanno un nome uguale o simile a quello di un'altra, o non hanno una pagina su Cardmarket: in un file finirebbero su quella sbagliata.")
                         .foregroundStyle(SbuTheme.inkMuted)
                 }
             }

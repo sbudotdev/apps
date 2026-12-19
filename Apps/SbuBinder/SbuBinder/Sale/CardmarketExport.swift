@@ -3,7 +3,7 @@ import Foundation
 /// The files for Cardmarket's bulk listing page, filled by the browser extension cardmarket-bulk-import.
 ///
 /// The extension finds cards by name alone, on the page of one expansion, and leaves the foil box to you:
-/// one file per expansion, with the foils apart.
+/// one file per expansion, with the foils apart. Its search is fuzzy, so a card with a lookalike never goes in a file.
 nonisolated struct CardmarketExport: Sendable, Hashable {
     /// How cards that share their name with another of the expansion go out.
     enum RepeatedNames: Sendable { case withVersion, byHand }
@@ -39,6 +39,7 @@ nonisolated struct CardmarketExport: Sendable, Hashable {
 
     /// The name on Cardmarket's page; `nil` when it could be taken for another card.
     private static func name(of card: SaleCard, _ repeatedNames: RepeatedNames) -> String? {
+        guard !card.hasLookalike else { return nil }
         guard card.isNameRepeated else { return card.name }
         guard repeatedNames == .withVersion, let version = card.version else { return nil }
         return "\(card.name) (V.\(version))"

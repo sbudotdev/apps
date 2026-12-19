@@ -12,7 +12,7 @@ python3 Tools/cards/build_lorcana.py --test-images 60
 
 Lo script scarica i file di LorcanaJSON in ogni lingua e le miniature, tenendo una cache in `Tools/cards/.cache`. Poi calcola i feature print con `swift` e scrive `SbuBinder/Packs/Lorcana/lorcana.sqlite`, stampandone il peso. `--test-images` salva anche alcune immagini ufficiali per i test di riconoscimento.
 
-Dopo l'aggiornamento dello script il catalogo va ricostruito, altrimenti l'export non trova le carte: i dati di vendita (espansione Cardmarket, versione, finiture) stanno nelle nuove tabelle del catalogo.
+Dopo l'aggiornamento dello script il catalogo va ricostruito, altrimenti l'export non trova le carte: i dati di vendita (espansione Cardmarket, versione, finiture, nomi ripetuti o simili) stanno nella tabella `card_sale`.
 
 ## Foto di test
 
