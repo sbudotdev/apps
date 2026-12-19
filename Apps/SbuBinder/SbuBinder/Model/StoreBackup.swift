@@ -13,7 +13,7 @@ nonisolated enum StoreBackup {
         let folder = folder(for: store)
         guard files.fileExists(atPath: store.path(percentEncoded: false)),
               !files.fileExists(atPath: folder.path(percentEncoded: false)),
-              try holdsCollections(store) else { return }
+              try !isBlank(store), try holdsCollections(store) else { return }
         // Copied under another name first: a folder left half full must not pass for a good copy.
         let partial = folder.appendingPathExtension("parziale")
         try? files.removeItem(at: partial)
@@ -24,6 +24,16 @@ nonisolated enum StoreBackup {
             try files.copyItem(at: source, to: partial.appending(path: source.lastPathComponent))
         }
         try files.moveItem(at: partial, to: folder)
+    }
+
+    /// Whether nothing was ever written, as when the app is killed while creating its store: SwiftData starts it anew.
+    private static func isBlank(_ store: URL) throws -> Bool {
+        let files = FileManager.default
+        let journal = store.path(percentEncoded: false) + "-wal"
+        for path in [store.path(percentEncoded: false), journal] where files.fileExists(atPath: path) {
+            guard try files.attributesOfItem(atPath: path)[.size] as? Int == 0 else { return false }
+        }
+        return true
     }
 
     /// Whether the store is still 1.0's, the only version with several collections. Reads without changing the file.

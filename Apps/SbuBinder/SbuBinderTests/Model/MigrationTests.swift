@@ -121,6 +121,32 @@ struct MigrationTests {
         #expect(!FileManager.default.fileExists(atPath: StoreBackup.folder(for: store).path(percentEncoded: false)))
     }
 
+    /// Left by an app killed while creating its store: there are no cards in it to protect.
+    @Test(arguments: [false, true]) func anEmptyFileOpensAsANewStore(hasEmptyJournal: Bool) throws {
+        let folder = URL.temporaryDirectory.appending(path: UUID().uuidString, directoryHint: .isDirectory)
+        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        let store = folder.appending(path: "binder.store")
+        try Data().write(to: store)
+        if hasEmptyJournal { try Data().write(to: folder.appending(path: "binder.store-wal")) }
+        let first = try ModelContainer.binder(url: store)
+        #expect(try first.mainContext.fetch(FetchDescriptor<CollectionEntry>()).isEmpty)
+        first.mainContext.insert(CollectionEntry(CopyKey(game: "lorcana", cardID: "1", language: "it", finish: "normal"), quantity: 2))
+        try first.mainContext.save()
+        let second = try ModelContainer.binder(url: store)
+        #expect(try second.mainContext.fetch(FetchDescriptor<CollectionEntry>()).map(\.quantity) == [2])
+        #expect(!FileManager.default.fileExists(atPath: StoreBackup.folder(for: store).path(percentEncoded: false)))
+    }
+
+    @Test func anEmptyFileWithAFullJournalIsAnErrorAndNotChanged() throws {
+        let store = try storeWithEditInJournal()
+        let journal = store.deletingLastPathComponent().appending(path: "binder.store-wal")
+        let before = try Data(contentsOf: journal)
+        try Data().write(to: store)
+        #expect(throws: (any Error).self) { try ModelContainer.binder(url: store) }
+        #expect(try Data(contentsOf: store).isEmpty)
+        #expect(try Data(contentsOf: journal) == before)
+    }
+
     @Test func theModelWorksWithCloudKit() throws {
         let schema = Schema(versionedSchema: BinderSchemaV2.self)
         let url = URL.temporaryDirectory.appending(path: "cloud-\(UUID().uuidString).store")
