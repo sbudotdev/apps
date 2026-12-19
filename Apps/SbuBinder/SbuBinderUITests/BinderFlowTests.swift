@@ -127,6 +127,7 @@ final class BinderFlowTests: XCTestCase {
             field.typeText(price)
         }
         XCTAssertTrue(app.element("withoutPrice").label.contains("1"), app.element("withoutPrice").label)
+        XCTAssertTrue(app.element("pricedByHand").exists, "the Enchanted copy is priced by hand")
         // The audit reads the screen, not the keyboard over it.
         app.element("dismissKeyboard").tapWhenReady()
         shot(app, "10-prices")
@@ -138,6 +139,18 @@ final class BinderFlowTests: XCTestCase {
         XCTAssertTrue(app.element("shareFiles").isHittable)
         try app.audit()
         shot(app, "11-files")
+    }
+
+    @MainActor
+    func testEverythingShowsWhereFoilsAndHandPricedCardsGo() throws {
+        let app = XCUIApplication.binder(.sample)
+        app.element("export").tapWhenReady()
+        app.buttons["Tutto"].tapWhenReady()
+        app.element("continue").tapWhenReady()
+        XCTAssertTrue(app.element("foilsIncluded").waitForExistence(timeout: 5))
+        XCTAssertTrue(app.element("pricedByHand").exists)
+        try app.audit()
+        shot(app, "10b-prices-all")
     }
 
     @MainActor

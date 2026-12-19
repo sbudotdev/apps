@@ -35,6 +35,7 @@ struct ExportScreen: View {
                     Text("Che cosa")
                 } footer: {
                     Text("\(copies) copie da esportare")
+                        .foregroundStyle(SbuTheme.inkMuted)
                         .accessibilityIdentifier("exportSummary")
                 }
                 Section {
@@ -43,6 +44,7 @@ struct ExportScreen: View {
                     Text("Per dove")
                 } footer: {
                     Text("Un file per espansione. Li carichi dal computer, con un'estensione del browser. Le carte restano nella collezione: le togli tu quando le hai vendute.")
+                        .foregroundStyle(SbuTheme.inkMuted)
                 }
             }
             .scrollContentBackground(.hidden)

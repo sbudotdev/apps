@@ -713,6 +713,22 @@
         }
       }
     },
+    "Da prezzare a mano": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To price by hand"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Da prezzare a mano"
+          }
+        }
+      }
+    },
     "Dati delle carte da LorcanaJSON, immagini dal sito ufficiale delle carte Disney Lorcana di Ravensburger.": {
       "localizations": {
         "en": {
@@ -948,6 +964,22 @@
                 }
               }
             }
+          }
+        }
+      }
+    },
+    "Il valore cambia troppo da carta a carta: per ora restano fuori dai file.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Their value varies too much from card to card: for now they stay out of the files."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il valore cambia troppo da carta a carta: per ora restano fuori dai file."
           }
         }
       }
@@ -1548,6 +1580,22 @@
         }
       }
     },
+    "Riprova": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riprova"
+          }
+        }
+      }
+    },
     "Salva": {
       "localizations": {
         "en": {
@@ -1660,6 +1708,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Scansiona"
+          }
+        }
+      }
+    },
+    "Scrivi un prezzo come 0,20": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a price like 0.20"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrivi un prezzo come 0,20"
           }
         }
       }

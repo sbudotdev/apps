@@ -6,28 +6,40 @@ struct FilesScreen: View {
     let draft: SaleDraft
     let close: () -> Void
     @Environment(Library.self) private var library
-    @State private var urls: [URL] = []
-    @State private var hasFailed = false
+    /// Writes the files; a parameter so a preview or a test can make it fail.
+    var write: ([ExportFile]) throws -> [URL] = { try ExportFolder.write($0) }
+    @State private var state = FileState.writing
+
+    private enum FileState {
+        case writing
+        case ready([URL])
+        case failed
+
+        var urls: [URL] {
+            if case .ready(let urls) = self { urls } else { [] }
+        }
+    }
 
     var body: some View {
         let export = export
         List {
-            Section {
-                SbuFigure(
-                    value: export.files.count.formatted(),
-                    fullStop: urls.isEmpty ? .waiting : .set,
-                    context: Text("file CSV, \(export.files.reduce(0) { $0 + $1.copies }) copie")
-                )
-                .listRowBackground(Color.clear)
-                .padding(.horizontal, SbuTheme.space4)
-                .listRowInsets(EdgeInsets())
+            if case .ready = state {
+                Section {
+                    SbuFigure(
+                        value: export.files.count.formatted(),
+                        context: Text("file CSV, \(export.files.reduce(0) { $0 + $1.copies }) copie")
+                    )
+                    .listRowBackground(Color.clear)
+                    .padding(.horizontal, SbuTheme.space4)
+                    .listRowInsets(EdgeInsets())
+                }
             }
-            if hasFailed {
+            if case .failed = state {
                 Section {
                     Label("Non riesco a scrivere i file. Libera spazio sull'iPhone e riprova.", systemImage: "exclamationmark.triangle")
                 }
             }
-            if !export.files.isEmpty {
+            if case .ready = state, !export.files.isEmpty {
                 Section {
                     ForEach(export.files) { file in
                         VStack(alignment: .leading) {
@@ -42,6 +54,7 @@ struct FilesScreen: View {
                     }
                 } footer: {
                     Text("Nei file foil spunta tu la casella Foil. Prima di pubblicare, controlla sulla pagina di Cardmarket che carte e prezzi siano giusti.")
+                        .foregroundStyle(SbuTheme.inkMuted)
                 }
             }
             if !export.byHand.isEmpty {
@@ -53,12 +66,13 @@ struct FilesScreen: View {
                     Text("Da inserire a mano")
                 } footer: {
                     Text("Queste carte hanno lo stesso nome di un'altra, o non hanno una pagina su Cardmarket: in un file finirebbero su quella sbagliata.")
+                        .foregroundStyle(SbuTheme.inkMuted)
                 }
             }
         }
         .scrollContentBackground(.hidden)
         .background(SbuTheme.paper)
-        .navigationTitle("File pronti")
+        .navigationTitle(state.urls.isEmpty ? "Esporta" : "File pronti")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .confirmationAction) {
@@ -66,20 +80,33 @@ struct FilesScreen: View {
             }
         }
         .safeAreaInset(edge: .bottom) {
-            if !urls.isEmpty {
+            switch state {
+            case .writing:
+                EmptyView()
+            case .ready(let urls):
                 ShareLink("Condividi i file", items: urls)
                     .buttonStyle(SbuButtonStyle(.primary))
                     .accessibilityIdentifier("shareFiles")
                     .padding(SbuTheme.space4)
                     .background(SbuTheme.paper)
+            case .failed:
+                Button("Riprova", action: writeFiles)
+                    .buttonStyle(SbuButtonStyle(.primary))
+                    .accessibilityIdentifier("retryFiles")
+                    .padding(SbuTheme.space4)
+                    .background(SbuTheme.paper)
             }
         }
-        .task {
-            do {
-                urls = try ExportFolder.write(export.files)
-            } catch {
-                hasFailed = true
-            }
+        .task { writeFiles() }
+    }
+
+    /// One state at a time, so a failure never outlives the success after it.
+    private func writeFiles() {
+        state = .writing
+        do {
+            state = .ready(try write(export.files))
+        } catch {
+            state = .failed
         }
     }
 
@@ -113,6 +140,17 @@ struct FilesScreen: View {
 
 #Preview("Dark") {
     NavigationStack { FilesScreen(draft: .preview, close: {}) }
+        .environment(Library())
+        .preferredColorScheme(.dark)
+}
+
+#Preview("Failure, light") {
+    NavigationStack { FilesScreen(draft: .preview, close: {}) { _ in throw CocoaError(.fileWriteOutOfSpace) } }
+        .environment(Library())
+}
+
+#Preview("Failure, dark") {
+    NavigationStack { FilesScreen(draft: .preview, close: {}) { _ in throw CocoaError(.fileWriteOutOfSpace) } }
         .environment(Library())
         .preferredColorScheme(.dark)
 }

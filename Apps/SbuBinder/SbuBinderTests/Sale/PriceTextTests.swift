@@ -8,7 +8,7 @@ struct PriceTextTests {
         #expect(PriceText.price(text) == Decimal(string: price))
     }
 
-    @Test(arguments: ["", "abc", "0", "0,00", "-1", "1.2.3", "1,234", "1.000,50"])
+    @Test(arguments: ["", "abc", "0", "0,00", "-1", "1.2.3", "1,234", "1.000,50", "1٢", "0,1٢"])
     func refusesWhatIsNotAPrice(text: String) {
         #expect(PriceText.price(text) == nil)
     }
