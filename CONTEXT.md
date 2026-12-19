@@ -176,12 +176,20 @@ _Avoid_: collezione, cartella
 ### Sbu Binder
 
 **Collezione** (_Collection_):
-Un gruppo di carte con un nome, come "Raccoglitore blu" o "Doppioni". Contiene **Voci**. Non è un mazzo da gioco.
-_Avoid_: mazzo, cartella, album
+Tutte le carte che possiedi. Ce n'è una sola ed è fatta di **Voci**. Non è un mazzo da gioco.
+_Avoid_: mazzo, cartella, album, raccoglitore
 
 **Voce** (_Entry_):
-Quante copie di una carta una **Collezione** contiene, in una **Finitura** e in una lingua. La stessa carta in foil o in un'altra lingua è un'altra Voce.
+Quante copie di una carta possiedi, in una **Finitura**, in una lingua e in una **Condizione**. La stessa carta in foil, in un'altra lingua o più rovinata è un'altra Voce.
 _Avoid_: riga, elemento
+
+**Condizione** (_Condition_):
+Quanto è rovinata una copia, sulla scala di Cardmarket: da Mint a Poor. Chi non la sceglie ha Near Mint.
+_Avoid_: stato, qualità
+
+**Doppione** (_Spare_):
+Una copia oltre quelle da tenere di una carta, contando insieme lingue, **Finiture** e **Condizioni**.
+_Avoid_: extra, scambio
 
 **Finitura** (_Finish_):
 Come è stampata una copia: normale o foil. La lettura della riga non la distingue: la sceglie l'utente.
