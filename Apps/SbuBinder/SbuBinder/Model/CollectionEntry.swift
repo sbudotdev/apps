@@ -1,7 +1,8 @@
 import Foundation
 import SwiftData
 
-/// How many copies of one card, in one finish and one language, a collection holds.
+/// How many copies of one card you own in one finish, language and condition. All the entries together
+/// are the collection.
 ///
 /// Knows nothing of any game: `game` is a pack's id, `cardID` the code of the card in that pack's
 /// catalog, `finish` one of the pack's finishes.
@@ -12,17 +13,20 @@ final class CollectionEntry {
     /// Lowercased ISO 639-1 code of the printed copy, like `it`.
     var language: String = ""
     var finish: String = ""
+    /// A `CardCondition` raw value.
+    var condition: String = "NM"
     var quantity: Int = 0
-    /// When a copy was last added, so the collection lists the latest first.
+    /// Your price for one copy, in euro; `nil` when the rarity's price applies.
+    var price: Decimal?
+    /// When a copy was last added, so the latest come first.
     var updatedAt: Date = Date.now
-    var collection: CardCollection?
 
-    init(game: String, cardID: String, language: String, finish: String, quantity: Int, collection: CardCollection) {
-        self.game = game
-        self.cardID = cardID
-        self.language = language
-        self.finish = finish
+    init(_ copy: CopyKey, quantity: Int) {
+        game = copy.game
+        cardID = copy.cardID
+        language = copy.language
+        finish = copy.finish
+        condition = copy.condition.rawValue
         self.quantity = quantity
-        self.collection = collection
     }
 }

@@ -399,22 +399,6 @@
         }
       }
     },
-    "Cambia, crea, rinomina o elimina una collezione": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Switch, create, rename or delete a collection"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cambia, crea, rinomina o elimina una collezione"
-          }
-        }
-      }
-    },
     "Cerca un'altra carta": {
       "localizations": {
         "en": {
@@ -463,38 +447,6 @@
         }
       }
     },
-    "Collezione": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Collection"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Collezione"
-          }
-        }
-      }
-    },
-    "Collezione: %@": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Collection: %@"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Collezione: %@"
-          }
-        }
-      }
-    },
     "Common": {
       "comment": "A card rarity, as the catalog stores it.",
       "extractionState": "manual",
@@ -513,22 +465,6 @@
         }
       }
     },
-    "Crea": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Create"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Crea"
-          }
-        }
-      }
-    },
     "Dati delle carte da LorcanaJSON, immagini dal sito ufficiale delle carte Disney Lorcana di Ravensburger.": {
       "localizations": {
         "en": {
@@ -541,38 +477,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dati delle carte da LorcanaJSON, immagini dal sito ufficiale delle carte Disney Lorcana di Ravensburger."
-          }
-        }
-      }
-    },
-    "Elimina la collezione": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete collection"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elimina la collezione"
-          }
-        }
-      }
-    },
-    "Eliminare %@?": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete %@?"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eliminare %@?"
           }
         }
       }
@@ -808,18 +712,18 @@
         }
       }
     },
-    "Le carte salvate qui vengono cancellate da questo iPhone.": {
+    "Le carte sono ancora su questo iPhone. Non eliminare l'app: chiudila e riaprila, oppure installa l'aggiornamento più recente.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The cards saved here are erased from this iPhone."
+            "value": "Your cards are still on this iPhone. Don't delete the app: close it and open it again, or install the latest update."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le carte salvate qui vengono cancellate da questo iPhone."
+            "value": "Le carte sono ancora su questo iPhone. Non eliminare l'app: chiudila e riaprila, oppure installa l'aggiornamento più recente."
           }
         }
       }
@@ -1050,22 +954,6 @@
         }
       }
     },
-    "Nome": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Name"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nome"
-          }
-        }
-      }
-    },
     "Nome della carta": {
       "localizations": {
         "en": {
@@ -1082,6 +970,22 @@
         }
       }
     },
+    "Non riesco ad aprire la tua collezione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to open your collection"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non riesco ad aprire la tua collezione"
+          }
+        }
+      }
+    },
     "Normale": {
       "localizations": {
         "en": {
@@ -1094,22 +998,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Normale"
-          }
-        }
-      }
-    },
-    "Nuova collezione": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "New collection"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nuova collezione"
           }
         }
       }
@@ -1158,22 +1046,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Quale di queste?"
-          }
-        }
-      }
-    },
-    "Raccoglitore blu": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Blue binder"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Raccoglitore blu"
           }
         }
       }
@@ -1240,22 +1112,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Riga sulla carta"
-          }
-        }
-      }
-    },
-    "Rinomina": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rename"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rinomina"
           }
         }
       }

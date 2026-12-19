@@ -91,13 +91,13 @@ struct ScannerScreen: View {
 }
 
 #Preview("Light") {
-    ScannerScreen(model: ScanModel(library: Library(), collection: .preview, store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true))
+    ScannerScreen(model: ScanModel(library: Library(), store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true))
         .modelContainer(.preview)
         .environment(Library())
 }
 
 #Preview("Dark") {
-    ScannerScreen(model: ScanModel(library: Library(), collection: .preview, store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true))
+    ScannerScreen(model: ScanModel(library: Library(), store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true))
         .modelContainer(.preview)
         .environment(Library())
         .preferredColorScheme(.dark)

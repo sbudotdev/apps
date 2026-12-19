@@ -7,48 +7,49 @@ import Testing
 struct CollectionStoreTests {
     let container: ModelContainer
     let store: CollectionStore
-    let collection: CardCollection
 
     init() throws {
         container = try .binder(inMemory: true)
         store = CollectionStore(context: container.mainContext)
-        collection = CardCollection(name: "Raccoglitore")
-        container.mainContext.insert(collection)
     }
 
-    private func copy(_ id: String, finish: String = "normal", language: String = "it") -> CopyKey {
-        CopyKey(game: "lorcana", cardID: id, language: language, finish: finish)
+    private func copy(_ id: String, finish: String = "normal", language: String = "it", condition: CardCondition = .nearMint) -> CopyKey {
+        CopyKey(game: "lorcana", cardID: id, language: language, finish: finish, condition: condition)
     }
 
-    @Test func aSecondCopyRaisesTheQuantity() {
-        store.add(copy("1"), to: collection)
-        store.add(copy("1"), to: collection)
-        #expect(collection.entries?.count == 1)
-        #expect(collection.copyCount == 2)
+    private func entries() throws -> [CollectionEntry] {
+        try container.mainContext.fetch(FetchDescriptor<CollectionEntry>())
     }
 
-    @Test(arguments: [("foil", "it"), ("normal", "en")])
-    func finishAndLanguageKeepCopiesApart(finish: String, language: String) {
-        store.add(copy("1"), to: collection)
-        store.add(copy("1", finish: finish, language: language), to: collection)
-        #expect(collection.entries?.count == 2)
+    @Test func aSecondCopyRaisesTheQuantity() throws {
+        store.add(copy("1"))
+        store.add(copy("1"), quantity: 2)
+        #expect(try entries().map(\.quantity) == [3])
+    }
+
+    @Test(arguments: [("foil", "it", CardCondition.nearMint), ("normal", "en", .nearMint), ("normal", "it", .good)])
+    func finishLanguageAndConditionKeepCopiesApart(finish: String, language: String, condition: CardCondition) throws {
+        store.add(copy("1"))
+        store.add(copy("1", finish: finish, language: language, condition: condition))
+        #expect(try entries().count == 2)
     }
 
     @Test func removingTheLastCopyDeletesTheEntry() throws {
-        let entry = store.add(copy("1"), to: collection)
-        store.add(copy("1"), to: collection)
+        let entry = store.add(copy("1"), quantity: 2)
         store.remove(oneOf: entry)
         #expect(entry.quantity == 1)
         store.remove(oneOf: entry)
-        let left = try container.mainContext.fetchCount(FetchDescriptor<CollectionEntry>())
-        #expect(left == 0)
+        #expect(try entries().isEmpty)
     }
 
-    @Test func deletingACollectionDeletesItsEntries() throws {
-        store.add(copy("1"), to: collection)
-        store.add(copy("2"), to: collection)
-        store.delete(collection)
-        let left = try container.mainContext.fetchCount(FetchDescriptor<CollectionEntry>())
-        #expect(left == 0)
+    @Test func aFinishTheCardNeverHadIsCorrectedWithoutLosingCopies() throws {
+        store.add(copy("205"), quantity: 2)
+        store.add(copy("205", finish: "foil"))
+        store.add(copy("1"))
+        store.correctFinishes { $0 == "205" ? ["foil"] : ["normal", "foil"] }
+        let enchanted = try entries().filter { $0.cardID == "205" }
+        #expect(enchanted.map(\.finish) == ["foil"])
+        #expect(enchanted.map(\.quantity) == [3])
+        #expect(store.entry(copy("1"))?.quantity == 1)
     }
 }

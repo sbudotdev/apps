@@ -47,14 +47,14 @@ struct LastSavedRow: View {
 }
 
 #Preview("Light") {
-    LastSavedRow(model: ScanModel(library: Library(), collection: .preview, store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true),
+    LastSavedRow(model: ScanModel(library: Library(), store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true),
                  copy: CopyKey(game: "lorcana", cardID: "1", language: "it", finish: "foil"))
         .padding()
         .environment(Library())
 }
 
 #Preview("Dark") {
-    LastSavedRow(model: ScanModel(library: Library(), collection: .preview, store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true),
+    LastSavedRow(model: ScanModel(library: Library(), store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true),
                  copy: CopyKey(game: "lorcana", cardID: "1", language: "en", finish: "normal"))
         .padding()
         .environment(Library())

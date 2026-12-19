@@ -4,6 +4,7 @@ import SwiftUI
 /// The app inside the standard Sbu shell, with the not-official notice once at first launch.
 struct RootView: View {
     @Environment(Library.self) private var library
+    @Environment(\.modelContext) private var context
     @AppStorage("hasSeenUnofficialNotice") private var hasSeenNotice = false
 
     var body: some View {
@@ -21,7 +22,10 @@ struct RootView: View {
         } message: {
             Text(UnofficialNotice.text)
         }
-        .task { await library.load() }
+        .task {
+            await library.load()
+            CollectionStore(context: context).correctFinishes(library.finishIDs)
+        }
     }
 }
 

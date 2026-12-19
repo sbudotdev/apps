@@ -3,31 +3,25 @@ import SwiftUI
 
 @main
 struct SbuBinderApp: App {
-    private let container: ModelContainer
+    /// `nil` when the store cannot be opened: the app says so and leaves the file alone.
+    private let container: ModelContainer?
     @State private var library = Library()
 
     init() {
-        do {
-            if LaunchMode.isDemo {
-                container = try .binder(inMemory: true)
-                let collection = CardCollection(name: String(localized: "Raccoglitore blu"))
-                container.mainContext.insert(collection)
-                SampleCollection.fill(collection, in: container.mainContext)
-            } else if LaunchMode.isEmpty {
-                container = try .binder(inMemory: true)
-            } else {
-                container = try .binder()
-            }
-        } catch {
-            fatalError("Sbu Binder cannot open its store: \(error)")
-        }
+        let isMadeUp = LaunchMode.isDemo || LaunchMode.isEmpty
+        container = try? .binder(inMemory: isMadeUp)
+        if LaunchMode.isDemo, let container { SampleCollection.fill(container.mainContext) }
     }
 
     var body: some Scene {
         WindowGroup {
-            RootView()
-                .environment(library)
+            if let container {
+                RootView()
+                    .environment(library)
+                    .modelContainer(container)
+            } else {
+                StoreErrorScreen()
+            }
         }
-        .modelContainer(container)
     }
 }

@@ -12,20 +12,9 @@ final class BinderFlowTests: XCTestCase {
     func testFirstLaunchOpensAnEmptyBinderReadyToScan() throws {
         let app = XCUIApplication.binder(.empty)
         XCTAssertTrue(app.element("scan").waitForExistence(timeout: 5))
-        XCTAssertTrue(app.element("collectionMenu").label.contains("La mia collezione"), app.element("collectionMenu").label)
+        XCTAssertTrue(app.staticTexts["La mia collezione"].exists)
         try app.audit()
         shot(app, "1-first-launch")
-
-        app.element("collectionMenu").tapWhenReady()
-        app.buttons["Nuova collezione"].tapWhenReady()
-        let name = app.alerts.textFields.firstMatch
-        XCTAssertTrue(name.waitForExistence(timeout: 5))
-        name.typeText("Doppioni")
-        app.alerts.buttons["Crea"].tap()
-        let menu = app.element("collectionMenu")
-        XCTAssertTrue(menu.waitForExistence(timeout: 5))
-        XCTAssertTrue(menu.label.contains("Doppioni"), menu.label)
-        try app.audit()
     }
 
     @MainActor

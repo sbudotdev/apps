@@ -1,11 +1,12 @@
 import SbuKit
+import SwiftData
 import SwiftUI
 
 /// Adds a card by name, for the ones the camera cannot read: each row shows the copies held and adds or
 /// takes one in the chosen finish and language.
 struct CatalogSearchSheet: View {
-    let collection: CardCollection
     @Environment(Library.self) private var library
+    @Query private var entries: [CollectionEntry]
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss
     @State private var query = ""
@@ -14,6 +15,8 @@ struct CatalogSearchSheet: View {
     @AppStorage("searchFinish") private var finish = ""
     @AppStorage("searchLanguage") private var language = ""
     @State private var added = 0
+
+    init() {}
 
     var body: some View {
         NavigationStack {
@@ -33,8 +36,8 @@ struct CatalogSearchSheet: View {
                             name: card.name,
                             detail: [card.version, "\(library.setName(card.setCode)) · #\(card.number.formatted())"].compactMap { $0 }.joined(separator: " · "),
                             rarity: card.rarity,
-                            count: store.entry(copy(card), in: collection)?.quantity ?? 0,
-                            total: (collection.entries ?? []).filter { $0.game == library.pack.id && $0.cardID == card.id }.reduce(0) { $0 + $1.quantity },
+                            count: store.entry(copy(card))?.quantity ?? 0,
+                            total: entries.filter { $0.game == library.pack.id && $0.cardID == card.id }.reduce(0) { $0 + $1.quantity },
                             add: { add(card) },
                             remove: { remove(card) }
                         )
@@ -67,29 +70,29 @@ struct CatalogSearchSheet: View {
     private var store: CollectionStore { CollectionStore(context: context) }
 
     private func copy(_ card: CatalogCard) -> CopyKey {
-        CopyKey(game: library.pack.id, cardID: card.id, language: language, finish: finish)
+        library.copy(card.id, language: language, finish: finish)
     }
 
     private func add(_ card: CatalogCard) {
-        store.add(copy(card), to: collection)
+        store.add(copy(card))
         added += 1
     }
 
     private func remove(_ card: CatalogCard) {
-        guard let entry = store.entry(copy(card), in: collection) else { return }
+        guard let entry = store.entry(copy(card)) else { return }
         store.remove(oneOf: entry)
         added += 1
     }
 }
 
 #Preview("Light") {
-    CatalogSearchSheet(collection: .preview)
+    CatalogSearchSheet()
         .modelContainer(.preview)
         .environment(Library())
 }
 
 #Preview("Dark") {
-    CatalogSearchSheet(collection: .preview)
+    CatalogSearchSheet()
         .modelContainer(.preview)
         .environment(Library())
         .preferredColorScheme(.dark)

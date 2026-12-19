@@ -1,4 +1,5 @@
 import SbuKit
+import SwiftData
 import SwiftUI
 
 /// A set's checklist: every card of the set by number, the ones held in full and the missing ones
@@ -6,9 +7,13 @@ import SwiftUI
 /// A card opens its page, where copies are added.
 struct SetScreen: View {
     let set: CardSet
-    let collection: CardCollection
     @Environment(Library.self) private var library
+    @Query private var entries: [CollectionEntry]
     @State private var filter = Filter.all
+
+    init(set: CardSet) {
+        self.set = set
+    }
 
     enum Filter: Hashable, CaseIterable {
         case all, missing, owned
@@ -24,7 +29,7 @@ struct SetScreen: View {
 
     var body: some View {
         let cards = library.catalog?.cards(inSet: set.code) ?? []
-        let owned = Dictionary(uniqueKeysWithValues: library.ownedCards(in: collection).filter { $0.setCode == set.code }.map { ($0.cardID, $0) })
+        let owned = Dictionary(uniqueKeysWithValues: library.ownedCards(entries).filter { $0.setCode == set.code }.map { ($0.cardID, $0) })
         let shown = cards.filter {
             switch filter {
             case .all: true
@@ -73,7 +78,7 @@ struct SetScreen: View {
             ForEach(cards) { card in
                 // A link, not a second navigationDestination for String: the binder already has one.
                 NavigationLink {
-                    CardDetailScreen(cardID: card.id, collection: collection)
+                    CardDetailScreen(cardID: card.id)
                 } label: {
                     cell(card, owned: owned[card.id])
                 }
@@ -108,7 +113,7 @@ struct SetScreen: View {
 
 #Preview("Light") {
     NavigationStack {
-        SetScreen(set: CardSet(code: "1", name: "Capitolo Primo", cardCount: 216), collection: .preview)
+        SetScreen(set: CardSet(code: "1", name: "Capitolo Primo", cardCount: 216))
     }
     .modelContainer(.preview)
     .environment(Library())
@@ -116,7 +121,7 @@ struct SetScreen: View {
 
 #Preview("Dark") {
     NavigationStack {
-        SetScreen(set: CardSet(code: "1", name: "Capitolo Primo", cardCount: 216), collection: .preview)
+        SetScreen(set: CardSet(code: "1", name: "Capitolo Primo", cardCount: 216))
     }
     .modelContainer(.preview)
     .environment(Library())

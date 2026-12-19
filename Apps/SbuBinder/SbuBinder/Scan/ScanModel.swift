@@ -64,7 +64,6 @@ final class ScanModel {
     }
 
     let library: Library
-    let collection: CardCollection
     let store: CollectionStore
     @ObservationIgnored let isDemo: Bool
     @ObservationIgnored private var voter = FrameVoter()
@@ -74,9 +73,8 @@ final class ScanModel {
         Task { @MainActor in await self?.handle(frame) }
     }
 
-    init(library: Library, collection: CardCollection, store: CollectionStore, isDemo: Bool = LaunchMode.isDemo) {
+    init(library: Library, store: CollectionStore, isDemo: Bool = LaunchMode.isDemo) {
         self.library = library
-        self.collection = collection
         self.store = store
         self.isDemo = isDemo
         finish = library.pack.finishes.first?.id ?? ""
@@ -122,7 +120,7 @@ final class ScanModel {
     /// Saves the proposed card, or the one picked among several.
     func confirm(_ cardID: String) {
         guard let proposal else { return }
-        save(CopyKey(game: library.pack.id, cardID: cardID, language: proposal.language, finish: proposal.finish))
+        save(library.copy(cardID, language: proposal.language, finish: proposal.finish))
         self.proposal = nil
         proposer = FrameVoter(framesNeeded: 2)
     }
@@ -140,17 +138,17 @@ final class ScanModel {
 
     /// One copy of this kind fewer, in the collection and in the session.
     func removeOne(_ copy: CopyKey) {
-        if let entry = store.entry(copy, in: collection) { store.remove(oneOf: entry) }
+        if let entry = store.entry(copy) { store.remove(oneOf: entry) }
         log.removeOne(copy)
     }
 
-    /// The last copy saved was foil after all, or was not: it moves to the other finish.
+    /// The last copy saved was foil after all, or was not: it moves to the other finish, if the card has one.
     func switchLastFinish() {
         guard let lastSaved else { return }
-        let switched = CopyKey(game: lastSaved.game, cardID: lastSaved.cardID, language: lastSaved.language,
-                               finish: finish(foil: !isFoil(lastSaved.finish)))
-        if let entry = store.entry(lastSaved, in: collection) { store.remove(oneOf: entry) }
-        store.add(switched, to: collection)
+        let switched = library.copy(lastSaved.cardID, language: lastSaved.language, finish: finish(foil: !isFoil(lastSaved.finish)))
+        guard switched != lastSaved else { return }
+        if let entry = store.entry(lastSaved) { store.remove(oneOf: entry) }
+        store.add(switched)
         log.replaceLatest(with: switched)
     }
 
@@ -181,7 +179,7 @@ final class ScanModel {
         switch mode {
         case .burst:
             let vote: FrameVoter.Frame = result.foundCard ? (result.sureCardID.map { .card($0) } ?? .unknown) : .noCard
-            if let id = voter.add(vote) { save(CopyKey(game: library.pack.id, cardID: id, language: language, finish: finish)) }
+            if let id = voter.add(vote) { save(library.copy(id, language: language, finish: finish)) }
         case .confirm:
             let top: FrameVoter.Frame = result.foundCard ? (result.candidates.first.map { .card($0.cardID) } ?? .unknown) : .noCard
             if proposer.add(top) != nil {
@@ -191,7 +189,7 @@ final class ScanModel {
     }
 
     private func save(_ copy: CopyKey) {
-        store.add(copy, to: collection)
+        store.add(copy)
         log.add(copy)
         flight = Flight(number: (flight?.number ?? 0) + 1, cardID: copy.cardID)
     }

@@ -6,11 +6,16 @@ import SwiftUI
 /// per finish in one language at a time, picked on a row of pills that shows the copies in each.
 struct CardDetailScreen: View {
     let cardID: String
-    let collection: CardCollection
+    @Query private var held: [CollectionEntry]
     @Environment(Library.self) private var library
     @Environment(\.modelContext) private var context
     /// The language picked on the pills; until then the one held most, or the app's.
     @State private var chosenLanguage: String?
+
+    init(cardID: String) {
+        self.cardID = cardID
+        _held = Query(filter: #Predicate<CollectionEntry> { $0.cardID == cardID })
+    }
 
     private var language: String {
         chosenLanguage ?? copies.max { $0.quantity < $1.quantity }?.language ?? library.defaultLanguage
@@ -19,7 +24,7 @@ struct CardDetailScreen: View {
     private var store: CollectionStore { CollectionStore(context: context) }
 
     private var copies: [CollectionEntry] {
-        (collection.entries ?? []).filter { $0.game == library.pack.id && $0.cardID == cardID }
+        held.filter { $0.game == library.pack.id }
     }
 
     var body: some View {
@@ -45,7 +50,7 @@ struct CardDetailScreen: View {
             }
             Section {
                 languages
-                ForEach(library.pack.finishes) { finish in
+                ForEach(library.pack.finishes.filter { library.finishIDs(of: cardID).contains($0.id) }) { finish in
                     let count = quantity(finish: finish.id)
                     Stepper(value: Binding { count } set: { setQuantity($0, finish: finish.id) }, in: 0...999) {
                         LabeledContent {
@@ -122,15 +127,14 @@ struct CardDetailScreen: View {
         if let entry = copies.first(where: { $0.finish == finish && $0.language == language }) {
             store.setQuantity(value, of: entry)
         } else if value > 0 {
-            let entry = store.add(CopyKey(game: library.pack.id, cardID: cardID, language: language, finish: finish), to: collection)
-            if value > 1 { store.setQuantity(value, of: entry) }
+            store.add(CopyKey(game: library.pack.id, cardID: cardID, language: language, finish: finish), quantity: value)
         }
     }
 }
 
 #Preview("Light") {
     NavigationStack {
-        CardDetailScreen(cardID: "1", collection: .preview)
+        CardDetailScreen(cardID: "1")
     }
     .modelContainer(.preview)
     .environment(Library())
@@ -138,7 +142,7 @@ struct CardDetailScreen: View {
 
 #Preview("Dark") {
     NavigationStack {
-        CardDetailScreen(cardID: "1", collection: .preview)
+        CardDetailScreen(cardID: "1")
     }
     .modelContainer(.preview)
     .environment(Library())

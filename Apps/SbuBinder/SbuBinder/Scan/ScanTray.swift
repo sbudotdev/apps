@@ -84,14 +84,14 @@ struct ScanTray: View {
 }
 
 #Preview("Light") {
-    ScanTray(model: ScanModel(library: Library(), collection: .preview, store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true))
+    ScanTray(model: ScanModel(library: Library(), store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true))
         .padding()
         .background(Color.gray)
         .environment(Library())
 }
 
 #Preview("Dark") {
-    ScanTray(model: ScanModel(library: Library(), collection: .preview, store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true))
+    ScanTray(model: ScanModel(library: Library(), store: CollectionStore(context: ModelContainer.preview.mainContext), isDemo: true))
         .padding()
         .background(Color.gray)
         .environment(Library())

@@ -48,11 +48,10 @@ final class Library {
                        finish: printed.contains(finish) ? finish : printed.first ?? finish)
     }
 
-    /// The collection's cards of this pack, each with every copy counted, whatever finish or language.
-    func ownedCards(in collection: CardCollection) -> [OwnedCard] {
-        let entries = (collection.entries ?? []).filter { $0.game == pack.id }
+    /// The collection's cards of this pack, each with every copy counted, whatever finish, language or condition.
+    func ownedCards(_ entries: [CollectionEntry]) -> [OwnedCard] {
         let normal = pack.finishes.first?.id
-        return Dictionary(grouping: entries, by: \.cardID).map { id, copies in
+        return Dictionary(grouping: entries.filter { $0.game == pack.id }, by: \.cardID).map { id, copies in
             OwnedCard(
                 cardID: id,
                 setCode: setOfCard[id] ?? "",

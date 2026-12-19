@@ -4,7 +4,7 @@ extension XCUIApplication {
     enum Store {
         /// Nothing saved.
         case empty
-        /// The sample collection "Raccoglitore blu", and the demo camera.
+        /// The sample collection, and the demo camera.
         case sample
     }
 
