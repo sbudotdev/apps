@@ -8,6 +8,7 @@ struct PricesScreen: View {
     @Environment(Library.self) private var library
     @State private var texts = RarityPrices.load()
     @FocusState private var focused: String?
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         let draft = draft
@@ -90,7 +91,10 @@ struct PricesScreen: View {
     private func row(_ rarity: String, copies: Int) -> some View {
         let typed = texts[rarity] ?? ""
         let isRefused = !typed.isEmpty && PriceText.price(typed) == nil
-        return HStack(spacing: SbuTheme.space3) {
+        // At accessibility sizes the name and the field would each get half a line, and the name breaks mid-word.
+        let isLarge = typeSize.isAccessibilitySize
+        let layout = isLarge ? AnyLayout(VStackLayout(alignment: .leading, spacing: SbuTheme.space2)) : AnyLayout(HStackLayout(spacing: SbuTheme.space3))
+        return layout {
             VStack(alignment: .leading) {
                 Text(LocalizedStringKey(rarity))
                 if isRefused {
@@ -103,14 +107,16 @@ struct PricesScreen: View {
                         .foregroundStyle(SbuTheme.inkMuted)
                 }
             }
-            Spacer()
-            TextField(LocalizedStringKey(rarity), text: text(rarity), prompt: Text(verbatim: "0,00"))
-                .keyboardType(.decimalPad)
-                .focused($focused, equals: rarity)
-                .multilineTextAlignment(.trailing)
-                .monospacedDigit()
-                .accessibilityIdentifier("price-\(rarity)")
-            Text(verbatim: "€")
+            if !isLarge { Spacer() }
+            HStack(spacing: SbuTheme.space3) {
+                TextField(LocalizedStringKey(rarity), text: text(rarity), prompt: Text(verbatim: "0,00"))
+                    .keyboardType(.decimalPad)
+                    .focused($focused, equals: rarity)
+                    .multilineTextAlignment(isLarge ? .leading : .trailing)
+                    .monospacedDigit()
+                    .accessibilityIdentifier("price-\(rarity)")
+                Text(verbatim: "€")
+            }
         }
     }
 
