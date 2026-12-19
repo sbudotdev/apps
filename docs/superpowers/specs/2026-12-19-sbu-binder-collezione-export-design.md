@@ -88,6 +88,8 @@ Nel catalogo 382 nomi compaiono più volte nella stessa espansione, per 770 cart
 - Se ogni riga finisce sulla carta giusta, i file usano quel formato.
 - Altrimenti le carte con nome ripetuto restano fuori dai file e compaiono in "Da inserire a mano", con il link alla loro pagina Cardmarket.
 
+Una coppia, "What Else Can I Do?" di Wilds Unknown, non ha una versione nel link di Cardmarket: va sempre a mano.
+
 In entrambi i casi la schermata finale ricorda di controllare la pagina prima di pubblicare.
 
 ### CardNexus
