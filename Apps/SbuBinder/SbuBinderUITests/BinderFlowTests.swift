@@ -112,6 +112,35 @@ final class BinderFlowTests: XCTestCase {
     }
 
     @MainActor
+    func testSparesBecomeCardmarketFiles() throws {
+        let app = XCUIApplication.binder(.sample)
+        app.element("export").tapWhenReady()
+        XCTAssertTrue(app.element("exportSummary").waitForExistence(timeout: 5))
+        XCTAssertTrue(app.element("exportSummary").label.contains("5"), app.element("exportSummary").label)
+        try app.audit()
+        shot(app, "9-export")
+
+        app.element("continue").tapWhenReady()
+        for (rarity, price) in [("Common", "0,10"), ("Uncommon", "0,20"), ("Super Rare", "2,50")] {
+            let field = app.textFields["price-\(rarity)"]
+            field.tapWhenReady()
+            field.typeText(price)
+        }
+        XCTAssertTrue(app.element("withoutPrice").label.contains("1"), app.element("withoutPrice").label)
+        // The audit reads the screen, not the keyboard over it.
+        app.element("dismissKeyboard").tapWhenReady()
+        shot(app, "10-prices")
+        try app.audit()
+
+        app.element("makeFiles").tapWhenReady()
+        XCTAssertTrue(app.staticTexts["cardmarket-The-First-Chapter.csv"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["cardmarket-Into-the-Inklands.csv"].exists)
+        XCTAssertTrue(app.element("shareFiles").isHittable)
+        try app.audit()
+        shot(app, "11-files")
+    }
+
+    @MainActor
     private func shot(_ app: XCUIApplication, _ name: String) {
         guard let dir = Self.shots else { return }
         try? app.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(name).png"))

@@ -122,6 +122,126 @@
         }
       }
     },
+    "%lld copie da esportare": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copy to export"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copies to export"
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copia da esportare"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copie da esportare"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld copie non più nel catalogo: restano fuori dai file.": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copy no longer in the catalog: left out of the files."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copies no longer in the catalog: left out of the files."
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copia non più nel catalogo: resta fuori dai file."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copie non più nel catalogo: restano fuori dai file."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld copie senza prezzo: restano fuori dai file.": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copy without a price: left out of the files."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copies without a price: left out of the files."
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copia senza prezzo: resta fuori dai file."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld copie senza prezzo: restano fuori dai file."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "%lld copie, %lld carte diverse": {
       "localizations": {
         "it": {
@@ -383,6 +503,22 @@
         }
       }
     },
+    "Apre la pagina su Cardmarket": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the page on Cardmarket"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apre la pagina su Cardmarket"
+          }
+        }
+      }
+    },
     "Apri Impostazioni": {
       "localizations": {
         "en": {
@@ -395,6 +531,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apri Impostazioni"
+          }
+        }
+      }
+    },
+    "Cardmarket": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cardmarket"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cardmarket"
           }
         }
       }
@@ -427,6 +579,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cerca una carta"
+          }
+        }
+      }
+    },
+    "Che cosa": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Che cosa"
           }
         }
       }
@@ -465,6 +633,86 @@
         }
       }
     },
+    "Condividi i file": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share the files"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condividi i file"
+          }
+        }
+      }
+    },
+    "Continua": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua"
+          }
+        }
+      }
+    },
+    "Copie da tenere": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies to keep"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copie da tenere"
+          }
+        }
+      }
+    },
+    "Crea i file": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create the files"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea i file"
+          }
+        }
+      }
+    },
+    "Da inserire a mano": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To list by hand"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Da inserire a mano"
+          }
+        }
+      }
+    },
     "Dati delle carte da LorcanaJSON, immagini dal sito ufficiale delle carte Disney Lorcana di Ravensburger.": {
       "localizations": {
         "en": {
@@ -477,6 +725,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dati delle carte da LorcanaJSON, immagini dal sito ufficiale delle carte Disney Lorcana di Ravensburger."
+          }
+        }
+      }
+    },
+    "Doppioni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spares"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doppioni"
           }
         }
       }
@@ -513,6 +777,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "Epica"
+          }
+        }
+      }
+    },
+    "Esporta": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esporta"
+          }
+        }
+      }
+    },
+    "File pronti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files ready"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File pronti"
           }
         }
       }
@@ -612,6 +908,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Iconica"
+          }
+        }
+      }
+    },
+    "Il prezzo vale anche per le foil: %lld copie.": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "The price also applies to foils: %lld copy."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "The price also applies to foils: %lld copies."
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Il prezzo vale anche per le foil: %lld copia."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Il prezzo vale anche per le foil: %lld copie."
+                }
+              }
+            }
           }
         }
       }
@@ -874,6 +1210,22 @@
         }
       }
     },
+    "Nei file foil spunta tu la casella Foil. Prima di pubblicare, controlla sulla pagina di Cardmarket che carte e prezzi siano giusti.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In the foil files, tick the Foil box yourself. Before you publish, check on the Cardmarket page that cards and prices are right."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nei file foil spunta tu la casella Foil. Prima di pubblicare, controlla sulla pagina di Cardmarket che carte e prezzi siano giusti."
+          }
+        }
+      }
+    },
     "Nella collezione": {
       "localizations": {
         "en": {
@@ -970,6 +1322,22 @@
         }
       }
     },
+    "Non riesco a scrivere i file. Libera spazio sull'iPhone e riprova.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to write the files. Free up space on your iPhone and try again."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non riesco a scrivere i file. Libera spazio sull'iPhone e riprova."
+          }
+        }
+      }
+    },
     "Non riesco ad aprire la tua collezione": {
       "localizations": {
         "en": {
@@ -1002,6 +1370,22 @@
         }
       }
     },
+    "Per dove": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per dove"
+          }
+        }
+      }
+    },
     "Possedute": {
       "localizations": {
         "en": {
@@ -1014,6 +1398,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "Possedute"
+          }
+        }
+      }
+    },
+    "Prezzi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prices"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prezzi"
+          }
+        }
+      }
+    },
+    "Prezzo di una copia": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Price of one copy"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prezzo di una copia"
           }
         }
       }
@@ -1046,6 +1462,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Quale di queste?"
+          }
+        }
+      }
+    },
+    "Queste carte hanno lo stesso nome di un'altra, o non hanno una pagina su Cardmarket: in un file finirebbero su quella sbagliata.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These cards share their name with another one, or have no page on Cardmarket: in a file they would land on the wrong card."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Queste carte hanno lo stesso nome di un'altra, o non hanno una pagina su Cardmarket: in un file finirebbero su quella sbagliata."
           }
         }
       }
@@ -1364,6 +1796,38 @@
         }
       }
     },
+    "Tutto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutto"
+          }
+        }
+      }
+    },
+    "Un file per espansione. Li carichi dal computer, con un'estensione del browser. Le carte restano nella collezione: le togli tu quando le hai vendute.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One file per expansion. You load them from a computer, with a browser extension. The cards stay in your collection: you remove them once sold."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un file per espansione. Li carichi dal computer, con un'estensione del browser. Le carte restano nella collezione: le togli tu quando le hai vendute."
+          }
+        }
+      }
+    },
     "Uncommon": {
       "comment": "A card rarity, as the catalog stores it.",
       "extractionState": "manual",
@@ -1378,6 +1842,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Non comune"
+          }
+        }
+      }
+    },
+    "file CSV, %lld copie": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "CSV files, %lld copy"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "CSV files, %lld copies"
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "file CSV, %lld copia"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "file CSV, %lld copie"
+                }
+              }
+            }
           }
         }
       }

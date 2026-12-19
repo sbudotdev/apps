@@ -16,6 +16,8 @@ extension XCUIApplication {
         app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
         app.launchArguments += ["-hasSeenUnofficialNotice", "YES"]
         app.launchArguments += [store == .empty ? "-SBU_EMPTY_STORE" : "-FASTLANE_SNAPSHOT", "YES"]
+        // So the prices of one test never reach the next.
+        app.launchArguments += ["-rarityPrices", "{}", "-copiesToKeep", "1"]
         app.launch()
         return app
     }

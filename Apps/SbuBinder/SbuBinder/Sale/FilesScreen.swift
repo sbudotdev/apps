@@ -1,0 +1,126 @@
+import SbuKit
+import SwiftUI
+
+/// Last step: the files, ready to share, and the cards to list by hand.
+struct FilesScreen: View {
+    let draft: SaleDraft
+    let close: () -> Void
+    @Environment(Library.self) private var library
+    @State private var urls: [URL] = []
+    @State private var hasFailed = false
+
+    var body: some View {
+        let export = export
+        List {
+            Section {
+                SbuFigure(
+                    value: export.files.count.formatted(),
+                    fullStop: urls.isEmpty ? .waiting : .set,
+                    context: Text("file CSV, \(export.files.reduce(0) { $0 + $1.copies }) copie")
+                )
+                .listRowBackground(Color.clear)
+                .padding(.horizontal, SbuTheme.space4)
+                .listRowInsets(EdgeInsets())
+            }
+            if hasFailed {
+                Section {
+                    Label("Non riesco a scrivere i file. Libera spazio sull'iPhone e riprova.", systemImage: "exclamationmark.triangle")
+                }
+            }
+            if !export.files.isEmpty {
+                Section {
+                    ForEach(export.files) { file in
+                        VStack(alignment: .leading) {
+                            // Read aloud as words, found by the file's own name.
+                            Text(verbatim: file.name)
+                                .accessibilityLabel(Text(verbatim: file.name.replacing("-", with: " ").replacing(".csv", with: "")))
+                                .accessibilityIdentifier(file.name)
+                            Text("\(file.copies) copie")
+                                .font(.subheadline)
+                                .foregroundStyle(SbuTheme.inkMuted)
+                        }
+                    }
+                } footer: {
+                    Text("Nei file foil spunta tu la casella Foil. Prima di pubblicare, controlla sulla pagina di Cardmarket che carte e prezzi siano giusti.")
+                }
+            }
+            if !export.byHand.isEmpty {
+                Section {
+                    ForEach(export.byHand, id: \.self) { line in
+                        byHand(line)
+                    }
+                } header: {
+                    Text("Da inserire a mano")
+                } footer: {
+                    Text("Queste carte hanno lo stesso nome di un'altra, o non hanno una pagina su Cardmarket: in un file finirebbero su quella sbagliata.")
+                }
+            }
+        }
+        .scrollContentBackground(.hidden)
+        .background(SbuTheme.paper)
+        .navigationTitle("File pronti")
+        .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .confirmationAction) {
+                Button("Fine", action: close)
+            }
+        }
+        .safeAreaInset(edge: .bottom) {
+            if !urls.isEmpty {
+                ShareLink("Condividi i file", items: urls)
+                    .buttonStyle(SbuButtonStyle(.primary))
+                    .accessibilityIdentifier("shareFiles")
+                    .padding(SbuTheme.space4)
+                    .background(SbuTheme.paper)
+            }
+        }
+        .task {
+            do {
+                urls = try ExportFolder.write(export.files)
+            } catch {
+                hasFailed = true
+            }
+        }
+    }
+
+    private var export: CardmarketExport {
+        CardmarketExport(draft.lines, plainFinish: library.pack.finishes.first?.id ?? "")
+    }
+
+    @ViewBuilder
+    private func byHand(_ line: SaleLine) -> some View {
+        let finish = library.pack.finishes.first { $0.id == line.finish }.map { String(localized: $0.label) } ?? line.finish
+        let label = VStack(alignment: .leading) {
+            Text(verbatim: line.card.name)
+            Text(verbatim: "\(line.quantity) × \(line.price.formatted(.currency(code: "EUR"))), \(finish), \(LanguageName.of(line.language)), \(line.condition.name)")
+                .font(.subheadline)
+                .foregroundStyle(SbuTheme.inkMuted)
+        }
+        if let url = line.card.cardmarketURL {
+            Link(destination: url) { label }
+                .tint(SbuTheme.ink)
+                .accessibilityHint(Text("Apre la pagina su Cardmarket"))
+        } else {
+            label
+        }
+    }
+}
+
+#Preview("Light") {
+    NavigationStack { FilesScreen(draft: .preview, close: {}) }
+        .environment(Library())
+}
+
+#Preview("Dark") {
+    NavigationStack { FilesScreen(draft: .preview, close: {}) }
+        .environment(Library())
+        .preferredColorScheme(.dark)
+}
+
+private extension SaleDraft {
+    @MainActor
+    static var preview: SaleDraft {
+        let holdings = ["1", "5"].map { Holding(copy: CopyKey(game: "lorcana", cardID: $0, language: "it", finish: "normal"), quantity: 2, price: 1) }
+        return SaleDraft(holdings, prices: [:]) { Library().catalog?.saleCard(id: $0) }
+    }
+}

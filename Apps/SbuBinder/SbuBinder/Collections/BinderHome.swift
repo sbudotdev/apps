@@ -10,6 +10,7 @@ struct BinderHome: View {
     @Query private var entries: [CollectionEntry]
     @State private var isScanning = false
     @State private var isSearching = false
+    @State private var isExporting = false
     @State private var openedCard: String?
     @State private var openedSet: CardSet?
 
@@ -29,6 +30,7 @@ struct BinderHome: View {
                 ScannerScreen(model: ScanModel(library: library, store: CollectionStore(context: context)))
             }
             .sheet(isPresented: $isSearching) { CatalogSearchSheet() }
+            .sheet(isPresented: $isExporting) { ExportScreen() }
     }
 
     private var content: some View {
@@ -58,12 +60,19 @@ struct BinderHome: View {
 
     /// Always under the thumb, over the grid's last row.
     private var actions: some View {
-        Button("Scansiona", systemImage: "camera.viewfinder") { isScanning = true }
-            .buttonStyle(SbuButtonStyle(.primary))
-            .accessibilityIdentifier("scan")
-            .padding(.horizontal, SbuTheme.space4)
-            .padding(.vertical, SbuTheme.space2)
-            .background(SbuTheme.paper)
+        HStack(spacing: SbuTheme.space3) {
+            Button("Scansiona", systemImage: "camera.viewfinder") { isScanning = true }
+                .buttonStyle(SbuButtonStyle(.primary))
+                .accessibilityIdentifier("scan")
+            if !entries.isEmpty {
+                Button("Esporta") { isExporting = true }
+                    .buttonStyle(SbuButtonStyle(.secondary))
+                    .accessibilityIdentifier("export")
+            }
+        }
+        .padding(.horizontal, SbuTheme.space4)
+        .padding(.vertical, SbuTheme.space2)
+        .background(SbuTheme.paper)
     }
 
     private func setSection(_ set: CardSet, cards: [OwnedCard]) -> some View {
