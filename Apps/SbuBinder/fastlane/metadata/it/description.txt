@@ -3,7 +3,8 @@ Sbu Binder cataloga le tue carte Disney Lorcana: inquadri una carta, l'app legge
 - Riconosce la carta dal numero e dal set stampati in basso, in qualunque lingua: italiano, inglese, francese, tedesco.
 - Modalità raffica: tieni ferma la carta e si salva da sola, con una vibrazione e il tasto Annulla. Fatta per sessioni da centinaia di carte.
 - Normale o foil con un interruttore che resta attivo tra una carta e l'altra; più copie della stessa carta, per finitura e lingua.
-- Più collezioni con il loro nome, e per ciascuna quante carte hai di ogni set.
+- Una sola collezione, con quante carte hai di ogni set.
+- Esporta i doppioni in file CSV per Cardmarket, uno per espansione, con un prezzo per rarità.
 - Se una carta non si legge (bustina, riflessi, usura), la cerchi per nome nel catalogo e la aggiungi a mano.
 - Il catalogo completo è dentro l'app: funziona anche senza rete.
 

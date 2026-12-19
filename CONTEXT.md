@@ -173,6 +173,36 @@ _Avoid_: flashcard, nota
 Un gruppo di **Carte** con le sue impostazioni di ripasso; può contenere sottomazzi.
 _Avoid_: collezione, cartella
 
+### Sbu Binder
+
+**Collezione** (_Collection_):
+Tutte le carte che possiedi. Ce n'è una sola ed è fatta di **Voci**. Non è un mazzo da gioco.
+_Avoid_: mazzo, cartella, album, raccoglitore
+
+**Voce** (_Entry_):
+Quante copie di una carta possiedi, in una **Finitura**, in una lingua e in una **Condizione**. La stessa carta in foil, in un'altra lingua o più rovinata è un'altra Voce.
+_Avoid_: riga, elemento
+
+**Condizione** (_Condition_):
+Quanto è rovinata una copia, sulla scala di Cardmarket: da Mint a Poor. Chi non la sceglie ha Near Mint.
+_Avoid_: stato, qualità
+
+**Doppione** (_Spare_):
+Una copia oltre quelle da tenere di una carta, contando insieme lingue, **Finiture** e **Condizioni**.
+_Avoid_: extra, scambio
+
+**Finitura** (_Finish_):
+Come è stampata una copia: normale o foil. La lettura della riga non la distingue: la sceglie l'utente.
+_Avoid_: versione, variante
+
+**Pack** (_Game pack_):
+Quello che Sbu Binder sa di un gioco: catalogo, dove sta la **Riga identificativa**, come si legge, lingue e finiture. Per ora c'è solo Disney Lorcana.
+_Avoid_: gioco, plugin, espansione
+
+**Riga identificativa** (_Identifying line_):
+La riga in basso sulla carta con numero, lingua e set, come `127/204 • IT • 5`. Numero e set identificano la carta in ogni lingua.
+_Avoid_: codice, seriale, numero di collezione
+
 ### Sbu Noise
 
 **Suono** (_Sound_):
