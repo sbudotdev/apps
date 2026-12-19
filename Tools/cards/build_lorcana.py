@@ -17,6 +17,7 @@ Tables:
   print is the Vision revision 2 feature print as little-endian float16
   card_search  FTS5 over every language's names, for the manual search
   card_set(code, lang, name, number, base_count)
+  card_sale(card_id, name, finishes, cardmarket_id, cardmarket_url, expansion, version, is_repeated)
   meta(key, value)
 
 line_key is the printed bottom line without the language ("1/204 • EN • 1" -> "1/204|1"), the same key the
@@ -52,6 +53,7 @@ USER_AGENT = "SbuBinderCatalogBuilder/1.0"
 # The art window on a straightened card, in top-left normalized coordinates. Same values as LorcanaPack.artRegion.
 ART_REGION = (0.04, 0.04, 0.92, 0.48)
 LINE = re.compile(r"^(?P<left>.*?)\s*[•·]\s*(?P<lang>[A-Z]{2})\s*[•·]\s*(?P<right>\S+)\s*$")
+CARDMARKET = re.compile(r"^https://www\.cardmarket\.com/en/Lorcana/Products/Singles/([^/]+)/[^/]+?(?:-V(\d+))?$")
 
 
 def line_key(full_identifier: str) -> str | None:
@@ -61,6 +63,20 @@ def line_key(full_identifier: str) -> str | None:
         return None
     left = re.sub(r"\s+", "", match["left"]).upper()
     return f"{left}|{match['right'].upper()}"
+
+
+def sale_row(card: dict) -> tuple:
+    """(finishes, Cardmarket id, url, expansion, version) from a LorcanaJSON record."""
+    links = card.get("externalLinks") or {}
+    url = (links.get("cardmarketUrl") or "").split("?")[0] or None
+    match = CARDMARKET.match(url or "")
+    types = card.get("foilTypes") or []
+    finishes = [name for name, held in (
+        ("normal", not types or "None" in types),
+        ("foil", not types or any(kind != "None" for kind in types)),
+    ) if held]
+    return (",".join(finishes), links.get("cardmarketId"), url,
+            match[1] if match else None, int(match[2]) if match and match[2] else None)
 
 
 def fetch(url: str) -> bytes:
@@ -186,6 +202,10 @@ def build(args: argparse.Namespace) -> None:
         CREATE TABLE card_set(
             code TEXT NOT NULL, lang TEXT NOT NULL, name TEXT NOT NULL, number INTEGER,
             base_count INTEGER, PRIMARY KEY(code, lang)) WITHOUT ROWID;
+        CREATE TABLE card_sale(
+            card_id INTEGER PRIMARY KEY REFERENCES card(id), name TEXT NOT NULL, finishes TEXT NOT NULL,
+            cardmarket_id INTEGER, cardmarket_url TEXT, expansion TEXT, version INTEGER,
+            is_repeated INTEGER NOT NULL DEFAULT 0);
         """
     )
     meta = {
@@ -217,6 +237,9 @@ def build(args: argparse.Namespace) -> None:
              base.get("cost"), base.get("artistsText", ""), base.get("baseId"), base.get("enchantedId"),
              (CACHE / "thumbs-heic" / f"{card_id}.heic").read_bytes(), half_floats(print_file.read_bytes())),
         )
+        finishes, cardmarket_id, url, expansion, version = sale_row(base)
+        db.execute("INSERT INTO card_sale VALUES (?, ?, ?, ?, ?, ?, ?, 0)",
+                   (card_id, base["fullName"], finishes, cardmarket_id, url, expansion, version))
         for lang, card in by.items():
             key = line_key(card["fullIdentifier"])
             if key:
@@ -230,6 +253,10 @@ def build(args: argparse.Namespace) -> None:
 
     if missing_prints:
         sys.exit(f"no feature print for {len(missing_prints)} cards, first {missing_prints[:5]}")
+    # Shops find a card by name inside an expansion: these names alone are not enough.
+    db.execute("""
+        UPDATE card_sale SET is_repeated = 1 WHERE expansion IS NOT NULL AND (version IS NOT NULL OR (expansion, name) IN
+            (SELECT expansion, name FROM card_sale GROUP BY expansion, name HAVING count(*) > 1))""")
     db.commit()
     db.execute("INSERT INTO card_search(card_search) VALUES ('optimize')")
     db.commit()
@@ -285,6 +312,11 @@ def self_check() -> None:
     assert line_key("4a/204 • EN • 3") == "4A/204|3"
     assert line_key("12/31 • DE • Q1") == "12/31|Q1"
     assert line_key("EN • Q3") is None
+    link = "https://www.cardmarket.com/en/Lorcana/Products/Singles/The-First-Chapter/"
+    assert sale_row({"foilTypes": ["Magma"], "externalLinks": {"cardmarketId": 9, "cardmarketUrl": link + "Hades-V2?language=1"}}) \
+        == ("foil", 9, link + "Hades-V2", "The-First-Chapter", 2)
+    assert sale_row({"foilTypes": ["None", "Silver"]}) == ("normal,foil", None, None, None, None)
+    assert sale_row({"foilTypes": ["None"]})[0] == "normal"
 
 
 if __name__ == "__main__":

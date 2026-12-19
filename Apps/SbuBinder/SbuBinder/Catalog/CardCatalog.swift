@@ -56,6 +56,28 @@ nonisolated final class CardCatalog: Sendable {
         (try? reader.rows("\(cardSelect) WHERE c.set_code = ? ORDER BY c.number, c.id", [.text(code)], card)) ?? []
     }
 
+    /// What the shops know about a card; `nil` for a card, or a catalog, without sale data.
+    func saleCard(id: String) -> SaleCard? {
+        guard let number = Int(id) else { return nil }
+        let sql = """
+            SELECT s.name, c.rarity, s.finishes, s.cardmarket_id, s.cardmarket_url, s.expansion, s.version, s.is_repeated
+            FROM card_sale s JOIN card c ON c.id = s.card_id WHERE s.card_id = ?
+            """
+        return (try? reader.rows(sql, [.integer(number)]) { row in
+            SaleCard(
+                id: id,
+                name: row.text(0) ?? "",
+                rarity: row.text(1) ?? "",
+                finishes: (row.text(2) ?? "").split(separator: ",").map(String.init),
+                cardmarketID: row.text(3).flatMap { Int($0) },
+                cardmarketURL: row.text(4).flatMap { URL(string: $0) },
+                expansion: row.text(5),
+                version: row.text(6).flatMap { Int($0) },
+                isNameRepeated: row.integer(7) != 0
+            )
+        })?.first
+    }
+
     /// The cards printed with this line key in any language. Usually one; a few promos share a line.
     func cardIDs(lineKey: String) -> [String] {
         (try? reader.rows("SELECT DISTINCT card_id FROM card_text WHERE line_key = ? ORDER BY card_id", [.text(lineKey)]) { String($0.integer(0)) }) ?? []

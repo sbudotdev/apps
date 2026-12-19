@@ -36,6 +36,18 @@ final class Library {
         catalog?.card(id: id)
     }
 
+    /// The finishes a card was printed in, by id; all the pack's when the catalog does not say.
+    func finishIDs(of cardID: String) -> [String] {
+        catalog?.saleCard(id: cardID)?.finishes ?? pack.finishes.map(\.id)
+    }
+
+    /// A copy of the card in `finish`, or in the one finish it exists in: an Enchanted is always foil.
+    func copy(_ cardID: String, language: String, finish: String) -> CopyKey {
+        let printed = finishIDs(of: cardID)
+        return CopyKey(game: pack.id, cardID: cardID, language: language,
+                       finish: printed.contains(finish) ? finish : printed.first ?? finish)
+    }
+
     /// The collection's cards of this pack, each with every copy counted, whatever finish or language.
     func ownedCards(in collection: CardCollection) -> [OwnedCard] {
         let entries = (collection.entries ?? []).filter { $0.game == pack.id }
