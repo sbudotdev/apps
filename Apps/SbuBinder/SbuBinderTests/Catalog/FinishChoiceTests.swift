@@ -1,6 +1,7 @@
 import Testing
 @testable import SbuBinder
 
+@Suite(.enabled(if: BundledCatalog.isBuilt, BundledCatalog.missing))
 @MainActor
 struct FinishChoiceTests {
     let library = Library()

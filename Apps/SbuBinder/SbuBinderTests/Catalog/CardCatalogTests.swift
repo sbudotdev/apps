@@ -3,6 +3,7 @@ import Testing
 @testable import SbuBinder
 
 /// Runs against the real catalog in the app bundle: build it first with Tools/cards/build_lorcana.py.
+@Suite(.enabled(if: BundledCatalog.isBuilt, BundledCatalog.missing))
 struct CardCatalogTests {
     let catalog: CardCatalog
 

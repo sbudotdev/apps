@@ -2,6 +2,7 @@ import Testing
 @testable import SbuBinder
 
 /// Runs against the real catalog: rebuild it with Tools/cards/build_lorcana.py after changing the script.
+@Suite(.enabled(if: BundledCatalog.isBuilt, BundledCatalog.missing))
 struct SaleCardTests {
     let catalog: CardCatalog
 
