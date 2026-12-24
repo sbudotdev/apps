@@ -8,19 +8,24 @@ struct CacheSettings: View {
 
     var body: some View {
         Form {
-            LabeledContent("Spazio usato", value: byteSize.sizeText)
-            Text("Sbu Clean ricorda come ha descritto ogni foto, non la foto. Una foto che cambia viene letta di nuovo.")
-                .font(SbuTheme.footnote)
-                .foregroundStyle(SbuTheme.inkMuted)
-                .fixedSize(horizontal: false, vertical: true)
-            Button("Svuota la cache") {
-                if let cache = model.cache {
-                    CacheFolder.empty(cache)
-                    byteSize = CacheFolder.byteSize(of: cache)
+            Section {
+                LabeledContent("Spazio usato", value: byteSize.sizeText)
+                Button("Svuota la cache") {
+                    if let cache = model.cache {
+                        CacheFolder.empty(cache)
+                        byteSize = CacheFolder.byteSize(of: cache)
+                    }
                 }
+                .disabled(byteSize == 0 || model.isScanning)
+            } footer: {
+                Text("Sbu Clean ricorda come ha descritto ogni foto, non la foto. Una foto che cambia viene letta di nuovo.")
+                    .frame(maxWidth: .infinity, alignment: .leading)
             }
-            .disabled(byteSize == 0 || model.isScanning)
         }
+        .formStyle(.grouped)
+        .scrollDisabled(true)
+        .fixedSize(horizontal: false, vertical: true)
+        .frame(maxHeight: .infinity, alignment: .top)
         .task {
             byteSize = model.cache.map(CacheFolder.byteSize) ?? 0
         }

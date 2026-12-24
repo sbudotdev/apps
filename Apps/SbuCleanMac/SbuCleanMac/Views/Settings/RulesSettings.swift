@@ -11,6 +11,7 @@ struct RulesSettings: View {
                 .fixedSize(horizontal: false, vertical: true)
             RulesList()
         }
+        .frame(maxHeight: .infinity, alignment: .top)
     }
 }
 

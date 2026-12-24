@@ -87,6 +87,14 @@ struct ScreenshotTests {
         await shoot("04-sources-found") {
             RootView().environment(model).environment(thumbnails)
         }
+        // The smallest window the app allows.
+        let smallest = CGSize(width: SbuTheme.gridCell * 36, height: SbuTheme.gridCell * 24)
+        await shoot("04-sources-found-smallest", size: smallest) {
+            RootView().environment(model).environment(thumbnails)
+        }
+        await shoot("05-results-smallest", size: smallest) {
+            NavigationStack { ResultsScreen(path: .constant([.results])) }.tint(SbuTheme.ink).environment(model).environment(thumbnails)
+        }
         await shoot("05-results") {
             NavigationStack { ResultsScreen(path: .constant([.results])) }.tint(SbuTheme.ink).environment(model).environment(thumbnails)
         }
