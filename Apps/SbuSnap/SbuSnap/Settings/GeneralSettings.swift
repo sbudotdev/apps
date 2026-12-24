@@ -62,6 +62,8 @@ struct GeneralSettings: View {
     }
 }
 
+// The previews stand on the fakes, which a release build does not carry.
+#if DEBUG
 #Preview("Light") {
     GeneralSettings()
         .environment(SnapModel.preview)
@@ -72,3 +74,4 @@ struct GeneralSettings: View {
         .environment(SnapModel.preview)
         .preferredColorScheme(.dark)
 }
+#endif

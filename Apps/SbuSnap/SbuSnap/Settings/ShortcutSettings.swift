@@ -41,6 +41,8 @@ struct ShortcutSettings: View {
     }
 }
 
+// The previews stand on the fakes, which a release build does not carry.
+#if DEBUG
 #Preview("Light") {
     ShortcutSettings()
         .environment(SnapModel.preview)
@@ -51,3 +53,4 @@ struct ShortcutSettings: View {
         .environment(SnapModel.preview)
         .preferredColorScheme(.dark)
 }
+#endif

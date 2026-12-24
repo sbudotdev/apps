@@ -79,6 +79,8 @@ struct ShortcutRow: View {
     }
 }
 
+// The previews stand on the fakes, which a release build does not carry.
+#if DEBUG
 #Preview("Light") {
     Form { ShortcutRow(command: .leftHalf) }
         .formStyle(.grouped)
@@ -93,3 +95,4 @@ struct ShortcutRow: View {
         .environment(ShortcutRecorder())
         .preferredColorScheme(.dark)
 }
+#endif

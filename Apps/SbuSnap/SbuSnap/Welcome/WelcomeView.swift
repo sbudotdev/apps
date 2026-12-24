@@ -54,6 +54,8 @@ struct WelcomeView: View {
     }
 }
 
+// The previews stand on the fakes, which a release build does not carry.
+#if DEBUG
 #Preview("Light") {
     WelcomeView()
         .environment(SnapModel.preview)
@@ -64,3 +66,4 @@ struct WelcomeView: View {
         .environment(SnapModel.preview)
         .preferredColorScheme(.dark)
 }
+#endif

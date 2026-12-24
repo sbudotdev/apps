@@ -66,6 +66,8 @@ struct EdgeSettingsView: View {
     }
 }
 
+// The previews stand on the fakes, which a release build does not carry.
+#if DEBUG
 #Preview("Light") {
     EdgeSettingsView()
         .environment(SnapModel.preview)
@@ -76,3 +78,4 @@ struct EdgeSettingsView: View {
         .environment(SnapModel.preview)
         .preferredColorScheme(.dark)
 }
+#endif

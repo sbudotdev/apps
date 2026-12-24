@@ -38,6 +38,8 @@ struct CommandRow: View {
     }
 }
 
+// The previews stand on the fakes, which a release build does not carry.
+#if DEBUG
 #Preview("Light") {
     CommandRow(command: .leftHalf)
         .environment(SnapModel.preview)
@@ -50,3 +52,4 @@ struct CommandRow: View {
         .padding()
         .preferredColorScheme(.dark)
 }
+#endif

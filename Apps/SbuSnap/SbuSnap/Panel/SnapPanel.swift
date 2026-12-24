@@ -82,6 +82,8 @@ struct SnapPanel: View {
     }
 }
 
+// The previews stand on the fakes, which a release build does not carry.
+#if DEBUG
 #Preview("Light") {
     SnapPanel()
         .environment(SnapModel.preview)
@@ -94,3 +96,4 @@ struct SnapPanel: View {
         .environment(\.sbuAccent, .authenticator)
         .preferredColorScheme(.dark)
 }
+#endif
