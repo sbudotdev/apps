@@ -26,12 +26,13 @@ struct KeyRow: View {
                 }
             }
         }
+        .blockRow()
         .accessibilityElement(children: .combine)
         .accessibilityIdentifier("key-row")
     }
 
     private var status: some View {
-        HStack(spacing: SbuTheme.space2) {
+        HStack(alignment: .firstTextBaseline, spacing: SbuTheme.space2) {
             SbuRowMark(filled: shield.settings.hasKey)
             Text(shield.settings.hasKey ? "Abbinata" : "Nessuna")
                 .foregroundStyle(SbuTheme.inkMuted)

@@ -10,16 +10,18 @@ struct ShieldControls: View {
         VStack(alignment: .leading, spacing: SbuTheme.space4) {
             Toggle("Schermo attivo", isOn: $shield.isOn)
                 .sbuAffectsFigure(shield.isOn)
+            if shield.isKeyAvailable, shield.settings.hasKey {
+                Divider()
+                Button("Chiudi a chiave", action: lock)
+                    .blockRow()
+                KeyNoticeText(notice: shield.keyNotice)
+            }
             Divider()
             PostModeRow(shield: shield)
             Divider()
             Button("Cambia le app", action: pick)
+                .blockRow()
             if shield.isKeyAvailable {
-                if shield.settings.hasKey {
-                    Divider()
-                    Button("Chiudi a chiave", action: lock)
-                    KeyNoticeText(notice: shield.keyNotice)
-                }
                 Divider()
                 KeyRow(shield: shield)
             }

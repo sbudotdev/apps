@@ -6,6 +6,8 @@ private struct BlockCard: ViewModifier {
     func body(content: Content) -> some View {
         content
             .font(SbuTheme.body)
+            // A label that wraps at the larger text sizes stays on the leading edge.
+            .multilineTextAlignment(.leading)
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(SbuTheme.space4)
             .background(SbuTheme.surfaceRaised, in: .rect(cornerRadius: SbuTheme.radiusCard))

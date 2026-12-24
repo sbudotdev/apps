@@ -20,15 +20,10 @@ struct KeyView: View {
                     Button(settings.hasKey ? "Cambia chiave" : "Abbina una chiave", action: pair)
                     if settings.hasKey {
                         Button("Chiudi senza chiave") { isConfirmingLock = true }
-                            .confirmationDialog("Per aprire servirà la chiave.", isPresented: $isConfirmingLock, titleVisibility: .visible) {
-                                Button("Chiudi a chiave", action: lock)
-                                Button("Annulla", role: .cancel) {}
-                            }
+                            .keyConfirmation("Per aprire servirà la chiave.", isPresented: $isConfirmingLock, button: "Chiudi a chiave", action: lock)
                         Button("Togli la chiave", role: .destructive) { isConfirmingRemoval = true }
-                            .confirmationDialog("Togliere la chiave?", isPresented: $isConfirmingRemoval, titleVisibility: .visible) {
-                                Button("Togli la chiave", role: .destructive, action: shield.removeKey)
-                                Button("Annulla", role: .cancel) {}
-                            }
+                            .keyConfirmation("Togliere la chiave?", isPresented: $isConfirmingRemoval, button: "Togli la chiave",
+                                             role: .destructive, action: shield.removeKey)
                     }
                 } footer: {
                     // No empty footer: VoiceOver would stop on it.
@@ -49,10 +44,8 @@ struct KeyView: View {
                     }
                     if settings.isKeyLocked, settings.emergencyUnlocksLeft > 0 {
                         Button("Usa uno sblocco di emergenza", role: .destructive) { isConfirmingEmergency = true }
-                            .confirmationDialog("Te ne restano \(settings.emergencyUnlocksLeft).", isPresented: $isConfirmingEmergency, titleVisibility: .visible) {
-                                Button("Sblocca", role: .destructive, action: shield.useEmergencyUnlock)
-                                Button("Annulla", role: .cancel) {}
-                            }
+                            .keyConfirmation("Te ne restano \(settings.emergencyUnlocksLeft).", isPresented: $isConfirmingEmergency,
+                                             button: "Sblocca", role: .destructive, action: shield.useEmergencyUnlock)
                     }
                 } footer: {
                     explanation

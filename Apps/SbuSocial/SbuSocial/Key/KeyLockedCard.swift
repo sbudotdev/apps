@@ -8,7 +8,7 @@ struct KeyLockedCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: SbuTheme.space4) {
             VStack(alignment: .leading, spacing: SbuTheme.space1) {
-                HStack(spacing: SbuTheme.space2) {
+                HStack(alignment: .firstTextBaseline, spacing: SbuTheme.space2) {
                     SbuRowMark(filled: true)
                     Text("Chiuso a chiave")
                 }
@@ -20,6 +20,7 @@ struct KeyLockedCard: View {
             if shield.isKeyAvailable {
                 Divider()
                 Button("Apri con la chiave", action: unlock)
+                    .blockRow()
                 KeyNoticeText(notice: shield.keyNotice)
             }
             Divider()
