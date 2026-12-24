@@ -270,5 +270,13 @@
       "it": "Raccoglitore di carte",
       "en": "Card binder"
     }
+  },
+  "disk": {
+    "accent": "accent-docs",
+    "subject": "a platter hard disk drive, cover off, seen from above",
+    "name": {
+      "it": "Disco rigido",
+      "en": "Hard disk drive"
+    }
   }
 }
