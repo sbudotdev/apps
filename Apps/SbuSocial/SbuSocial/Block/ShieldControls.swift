@@ -1,7 +1,7 @@
 import SbuKit
 import SwiftUI
 
-/// The Shield's switch and the way back to the app picker, in a card under the figure.
+/// The Shield's switch, the way back to the app picker and the Chiave, in a card under the figure.
 struct ShieldControls: View {
     @Bindable var shield: ShieldModel
     let pick: () -> Void
@@ -14,14 +14,21 @@ struct ShieldControls: View {
             PostModeRow(shield: shield)
             Divider()
             Button("Cambia le app", action: pick)
+            if shield.isKeyAvailable {
+                if shield.settings.hasKey {
+                    Divider()
+                    Button("Chiudi a chiave", action: lock)
+                    KeyNoticeText(notice: shield.keyNotice)
+                }
+                Divider()
+                KeyRow(shield: shield)
+            }
         }
-        .font(SbuTheme.body)
-        .padding(SbuTheme.space4)
-        .background(SbuTheme.surfaceRaised, in: .rect(cornerRadius: SbuTheme.radiusCard))
-        .overlay {
-            RoundedRectangle(cornerRadius: SbuTheme.radiusCard)
-                .strokeBorder(SbuTheme.line, lineWidth: SbuTheme.hairline)
-        }
+        .blockCard()
+    }
+
+    private func lock() {
+        Task { await shield.lockWithKey() }
     }
 }
 

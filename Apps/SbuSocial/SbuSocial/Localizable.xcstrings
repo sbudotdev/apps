@@ -31,6 +31,26 @@
         }
       }
     },
+    "Abbina una chiave" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pair a key"
+          }
+        }
+      }
+    },
+    "Abbinata" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paired"
+          }
+        }
+      }
+    },
     "Account" : {
       "localizations" : {
         "en" : {
@@ -61,6 +81,16 @@
         }
       }
     },
+    "Annulla" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
     "App schermata" : {
       "localizations" : {
         "en" : {
@@ -87,6 +117,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Open at launch"
+          }
+        }
+      }
+    },
+    "Apri con la chiave" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open with key"
           }
         }
       }
@@ -131,6 +171,46 @@
         }
       }
     },
+    "Avvicina il tag che vuoi usare come chiave." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold your iPhone near the tag you want as the key."
+          }
+        }
+      }
+    },
+    "Avvicina la tua chiave." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold your iPhone near your key."
+          }
+        }
+      }
+    },
+    "Avvicina un tag alla volta." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold one tag at a time."
+          }
+        }
+      }
+    },
+    "Avvicinalo ancora, per conferma." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold it near again, to confirm."
+          }
+        }
+      }
+    },
     "Basta" : {
       "localizations" : {
         "en" : {
@@ -171,6 +251,16 @@
         }
       }
     },
+    "Cambia chiave" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change key"
+          }
+        }
+      }
+    },
     "Cambia le app" : {
       "localizations" : {
         "en" : {
@@ -181,12 +271,72 @@
         }
       }
     },
+    "Chiave" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Key"
+          }
+        }
+      }
+    },
+    "Chiude lo Schermo a chiave. Per aprire servirà la chiave." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Locks the Shield with the key. You will need the key to open."
+          }
+        }
+      }
+    },
     "Chiudi" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Close"
+          }
+        }
+      }
+    },
+    "Chiudi a chiave" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock with key"
+          }
+        }
+      }
+    },
+    "Chiudi senza chiave" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock without key"
+          }
+        }
+      }
+    },
+    "Chiuso" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Locked"
+          }
+        }
+      }
+    },
+    "Chiuso a chiave" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Locked with key"
           }
         }
       }
@@ -257,6 +407,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "The apps chosen in Block close for the time you pick."
+          }
+        }
+      }
+    },
+    "Lettura non riuscita. Riprova." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reading failed. Try again."
           }
         }
       }
@@ -361,6 +521,16 @@
         }
       }
     },
+    "Nessuna" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None"
+          }
+        }
+      }
+    },
     "Nessuno" : {
       "localizations" : {
         "en" : {
@@ -371,12 +541,52 @@
         }
       }
     },
+    "Non è la tua chiave." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is not your key."
+          }
+        }
+      }
+    },
     "Oggi" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Today"
+          }
+        }
+      }
+    },
+    "Per aprire servirà la chiave." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You will need the key to open."
+          }
+        }
+      }
+    },
+    "Prima abbina una chiave in Sbu Social." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pair a key in Sbu Social first."
+          }
+        }
+      }
+    },
+    "Questo tag cambia a ogni lettura: usane un altro." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This tag changes at every reading: use another one."
           }
         }
       }
@@ -421,12 +631,32 @@
         }
       }
     },
+    "Sblocca" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock"
+          }
+        }
+      }
+    },
     "Sblocca le app per 10 minuti, per pubblicare." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unlocks the apps for 10 minutes, to post."
+          }
+        }
+      }
+    },
+    "Sblocchi di emergenza" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emergency unlocks"
           }
         }
       }
@@ -501,12 +731,50 @@
         }
       }
     },
+    "Senza chiave e senza sblocchi, elimina Sbu Social: lo Schermo si toglie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "With no key and no unlocks left, delete Sbu Social: the Shield comes off."
+          }
+        }
+      }
+    },
     "Statistiche" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stats"
+          }
+        }
+      }
+    },
+    "Te ne restano %lld." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You have %lld left."
+          }
+        },
+        "it" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Te ne resta %lld."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Te ne restano %lld."
+                }
+              }
+            }
           }
         }
       }
@@ -551,6 +819,16 @@
         }
       }
     },
+    "Togli la chiave" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove key"
+          }
+        }
+      }
+    },
     "Togli questo account" : {
       "localizations" : {
         "en" : {
@@ -571,12 +849,62 @@
         }
       }
     },
+    "Togliere la chiave?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove the key?"
+          }
+        }
+      }
+    },
+    "Usa uno sblocco di emergenza" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use an emergency unlock"
+          }
+        }
+      }
+    },
+    "Va bene qualsiasi tag NFC, anche un adesivo. Lascialo dove non arrivi dal divano." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Any NFC tag works, even a sticker. Leave it where you cannot reach it from the sofa."
+          }
+        }
+      }
+    },
     "app schermate" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "apps shielded"
+          }
+        }
+      }
+    },
+    "da %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "for %@"
+          }
+        }
+      }
+    },
+    "da meno di un minuto" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "for less than a minute"
           }
         }
       }

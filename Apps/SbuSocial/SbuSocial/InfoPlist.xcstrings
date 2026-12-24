@@ -1,0 +1,14 @@
+{
+  "sourceLanguage" : "it",
+  "strings" : {
+    "NFCReaderUsageDescription" : {
+      "comment" : "Why the Chiave reads an NFC tag.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Sbu Social reads the NFC tag you chose as the key of the Shield. Only a fingerprint of the tag stays, on your phone." } },
+        "it" : { "stringUnit" : { "state" : "translated", "value" : "Sbu Social legge il tag NFC che hai scelto come chiave dello Schermo. Del tag resta solo un'impronta, sul telefono." } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

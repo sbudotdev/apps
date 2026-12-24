@@ -1,3 +1,4 @@
+import AppIntents
 import AVFoundation
 import SwiftUI
 
@@ -7,13 +8,17 @@ struct SbuSocialApp: App {
     @State private var options: OptionStore
     @State private var pool: WebViewPool
     @State private var usage = UsageLog.isDemo ? UsageLog.demo() : UsageLog()
-    @State private var shield = ShieldModel()
+    @State private var shield: ShieldModel
     @Environment(\.scenePhase) private var scenePhase
 
     init() {
         let options = OptionStore()
         _options = State(initialValue: options)
         _pool = State(initialValue: WebViewPool(options: options))
+        // One Shield for the screens and for "Chiudi a chiave" in Shortcuts, which runs this init too.
+        let shield = UsageLog.isDemo ? ShieldModel.demo() : ShieldModel()
+        _shield = State(initialValue: shield)
+        AppDependencyManager.shared.add(dependency: shield)
         // Videos play with the silent switch on and keep playing in the background, as in SocialLite.
         try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .moviePlayback)
     }

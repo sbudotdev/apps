@@ -18,6 +18,8 @@
 	<string>$(MARKETING_VERSION)</string>
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>NFCReaderUsageDescription</key>
+	<string>Sbu Social legge il tag NFC che hai scelto come chiave dello Schermo. Del tag resta solo un'impronta, sul telefono.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>audio</string>

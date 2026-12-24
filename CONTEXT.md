@@ -269,7 +269,7 @@ _Avoid_: limite, tetto, budget
 
 **Chiave** (_Key_):
 Un tag NFC qualsiasi abbinato a Sbu Social: chiude lo **Schermo**, e da quel momento solo quel tag, o uno dei cinque sblocchi di emergenza, lo riapre. Del tag resta solo un'impronta sul telefono. Eliminare l'app toglie sempre lo **Schermo**.
-_Avoid_: lucchetto, brick, token, badge
+_Avoid_: lucchetto, token, badge
 
 **Routine**:
 Fasce orarie in cui Sbu Social scherma le app native da sola (notte, focus), con avviso 30 minuti prima della notte.

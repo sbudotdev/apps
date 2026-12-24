@@ -25,14 +25,7 @@ struct FocusCard: View {
                     .foregroundStyle(SbuTheme.inkMuted)
             }
         }
-        .font(SbuTheme.body)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(SbuTheme.space4)
-        .background(SbuTheme.surfaceRaised, in: .rect(cornerRadius: SbuTheme.radiusCard))
-        .overlay {
-            RoundedRectangle(cornerRadius: SbuTheme.radiusCard)
-                .strokeBorder(SbuTheme.line, lineWidth: SbuTheme.hairline)
-        }
+        .blockCard()
     }
 }
 

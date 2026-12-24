@@ -32,6 +32,8 @@ targets:
       properties:
         # YouTube keeps playing when you leave the app, as in SocialLite.
         UIBackgroundModes: [audio]
+        # Asked by the system at the first scan of the Chiave; English in InfoPlist.xcstrings.
+        NFCReaderUsageDescription: "Sbu Social legge il tag NFC che hai scelto come chiave dello Schermo. Del tag resta solo un'impronta, sul telefono."
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
     entitlements:
@@ -41,6 +43,8 @@ targets:
         com.apple.developer.family-controls: true
         # The app and its Screen Time extensions share the chosen apps and the schedules here.
         com.apple.security.application-groups: [group.dev.sbu.social]
+        # The Chiave: reads the identifier of the NFC tag that locks the Shield. App target only.
+        com.apple.developer.nfc.readersession.formats: [TAG]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.sbu.social
