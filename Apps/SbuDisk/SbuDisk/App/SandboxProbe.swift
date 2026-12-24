@@ -6,8 +6,9 @@ import AppKit
 /// `-SbuDiskProbeTrash <name>` also moves that child of the folder to the Trash. It answers the
 /// README's question: can a sandboxed build read a whole volume the user picked?
 enum SandboxProbe {
-    static func runIfRequested(on url: URL) {
-        guard UserDefaults.standard.bool(forKey: "SbuDiskProbe") else { return }
+    @discardableResult
+    static func runIfRequested(on url: URL) -> Bool {
+        guard UserDefaults.standard.bool(forKey: "SbuDiskProbe") else { return false }
         Task {
             var lines: [String] = ["url \(url.path(percentEncoded: false))", "sandbox \(ProcessInfo.processInfo.environment["APP_SANDBOX_CONTAINER_ID"] ?? "off")"]
             // Child by child, so the file says where a system prompt stopped the walk.
@@ -40,6 +41,7 @@ enum SandboxProbe {
             try? lines.joined(separator: "\n").write(to: file, atomically: true, encoding: .utf8)
             NSApp.terminate(nil)
         }
+        return true
     }
 
     /// `-SbuDiskProbePanel <folder>` asks for the folder in the open panel instead: the real way in.

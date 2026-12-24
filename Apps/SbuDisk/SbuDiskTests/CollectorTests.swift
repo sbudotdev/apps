@@ -19,7 +19,7 @@ struct CollectorTests {
 
         #expect(collector.items.map(\.name) == ["big"])
         #expect(collector.items[0].url.path(percentEncoded: false) == "/Volumes/Test/d/big")
-        #expect(collector.items[0].folder == "/Volumes/Test/d/")
+        #expect(collector.items[0].folder == "/Volumes/Test/d")
         #expect(collector.totalSize == 800)
         #expect(collector.size(of: tree) == 200)
         #expect(collector.size(of: tree.children[0]) == 100)

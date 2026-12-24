@@ -1,0 +1,39 @@
+import SbuKit
+import SwiftUI
+
+/// The path from the root of the scan to the current folder: each folder before the last goes back to it.
+struct Breadcrumb: View {
+    let map: DiskMap
+
+    var body: some View {
+        ScrollView(.horizontal) {
+            HStack(spacing: SbuTheme.space1) {
+                ForEach(Array(map.chain.enumerated()), id: \.element.id) { level, node in
+                    if level > 0 {
+                        Image(systemName: "chevron.right")
+                            .font(SbuTheme.footnote.weight(.medium))
+                            .foregroundStyle(SbuTheme.inkMuted)
+                            .accessibilityHidden(true)
+                    }
+                    if level < map.chain.count - 1 {
+                        Button { map.go(toLevel: level) } label: { Text(verbatim: node.name) }
+                            .buttonStyle(.plain)
+                            .foregroundStyle(SbuTheme.inkMuted)
+                    } else {
+                        Text(verbatim: node.name)
+                            .fontWeight(.semibold)
+                            .foregroundStyle(SbuTheme.ink)
+                            .accessibilityAddTraits(.isHeader)
+                    }
+                }
+            }
+            .font(SbuTheme.body)
+            .lineLimit(1)
+            .padding(.horizontal, SbuTheme.space4)
+            .padding(.vertical, SbuTheme.space2)
+        }
+        .scrollIndicators(.hidden)
+        .accessibilityElement(children: .contain)
+        .accessibilityLabel("Percorso")
+    }
+}

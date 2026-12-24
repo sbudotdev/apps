@@ -15,7 +15,8 @@ nonisolated struct Collector: Sendable {
 
         /// The folder the item is in, for the list.
         var folder: String {
-            url.deletingLastPathComponent().path(percentEncoded: false)
+            let path = url.deletingLastPathComponent().path(percentEncoded: false)
+            return path.count > 1 && path.hasSuffix("/") ? String(path.dropLast()) : path
         }
     }
 
