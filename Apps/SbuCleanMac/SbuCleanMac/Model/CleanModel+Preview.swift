@@ -1,4 +1,4 @@
-#if DEBUG
+// Not behind DEBUG: the #Preview blocks that use it are compiled in Release too.
 import Foundation
 
 extension CleanModel {
@@ -11,4 +11,3 @@ extension CleanModel {
         )
     }
 }
-#endif

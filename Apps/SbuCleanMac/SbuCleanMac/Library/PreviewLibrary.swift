@@ -1,4 +1,4 @@
-#if DEBUG
+// Not behind DEBUG: the #Preview blocks that use it are compiled in Release too.
 import CoreGraphics
 import Foundation
 
@@ -11,4 +11,3 @@ nonisolated struct PreviewLibrary: PhotoLibraryReading {
     func existing(_ identifiers: [String]) async -> Set<String> { [] }
     func delete(_ identifiers: [String]) async throws {}
 }
-#endif
