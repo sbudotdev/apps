@@ -3,8 +3,9 @@ import Testing
 @testable import SbuDisk
 
 @MainActor
-struct DiskMapTests {
-    private let settings = DiskSettings(defaults: UserDefaults(suiteName: "DiskMapTests-\(UUID().uuidString)")!)
+final class DiskMapTests {
+    private let defaults = TestDefaults()
+    private lazy var settings = DiskSettings(defaults: defaults.store)
     private let trasher = FakeTrasher(busy: ["Installer.dmg"], missing: ["Saggio.mp4"])
     private let tree = FakeTree.home()
 

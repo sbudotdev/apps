@@ -22,7 +22,7 @@ struct ItemRow: View {
                 Text("Non leggibile")
                     .foregroundStyle(SbuTheme.inkMuted)
             } else {
-                Text(share, format: .percent.precision(.fractionLength(share < 0.1 ? 1 : 0)))
+                Text(verbatim: ByteUnits.percent(share))
                     .foregroundStyle(SbuTheme.inkMuted)
                 Text(verbatim: size)
                     .frame(minWidth: 72, alignment: .trailing)

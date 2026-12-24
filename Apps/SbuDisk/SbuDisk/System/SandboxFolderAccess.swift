@@ -5,9 +5,9 @@ struct SandboxFolderAccess: FolderAccess {
     private static let key = "folderBookmarks"
     var defaults = UserDefaults.standard
 
-    func access(to url: URL) async -> URL? {
+    func access(to url: URL, named name: String) async -> URL? {
         if let known = resolve(url) { return known }
-        return await pick(startingAt: url, message: String(localized: "Scegli \(url.lastPathComponent.isEmpty ? url.path(percentEncoded: false) : url.lastPathComponent) per dare a Sbu Disk il permesso di leggerlo."))
+        return await pick(startingAt: url, message: String(localized: "Scegli \(name) per dare a Sbu Disk il permesso di leggerlo."))
     }
 
     func pickFolder() async -> URL? {

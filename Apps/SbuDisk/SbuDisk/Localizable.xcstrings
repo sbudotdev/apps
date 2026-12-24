@@ -1,0 +1,709 @@
+{
+  "sourceLanguage": "it",
+  "strings": {
+    "%@ liberi di %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ free of %2$@"
+          }
+        }
+      }
+    },
+    "%@ nel Cestino. Svuotalo per liberarli.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ in the Trash. Empty it to free that space."
+          }
+        }
+      }
+    },
+    "%lld elementi da parte · %@": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld item set aside · %2$@"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld items set aside · %2$@"
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld elemento da parte · %2$@"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld elementi da parte · %2$@"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld elementi non c'erano più: li ho saltati.": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld item was already gone: I skipped it."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld items were already gone: I skipped them."
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld elemento non c'era più: l'ho saltato."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld elementi non c'erano più: li ho saltati."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld elementi più piccoli": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld smaller item"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld smaller items"
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld elemento più piccolo"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld elementi più piccoli"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld elementi · %@": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld item · %2$@"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld items · %2$@"
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld elemento · %2$@"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld elementi · %2$@"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Analisi in corso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyzing"
+          }
+        }
+      }
+    },
+    "Analizza": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyze"
+          }
+        }
+      }
+    },
+    "Analizza di nuovo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyze Again"
+          }
+        }
+      }
+    },
+    "Analizza una cartella…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyze a Folder…"
+          }
+        }
+      }
+    },
+    "Annulla": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "Anteprima": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick Look"
+          }
+        }
+      }
+    },
+    "Apri": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        }
+      }
+    },
+    "Apri Impostazioni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        }
+      }
+    },
+    "Apri la mappa": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Map"
+          }
+        }
+      }
+    },
+    "Binarie (1 GB = 1024 MB)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Binary (1 GB = 1024 MB)"
+          }
+        }
+      }
+    },
+    "Cartella superiore": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enclosing Folder"
+          }
+        }
+      }
+    },
+    "Chiudi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "Contenuto di %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contents of %@"
+          }
+        }
+      }
+    },
+    "Decimali, come il Finder (1 GB = 1000 MB)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decimal, like the Finder (1 GB = 1000 MB)"
+          }
+        }
+      }
+    },
+    "GB liberi su %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GB free on %@"
+          }
+        }
+      }
+    },
+    "I caratteri Bricolage Grotesque e IBM Plex Mono sono distribuiti con la SIL Open Font License 1.1.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The typefaces Bricolage Grotesque and IBM Plex Mono are distributed under the SIL Open Font License 1.1."
+          }
+        }
+      }
+    },
+    "I contenuti sono nell'elenco accanto, dal più grande.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The contents are in the list beside it, largest first."
+          }
+        }
+      }
+    },
+    "L'analisi si è fermata: il volume o la cartella non c'è più.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The analysis stopped: the volume or folder is gone."
+          }
+        }
+      }
+    },
+    "Li ritrovi nel Cestino finché non lo svuoti.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "They stay in the Trash until you empty it."
+          }
+        }
+      }
+    },
+    "Licenze": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenses"
+          }
+        }
+      }
+    },
+    "Mappa": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Map"
+          }
+        }
+      }
+    },
+    "Mappa di %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Map of %@"
+          }
+        }
+      }
+    },
+    "Metti da parte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set Aside"
+          }
+        }
+      }
+    },
+    "Mostra i file nascosti nell'elenco": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show hidden files in the list"
+          }
+        }
+      }
+    },
+    "Mostra nel Finder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Finder"
+          }
+        }
+      }
+    },
+    "Nessun abbonamento · nessun acquisto in-app · nessun account · nessuna pubblicità · nessun tracking · dati solo su questo Mac.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No subscription · no in-app purchase · no account · no ads · no tracking · data only on this Mac."
+          }
+        }
+      }
+    },
+    "Non hai messo da parte nulla.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You haven't set anything aside."
+          }
+        }
+      }
+    },
+    "Non leggibile": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unreadable"
+          }
+        }
+      }
+    },
+    "Parte di sbu.dev": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Part of sbu.dev"
+          }
+        }
+      }
+    },
+    "Percorso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Path"
+          }
+        }
+      }
+    },
+    "Punta un segmento per vederne nome e dimensione. Un clic lo apre, un clic al centro torna indietro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Point at a segment to see its name and size. A click opens it, a click on the center goes back."
+          }
+        }
+      }
+    },
+    "Puoi anche trascinare una cartella sulla finestra.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can also drag a folder onto the window."
+          }
+        }
+      }
+    },
+    "Qui non c'è nulla che occupi spazio.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing here takes up space."
+          }
+        }
+      }
+    },
+    "Raccolta": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set Aside"
+          }
+        }
+      }
+    },
+    "Rimetti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Put Back"
+          }
+        }
+      }
+    },
+    "Sbu Disk": {
+      "shouldTranslate": false
+    },
+    "Sbu Disk non cancella mai nulla: sposta nel Cestino, e solo quando lo chiedi.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sbu Disk never deletes anything: it moves things to the Trash, and only when you ask."
+          }
+        }
+      }
+    },
+    "Scegli %@ per dare a Sbu Disk il permesso di leggerlo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose %@ to let Sbu Disk read it."
+          }
+        }
+      }
+    },
+    "Scegli la cartella da analizzare.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose the folder to analyze."
+          }
+        }
+      }
+    },
+    "Spazio che non posso leggere": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Space I can't read"
+          }
+        }
+      }
+    },
+    "Sposta nel Cestino": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move to Trash"
+          }
+        }
+      }
+    },
+    "Spostare nel Cestino %lld elementi, %@?": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Move %1$lld item, %2$@, to the Trash?"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Move %1$lld items, %2$@, to the Trash?"
+                }
+              }
+            }
+          }
+        },
+        "it": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Spostare nel Cestino %1$lld elemento, %2$@?"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Spostare nel Cestino %1$lld elementi, %2$@?"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Spostati": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moved"
+          }
+        }
+      }
+    },
+    "Torna alla cartella superiore": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to the Enclosing Folder"
+          }
+        }
+      }
+    },
+    "Totale": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total"
+          }
+        }
+      }
+    },
+    "Trascina qui quello che vuoi togliere, o premi ⌘⌫. Niente si tocca finché non lo sposti nel Cestino.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag here what you want to remove, or press ⌘⌫. Nothing is touched until you move it to the Trash."
+          }
+        }
+      }
+    },
+    "Una parte del disco non si può leggere: cartelle protette da macOS, istantanee locali, altri utenti. Dai a Sbu Disk l'accesso completo al disco in Impostazioni di Sistema, poi analizza di nuovo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Part of the disk can't be read: folders macOS protects, local snapshots, other users. Give Sbu Disk Full Disk Access in System Settings, then analyze again."
+          }
+        }
+      }
+    },
+    "Unità": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Units"
+          }
+        }
+      }
+    },
+    "Volume di rete: l'analisi può essere lenta.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network volume: the analysis can be slow."
+          }
+        }
+      }
+    },
+    "macOS può liberarne altri %@ da solo, quando servono.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS can free another %@ on its own when needed."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

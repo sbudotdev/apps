@@ -3,14 +3,15 @@ import Testing
 @testable import SbuDisk
 
 @MainActor
-struct DiskModelTests {
+final class DiskModelTests {
+    private let defaults = TestDefaults()
     private let volumes = FakeVolumes()
     private let trasher = FakeTrasher()
 
     private func makeModel(scanner: FakeScanner = FakeScanner(), access: FakeFolderAccess = FakeFolderAccess()) -> DiskModel {
         DiskModel(
             scanner: scanner, trasher: trasher, volumeListing: volumes, access: access,
-            settings: DiskSettings(defaults: UserDefaults(suiteName: "DiskModelTests-\(UUID().uuidString)")!),
+            settings: DiskSettings(defaults: defaults.store),
             policy: CollectPolicy(appPath: "/Applications/Sbu Disk.app", homePath: "/Users/giulia")
         )
     }
@@ -139,7 +140,7 @@ struct DiskModelTests {
     @Test func aFailedMoveStaysOnTheMapWithNoClosure() async throws {
         let model = DiskModel(
             scanner: FakeScanner(), trasher: FakeTrasher(busy: ["Giochi.app"]), volumeListing: volumes, access: FakeFolderAccess(),
-            settings: DiskSettings(defaults: UserDefaults(suiteName: "DiskModelTests-\(UUID().uuidString)")!),
+            settings: DiskSettings(defaults: defaults.store),
             policy: CollectPolicy(appPath: "/Applications/Sbu Disk.app", homePath: "/Users/giulia")
         )
         model.analyze(FakeVolumes.startup.url)
@@ -156,7 +157,7 @@ struct DiskModelTests {
     }
 
     @Test func settingsSurviveARelaunch() {
-        let defaults = UserDefaults(suiteName: "DiskModelTests-\(UUID().uuidString)")!
+        let defaults = defaults.store
         let settings = DiskSettings(defaults: defaults)
         #expect(settings.showsHidden)
         #expect(settings.units == .decimal)

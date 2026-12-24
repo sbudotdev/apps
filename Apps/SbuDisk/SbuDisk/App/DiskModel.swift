@@ -70,7 +70,8 @@ final class DiskModel {
     func analyze(_ target: URL) {
         tasks[target]?.cancel()
         tasks[target] = Task {
-            guard let url = await access.access(to: target) else { return }
+            let name = volumes.first { $0.url == target }?.name ?? target.lastPathComponent
+            guard let url = await access.access(to: target, named: name) else { return }
             await scan(url, as: target)
         }
     }

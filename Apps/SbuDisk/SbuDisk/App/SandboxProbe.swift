@@ -8,7 +8,7 @@ import AppKit
 enum SandboxProbe {
     @discardableResult
     static func runIfRequested(on url: URL) -> Bool {
-        guard UserDefaults.standard.bool(forKey: "SbuDiskProbe") else { return false }
+        guard UserDefaults.standard.bool(forKey: "SbuDiskProbe") || pickedInPanel else { return false }
         Task {
             var lines: [String] = ["url \(url.path(percentEncoded: false))", "sandbox \(ProcessInfo.processInfo.environment["APP_SANDBOX_CONTAINER_ID"] ?? "off")"]
             // Child by child, so the file says where a system prompt stopped the walk.
@@ -44,6 +44,8 @@ enum SandboxProbe {
         return true
     }
 
+    private static var pickedInPanel = false
+
     /// `-SbuDiskProbePanel <folder>` asks for the folder in the open panel instead: the real way in.
     static func runPanelIfRequested() {
         guard let path = UserDefaults.standard.string(forKey: "SbuDiskProbePanel") else { return }
@@ -53,7 +55,7 @@ enum SandboxProbe {
         panel.directoryURL = URL(filePath: path, directoryHint: .isDirectory)
         panel.begin { response in
             guard response == .OK, let url = panel.url else { return NSApp.terminate(nil) }
-            UserDefaults.standard.set(true, forKey: "SbuDiskProbe")
+            pickedInPanel = true
             runIfRequested(on: url)
         }
     }

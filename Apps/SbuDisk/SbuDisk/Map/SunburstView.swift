@@ -50,6 +50,7 @@ struct SunburstView: View {
         .onTapGesture { location in tap(at: location) }
         .onDrag(dragItem)
         .accessibilityElement()
+        .accessibilityAddTraits(.isImage)
         .accessibilityLabel("Mappa di \(map.current.name)")
         .accessibilityValue(summary)
         .accessibilityHint("I contenuti sono nell'elenco accanto, dal più grande.")
