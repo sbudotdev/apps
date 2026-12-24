@@ -5,9 +5,14 @@ import Foundation
 /// It never compares pictures: it only reads the distances already computed, so moving the
 /// level regroups at once.
 nonisolated enum Regrouper {
-    /// The farthest two feature prints can be and still look alike: the similar-shots threshold
-    /// measured for Sbu Clean (`SimilarityGrouper.similarDistance`). The scan keeps no pair beyond it.
-    static let maximumDistance: Float = 0.25
+    /// The farthest two feature prints can be and still look alike.
+    ///
+    /// Measured on the Mac with the 56 demo photos, as the scan reads them (448 pixels, Vision
+    /// feature print revision 2): the same photo saved again as JPEG is within 0.14, cropped by
+    /// 5% within 0.32, at half size within 0.47; two different photos are never closer than
+    /// 0.64. The scan keeps no pair beyond this. `ThresholdTests` measures them again.
+    static let maximumDistance: Float = 0.5
+    /// 0.30: every re-saved copy, nine in ten of the lightly cropped ones, most half-size ones.
     static let defaultLevel = 0.6
 
     /// The distance allowed at a level from 0, identical only, to 1, the most similar.

@@ -75,7 +75,12 @@ targets:
   SbuCleanMacTests:
     type: bundle.unit-test
     platform: macOS
-    sources: [SbuCleanMacTests]
+    sources:
+      - SbuCleanMacTests
+      # Real photos for the Vision test and the screenshots: the demo set of the iPhone app.
+      - path: ../SbuClean/SbuClean/DemoPhotos
+        type: folder
+        buildPhase: resources
     dependencies:
       - target: SbuCleanMac
     settings:

@@ -1,0 +1,13 @@
+{
+  "sourceLanguage": "it",
+  "version": "1.0",
+  "strings": {
+    "NSPhotoLibraryUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Sbu Clean reads your Photos library to find duplicate and similar photos. The photos stay on your Mac." } },
+        "it": { "stringUnit": { "state": "translated", "value": "Sbu Clean legge la tua libreria Foto per trovare le foto doppie e simili. Le foto restano sul Mac." } }
+      }
+    }
+  }
+}

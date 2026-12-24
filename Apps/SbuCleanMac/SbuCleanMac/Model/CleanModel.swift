@@ -46,6 +46,8 @@ final class CleanModel {
     private(set) var isRemoving = false
     /// The Closure, once per removal.
     var isClosing = false
+    /// The folder panel, opened from the screen or from the File menu.
+    var isChoosingFolder = false
 
     private var pairs: [MatchPair] = []
     private var groupIndex: [String: Int] = [:]
@@ -167,6 +169,11 @@ final class CleanModel {
 
         sources.append(Source(kind: .photosLibrary, name: String(localized: "Libreria Foto"), path: ""))
         save()
+    }
+
+    /// Reads the permission again: the user may have changed it in System Settings meanwhile.
+    func refreshLibraryAccess() {
+        libraryAccess = library.access()
     }
 
     /// Takes a source off the list, with what the last scan found in it.
@@ -336,6 +343,7 @@ final class CleanModel {
         items = items.filter { !ids.contains($0.key) }
         pairs.removeAll { ids.contains($0.first) || ids.contains($0.second) }
         markState.forget(ids)
+        counts = Dictionary(grouping: items.values, by: \.sourceID).mapValues(\.count)
         regroup()
     }
 

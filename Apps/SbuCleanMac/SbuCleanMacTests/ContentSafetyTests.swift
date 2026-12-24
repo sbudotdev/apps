@@ -20,6 +20,7 @@ struct ContentSafetyTests {
     }
 
     /// Two frames in one file; the first is always the same picture.
+    @discardableResult
     private func animation(_ name: String, secondSeed: UInt64) throws -> URL {
         let url = folder.appending(path: name)
         let destination = try #require(CGImageDestinationCreateWithURL(url as CFURL, UTType.gif.identifier as CFString, 2, nil))

@@ -10,8 +10,8 @@ struct RegrouperTests {
     let items = [photo("a", date: at(0)), photo("b", date: at(10)), photo("c", date: at(500)), photo("d", date: at(9000)), photo("e", date: at(9001))]
     let pairs = [
         MatchPair(first: "a", second: "b", distance: 0, isExact: true),
-        MatchPair(first: "b", second: "c", distance: 0.05, isExact: false),
-        MatchPair(first: "d", second: "e", distance: 0.2, isExact: false),
+        MatchPair(first: "b", second: "c", distance: 0.1, isExact: false),
+        MatchPair(first: "d", second: "e", distance: 0.4, isExact: false),
     ]
 
     @Test func atLevelZeroOnlyExactPairsJoin() {
@@ -73,7 +73,7 @@ struct RegrouperTests {
         #expect(groups == [MatchGroup(kind: .similar, members: ["a", "b", "c", "d", "e"])])
     }
 
-    @Test(arguments: [(-1.0, Float(0)), (0, 0), (0.5, 0.125), (1, 0.25), (3, 0.25)])
+    @Test(arguments: [(-1.0, Float(0)), (0, 0), (0.5, 0.25), (1, 0.5), (3, 0.5)])
     func theLevelIsClamped(level: Double, distance: Float) {
         #expect(Regrouper.distance(atLevel: level) == distance)
     }
