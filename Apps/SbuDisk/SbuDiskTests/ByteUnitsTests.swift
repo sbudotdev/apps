@@ -5,7 +5,7 @@ import Testing
 struct ByteUnitsTests {
     @Test(arguments: [
         (ByteUnits.decimal, Int64(1_500_000_000), "it_IT", "1,5 GB"), (.decimal, 1_500_000_000, "en_US", "1.5 GB"),
-        (.binary, 1_610_612_736, "it_IT", "1,5 GB"), (.decimal, 0, "it_IT", "0 kB"), (.decimal, 12_400_000, "en_US", "12.4 MB"),
+        (.binary, 1_610_612_736, "it_IT", "1,5 GB"), (.decimal, 0, "it_IT", "0 byte"), (.decimal, 12_400_000, "en_US", "12.4 MB"),
     ])
     func sizesFollowTheUnitsAndTheLanguage(units: ByteUnits, bytes: Int64, locale: String, expected: String) {
         #expect(units.string(bytes, locale: Locale(identifier: locale)).replacing("\u{a0}", with: " ") == expected)
