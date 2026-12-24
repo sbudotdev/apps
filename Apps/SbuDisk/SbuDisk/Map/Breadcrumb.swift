@@ -4,6 +4,7 @@ import SwiftUI
 /// The path from the root of the scan to the current folder: each folder before the last goes back to it.
 struct Breadcrumb: View {
     let map: DiskMap
+    @State private var width: CGFloat = 0
 
     var body: some View {
         ScrollView(.horizontal) {
@@ -31,7 +32,11 @@ struct Breadcrumb: View {
             .lineLimit(1)
             .padding(.horizontal, SbuTheme.space4)
             .padding(.vertical, SbuTheme.space2)
+            // A short path starts at the left; a long one shows its end, where you are.
+            .frame(minWidth: width, alignment: .leading)
         }
+        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
+        .defaultScrollAnchor(.trailing)
         .scrollIndicators(.hidden)
         .accessibilityElement(children: .contain)
         .accessibilityLabel("Percorso")

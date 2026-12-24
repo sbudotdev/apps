@@ -13,6 +13,15 @@ struct SunburstView: View {
     private static let ringOpacity: [Double] = [0.78, 0.6, 0.45, 0.32, 0.22]
     /// Arcs that are not one item: smaller items gathered, space that cannot be read.
     private static let faintOpacity = 0.12
+    /// Points of arc under which a segment gets no paper line around it.
+    private static let minStrokedArc: CGFloat = 4
+
+    /// One arc ready to draw.
+    private struct Shape {
+        let path: Path
+        let opacity: Double
+        let isThin: Bool
+    }
 
     private var geometry: SunburstGeometry {
         // Only the rings that hold something: a shallow folder fills the pane too.
@@ -26,12 +35,27 @@ struct SunburstView: View {
         let geometry = geometry
         Canvas { context, size in
             let centre = CGPoint(x: size.width / 2, y: size.height / 2)
-            for (index, segment) in segments.enumerated() {
+            let shapes = segments.enumerated().map { index, segment in
                 let ring = geometry.ring(segment.level)
-                let path = Self.sector(centre: centre, inner: ring.inner, outer: ring.outer, from: segment.start, to: segment.end)
-                let isStrong = index == hovered || (segment.level == 1 && segment.nodeID == selection && selection != nil)
-                context.fill(path, with: .color(SbuTheme.ink.opacity(isStrong ? 1 : Self.opacity(of: segment))))
-                context.stroke(path, with: .color(SbuTheme.paper), lineWidth: SbuTheme.hairline)
+                return Shape(
+                    path: Self.sector(centre: centre, inner: ring.inner, outer: ring.outer, from: segment.start, to: segment.end),
+                    opacity: index == hovered || (segment.level == 1 && segment.nodeID == selection && selection != nil) ? 1 : Self.opacity(of: segment),
+                    isThin: (segment.end - segment.start) * 2 * .pi * ring.inner < Self.minStrokedArc
+                )
+            }
+            // One layer per tone, filled solid and then faded as a whole: thin arcs side by side
+            // (a folder of four hundred photos) make one even ring, with no seams and no moiré.
+            for opacity in Set(shapes.map(\.opacity)) {
+                var tone = context
+                tone.opacity = opacity
+                tone.drawLayer { layer in
+                    for shape in shapes where shape.opacity == opacity {
+                        layer.fill(shape.path, with: .color(SbuTheme.ink), style: FillStyle(antialiased: !shape.isThin))
+                    }
+                }
+            }
+            for shape in shapes where !shape.isThin {
+                context.stroke(shape.path, with: .color(SbuTheme.paper), lineWidth: SbuTheme.hairline)
             }
         }
         .overlay {

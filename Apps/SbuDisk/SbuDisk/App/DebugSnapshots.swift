@@ -53,6 +53,28 @@ enum DebugSnapshots {
             empty.analyzeFolder()
             shots.append(("map-empty", window(RootView().environment(empty), size: size)))
 
+            // Long names, a deep path, big numbers, an unreadable folder, a failed move.
+            let long = "Registrazioni del corso di fotografia analogica in bianco e nero, seconda edizione riveduta"
+            let deep = FakeTree.Builder().folder("Archivio fotografico di famiglia") { b in
+                [b.folder(long) { b in [b.folder(long + " (copia)") { b in [b.folder("2019") { b in [b.folder("Agosto") { b in
+                    [b.file(long + " - parte prima.mov", 1_234_000_000_000), b.file("b.mov", 987_000_000_000), b.folder("Privato", kind: .unreadable) { _ in [] }, b.file("vuoto.txt", 0)]
+                        + (0..<400).map { b.file("scatto \($0).dng", Int64(40_000_000 + $0 * 1000)) }
+                }] }] }] }]
+            }
+            let stress = DiskModel.preview(settings: settings)
+            let stressMap = DiskMap(
+                result: ScanResult(root: deep, itemCount: deep.itemCount, unreadableCount: 1), rootURL: URL(filePath: "/Volumes/Archivio"), settings: settings,
+                policy: CollectPolicy(appPath: "/Applications/Sbu Disk.app", homePath: "/Users/giulia"), trasher: FakeTrasher(busy: [long + " - parte prima.mov"])
+            )
+            stressMap.enter([1, 2, 3, 4])
+            stressMap.collect([5])
+            stressMap.collect([6])
+            _ = await stressMap.moveToTrash()
+            stressMap.selection = stressMap.items.first?.id
+            stress.map = stressMap
+            shots.append(("map-stress", window(RootView().environment(stress), size: NSSize(width: 780, height: 540))))
+            shots.append(("collector-stress", window(CollectorSheet(map: stressMap).environment(stress), size: NSSize(width: 600, height: 480))))
+
             let sheetMap = DiskMap.preview(collected: true, settings: settings)
             shots.append(("collector", window(CollectorSheet(map: sheetMap).environment(collected), size: NSSize(width: 600, height: 480))))
 
