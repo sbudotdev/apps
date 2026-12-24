@@ -39,18 +39,43 @@ nonisolated enum ImageFile {
         return CGImageSourceCreateThumbnailAtIndex(source, 0, options as CFDictionary)
     }
 
-    /// A hash of the decoded pixels: the same for two files that differ only in metadata.
-    static func pixelHash(at url: URL) -> Data? {
-        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
-              let image = CGImageSourceCreateImageAtIndex(source, 0, nil) else { return nil }
+    /// The most pixels a picture can have to be hashed: 64 megapixels, 256 MB while it is decoded.
+    static let maximumHashedPixels = 64_000_000
 
-        let bytesPerRow = image.width * 4
-        var pixels = [UInt8](repeating: 0, count: bytesPerRow * image.height)
+    /// The bytes of a picture decoded at four per pixel; `nil` for no pixels, for more than
+    /// `maximumPixels`, or for sizes that do not fit.
+    static func decodedByteCount(width: Int, height: Int, maximumPixels: Int = maximumHashedPixels) -> Int? {
+        guard width > 0, height > 0 else { return nil }
+
+        let (pixels, pixelsOverflow) = width.multipliedReportingOverflow(by: height)
+        guard !pixelsOverflow, pixels <= maximumPixels else { return nil }
+
+        let (bytes, bytesOverflow) = pixels.multipliedReportingOverflow(by: 4)
+        return bytesOverflow ? nil : bytes
+    }
+
+    /// A hash of the decoded pixels: the same for two files that differ only in metadata.
+    ///
+    /// `nil` means "cannot say", and the two files are then the same only if their bytes are:
+    /// a file with more than one picture (an animation, a multi-page TIFF), whose first frame
+    /// says nothing about the others, and a picture too large to decode safely. The size is read
+    /// from the file's properties before anything is decoded.
+    static func pixelHash(at url: URL, maximumPixels: Int = maximumHashedPixels) -> Data? {
+        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil), CGImageSourceGetCount(source) == 1,
+              let properties = CGImageSourceCopyPropertiesAtIndex(source, 0, nil) as? [CFString: Any],
+              let width = properties[kCGImagePropertyPixelWidth] as? Int,
+              let height = properties[kCGImagePropertyPixelHeight] as? Int,
+              let byteCount = decodedByteCount(width: width, height: height, maximumPixels: maximumPixels),
+              let image = CGImageSourceCreateImageAtIndex(source, 0, nil),
+              image.width == width, image.height == height else { return nil }
+
+        let bytesPerRow = width * 4
+        var pixels = [UInt8](repeating: 0, count: byteCount)
         let drawn = pixels.withUnsafeMutableBytes { buffer -> Bool in
             guard let context = CGContext(
                 data: buffer.baseAddress,
-                width: image.width,
-                height: image.height,
+                width: width,
+                height: height,
                 bitsPerComponent: 8,
                 bytesPerRow: bytesPerRow,
                 space: CGColorSpace(name: CGColorSpace.sRGB) ?? CGColorSpaceCreateDeviceRGB(),
@@ -58,7 +83,7 @@ nonisolated enum ImageFile {
             ) else { return false }
 
             context.interpolationQuality = .none
-            context.draw(image, in: CGRect(x: 0, y: 0, width: image.width, height: image.height))
+            context.draw(image, in: CGRect(x: 0, y: 0, width: width, height: height))
             return true
         }
         return drawn ? Data(SHA256.hash(data: pixels)) : nil

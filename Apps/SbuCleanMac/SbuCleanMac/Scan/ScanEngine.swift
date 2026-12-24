@@ -82,7 +82,7 @@ nonisolated struct ScanEngine: Sendable {
         let sameSize = Dictionary(grouping: files, by: \.byteSize).values.filter { $0.count > 1 }.flatMap { $0 }
         var byContent: [ContentKey: [String]] = [:]
         await Self.forEach(sameSize, limit: workers, control: control) { item in
-            (item, item.fileURL.flatMap(ContentHash.sha256))
+            (item, ContentHash.hash(ofWhole: item))
         } then: { item, hash in
             if let hash {
                 byContent[ContentKey(byteSize: item.byteSize, hash: hash), default: []].append(item.id)
