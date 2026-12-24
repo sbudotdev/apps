@@ -295,9 +295,63 @@
       "evidence": "getbrick.app FAQ on lost Bricks and emergency unbricks",
       "mentions": 1,
       "answer": "Five emergency unlocks and deleting the app always works"
+    },
+    {
+      "pain": "The timed session was removed: to lock for a set time you now need a schedule",
+      "evidence": "research/6448794069/reviews.json (127 reviews with 1-3 stars, US store, 24/12/2026; counted by keyword, a review can count for more than one pain)",
+      "mentions": 47,
+      "answer": "Focus (25, 50 or 90 minutes) is already in Blocco and the Chiave does not touch it. A key lock that opens by itself after a set time is not in v1: decision for Matteo."
+    },
+    {
+      "pain": "Schedules that do not start, or keep the apps blocked after their end",
+      "evidence": "research/6448794069/reviews.json (127 reviews with 1-3 stars, US store, 24/12/2026; counted by keyword, a review can count for more than one pain)",
+      "mentions": 43,
+      "answer": "No schedules (skipped). A key lock starts and ends only by an action of the user, so nothing can be late."
+    },
+    {
+      "pain": "Account, email and being logged out, sometimes while locked",
+      "evidence": "research/6448794069/reviews.json (127 reviews with 1-3 stars, US store, 24/12/2026; counted by keyword, a review can count for more than one pain)",
+      "mentions": 16,
+      "answer": "No account. The lock is a date in the app group on the phone."
+    },
+    {
+      "pain": "The app crashes or freezes when you try to unlock",
+      "evidence": "research/6448794069/reviews.json (127 reviews with 1-3 stars, US store, 24/12/2026; counted by keyword, a review can count for more than one pain)",
+      "mentions": 12,
+      "answer": "Unlock needs no server; emergency unlocks are local; deleting the app always lifts the Shield."
+    },
+    {
+      "pain": "It can be turned off from Settings > Screen Time, or by deleting the app",
+      "evidence": "research/6448794069/reviews.json (127 reviews with 1-3 stars, US store, 24/12/2026; counted by keyword, a review can count for more than one pain)",
+      "mentions": 10,
+      "answer": "Said plainly in the Chiave screen as the way out. Turning Screen Time off while locked counts as one emergency unlock (P1)."
+    },
+    {
+      "pain": "Emergency unlocks come back only by writing to support",
+      "evidence": "research/6448794069/reviews.json (127 reviews with 1-3 stars, US store, 24/12/2026; counted by keyword, a review can count for more than one pain)",
+      "mentions": 8,
+      "answer": "Back to five by pairing a new key, on the phone, with no one to ask."
+    },
+    {
+      "pain": "An extra step was added to unlock",
+      "evidence": "research/6448794069/reviews.json (127 reviews with 1-3 stars, US store, 24/12/2026; counted by keyword, a review can count for more than one pain)",
+      "mentions": 6,
+      "answer": "One scan opens. No question before or after."
+    },
+    {
+      "pain": "No iPad",
+      "evidence": "research/6448794069/reviews.json (127 reviews with 1-3 stars, US store, 24/12/2026; counted by keyword, a review can count for more than one pain)",
+      "mentions": 4,
+      "answer": "Not answered: Sbu Social is iPhone only too."
+    },
+    {
+      "pain": "Ads for the company's other products inside the app; data collection",
+      "evidence": "research/6448794069/reviews.json (127 reviews with 1-3 stars, US store, 24/12/2026; counted by keyword, a review can count for more than one pain)",
+      "mentions": 4,
+      "answer": "Promises: no ads, no tracking, data only on the device."
     }
   ],
-  "pains_note": "Low-star reviews of Brick were not downloaded: the session that wrote this spec had no network from the Mac. Run Tools/spec.py's low_star_reviews for 6448794069 before coding and add what is missing.",
+  "pains_note": "Low-star reviews downloaded on 24/12/2026 with low_star_reviews of Tools/spec.py: 127 from the US store, none from the Italian store (the feed was empty). The first three pains come from the public pages read for the spec, the others from the reviews.",
   "skipped": [
     {
       "feature": "Up to 10 custom modes",

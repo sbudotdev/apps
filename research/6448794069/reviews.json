@@ -1,0 +1,891 @@
+[
+  {
+    "rating": 3,
+    "title": "5 Stars EXCEPT",
+    "text": "I really love Brick, but the regression testing for new updates is bad. I can no longer block Bluesky (website) and there have past updates where it stops blocking anything. Right now, I can’t save updates to the websites I want to brick. It just gives me a discard or cancel option.\n\nI love this app and product, but I can’t give it 5 stars until they fix the way they do app updates.",
+    "version": "2026.1217.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Crashes constantly",
+    "text": "Unusable due to constant crashing",
+    "version": "2026.1217.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Too easy to circumvent",
+    "text": "I really liked the app, but was looking at my screen time in the settings and saw a toggle switch with the brick app logo next to it under “Apps with access to Screentime”. Turned the toggle to off and it completely unrestricted all the apps I had blocked. I don’t know if this is an update to the iPhone or why apple would even allow that as an option, but it’s unfortunate because it ultimately renders the brick app useless. Not necessarily Bricks fault but I would just save the $50 and buy a flip phone or something if you really want to restrict screen time.",
+    "version": "2026.1210.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Egregious use of data collection and centralized cloud storage",
+    "text": "I wish I had looked up how egregious your data collection was on the app before ordering your product. Caveat emptor. None of the functionality required of this app requires central storage of personal data. \n\nData Privacy policy: \nEmail and account information - Collected\n\nNames of blocked iOS apps - Obscured by Apple-generated tokens\n\nApp blocking tokens - Stored on Brick's servers\n\nBlocked website addresses -  Stored on Brick's servers\n\nCustom mode names - Collected\n\nBlocking session history - Collected\n\nApproximate geographic location - Collected\n\nPrecise GPS location - Not collected\n\nRaw motion sensor data - Remains local\n\nBrick Night room names - Collected\n\nBrick Night schedules - Collected\n\nProximity-triggered session events - Sent to analytics providers\n\nBrick Night effectively generates metadata about your movements within your own home. Although the Bluetooth proximity calculation happens locally, the resulting session events are transmitted to analytics platforms.\n\nThis is unacceptable data practice for what is marketed as a simple device-level assistance. \n\nIt looks like it has gotten very little attention in the privacy community, which is a shame. I haven’t decided whether I have to configure my VLANs/DNS resolver to block your invasive collection and telemetry or just return the items unopened.",
+    "version": "2026.1210.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Trying to delete was a challenge",
+    "text": "Im always on my phone but I deleted brick when I found out I had to pay for one no problem right no wrong I went to sleep and that app is back Im like what the and I delete it i go on TikTok and it says” brick blocked this “ or something like that but Thats just what happened to me",
+    "version": "2026.1207.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Timed Unbrick Does Not Work",
+    "text": "When I do the timed unbrick for 10 or 15 minutes (which is the default option when you tap to unbrick), it does not brick again after that time. I can use my distracting apps for hours after. Really sucks and ruins the whole point",
+    "version": "2026.1207.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Great concept",
+    "text": "Very difficult to use for a relatively tech savvy 65 year old.   My son got it for me.  But I would recommend it for parents to control devices.",
+    "version": "2026.1207.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Buggy",
+    "text": "I have the brick and I just got the brick night. I have a lot of the same apps blocked during my schedule and in my spaces. Sometimes I can access them when I’m in my space AND during my scheduled block. Sometimes I can access them outside of my space and within my scheduled block. There’s no consistency to the pattern that I’ve observed - sometimes they’re blocked and sometimes they’re not. I’ve double-checked that I am in range and it’s during my schedule window.",
+    "version": "2026.1204.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Why?",
+    "text": "I feel like every update this app gets worse. They removed timed brick sessions and now they added more steps to just unbrick by asking if the unbrick is timed. Why? That’s not something that would matter to a user as they can just rebrick. Who are their UX designers? why do they keep adding user frustrations by adding steps?",
+    "version": "2026.1130.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Was better before",
+    "text": "I might stop using it because they added an extra step when trying to unbrick your phone.",
+    "version": "2026.1130.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Never-ending Ads",
+    "text": "App and product work great, but they’ve gone full steam ahead on enshirtifying their product with permanent never-ending ads for their other products in the app. Got a very smug reply back when I complained there was no way to turn this absolute horseshirt off.  Garbage company, garbage leadership, garbage developers.",
+    "version": "2026.1130.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Allow list brick mode isn’t working :/",
+    "text": "I have a brick mode which bricks everything except an allow list of apps like Google Maps, uber, things that I might use to get home. The mode auto kicks in at night and after a recent update it stopped working. Now all apps are bricked, even white listed ones\n\nIf I brick via tap with the same white listed mode selected, it still bricks everything. I would change my review if the bug is fixed, just couldn’t find another way to report the issue",
+    "version": "2026.1126.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "I can easily disable without my brick.",
+    "text": "I don’t know if it’s because of a recent update but now I can easily disable my brick app without tapping the brick just by going into my screen time settings. Is there a way to fix that?",
+    "version": "2026.1123.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "From 5 to 2 Stars After Update",
+    "text": "The new feature to unbrick for a set amount of time is a disaster to me. It enables distractions for a short period of time by providing an avenue for them. A “full unbrick” is breaking the rule completely so is easier to resist. \n\nMy 1 ask: Please make it configurable in the mode or in the top level settings to disable temporary unbricks and limit the number you have if they’re enabled. \n\nMy review goes back to 5 stars at that point because this app would be making distractions inaccessible again like it used to, not easy to access but temporary.",
+    "version": "2026.1123.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "New updates terrible + incessant ads",
+    "text": "New update requires additional steps to unbrick and can’t be turned off, removes the simplicity of the experience. Also, if you get one you will be spammed into oblivion with marketing emails. Not a fan!",
+    "version": "2026.1123.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Micro management.",
+    "text": "Added an unneeded level of friction which adds another step.",
+    "version": "2026.1120.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Still hate this app since they removed the easy scheduling feature",
+    "text": "I can’t find a better alternative, hopefully they will bring back features and stop using response scripts to their base",
+    "version": "2026.1120.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Stop changing things",
+    "text": "I bought a brick for a specific purpose and there’s no need to keep changing things. When I hold the brick against my phone just let me unbrick my phone. Why add an extra step of a duration unbrick? Just unbrick. Why isn’t there even an option to disable this new step? Stop trying to push me to buy more Bricks and more things. I just need one. Just do the one job I paid for.",
+    "version": "2026.1116.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Frustrating",
+    "text": "I find it frustrating that Brick shows apps that are no longer downloaded/on your phone. For example: I had a bad partner who downloaded a dating app. I do not have the app any longer but it’s triggering to see it when I’m trying to block apps on my phone. Please fix this.",
+    "version": "2026.1116.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Just Unbrick",
+    "text": "It’s annoying. Give me the option to turn off your suggestions.\n\nI know what I’m doing. Particularly annoying when I go to shut off brick and connect with someone on a social platform like LinkedIn, then go back to bricking - but still prefer to keep that a bricked application while at work majority of the time",
+    "version": "2026.1116.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Interaction with Safari",
+    "text": "The app turns on safe search in safari despite app setting to the contrary. Tech support with brick is unable to help.",
+    "version": "2026.44.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "the app is cool but has a bug",
+    "text": "when opening the app after setting it app sometimes it freezes at the main page - just in case so someone can fix",
+    "version": "2026.43.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Newest app update broke app",
+    "text": "Your newest app update won't stop freezing. Can't use the app or device at all. Read all FAQ no help. Latest iOS, many reinstalls, tried a new account, hard reset phone and it just keeps freezing so product is a dud now",
+    "version": "2026.43.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "App crashes",
+    "text": "I bought a brick last week and 3 nights in, the application doesn’t work on my iPhone. I’ve tried downloading the app again, restarting my iPhone, upgrading to the most recent iOS - and cannot get the Brick app to stay open. It repeatedly crashes.  I’ve spent more time trying to get it to work than I would have spent on social media tonight.",
+    "version": "2026.43.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "works great when it works",
+    "text": "the app is completely glitching out and it currently nonfunctional so that’s not helpful",
+    "version": "2026.43.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "App crash while traveling",
+    "text": "I was traveling and my phone bricked on schedule but I’m on vacation I went to the app to unbrick using my first of 5 and the app crashed every time I tried to open it. So I had to delete it to regain access but now I’m sure all of my data has gone with it. Disappointing that the one time I needed the app, it didn’t work.",
+    "version": "2026.43.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Brick App Crashing",
+    "text": "Trying to un-brick my phone and the app continues to freeze and crash.  Needs to be fixed ASAP.",
+    "version": "2026.43.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Great concept. Need location-based rules for every day life",
+    "text": "I love the concept of brick, but unfortunately I find with a busy life that is often out of the house, traveling for work or running the family to and from, it is not usable for me. It would be nice to see some location-based enhancements that I could set to deactivate the rules when out of the house.  Look forward to jumping back in when those features may become available, great concept!",
+    "version": "2026.43.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Filtering needs some work.",
+    "text": "I should be able to block adult websites without blocking any song with explicit lyrics",
+    "version": "2026.43.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Why add logins???? Overcomicated",
+    "text": "Loved this app before logins existed. Now you have to go through the hurdle of creating an account and the app logging you out occasionally. Not everything needs a login and this was the perfect example of a simple app that didn’t. They should make logins optional.",
+    "version": "2026.43.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Decent but needs more clear descriptions",
+    "text": "I was very confused this morning when the app store disappeared from my phone. I was checking my email, reading The Athletic, and I went to go download the app for The Athletic only to find out that I couldn't. Well, I had turned on all the brick rules, thinking this would block the downloads of the apps I chose, but it actually blocks all downloads of all apps. It removed the app store from my phone entirely. It wasn't on my homescreen where it normally is. It wasn't listed in the app library. I had no idea to what degree the brick rules would block access to the app store which led to a frantic attempt at troubleshooting until I eventually figured out it was the brick. This was a frustrating experience that I think could have been avoided with more clarity from brick as to exactly what the consequences of enabling the brick rules were, and the unneccesary frustration left a bad taste in my mouth. I thought I was blocking apps that I had chosen from being downloaded, not the download of all apps. Very uncool!",
+    "version": "2026.43.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Why does it need my email",
+    "text": "This is crazy why did I have to give and confirm and email addresses just for this thing to work",
+    "version": "2026.43.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "No Sale: Binding Arbitration clause",
+    "text": "Setting up a Brick account (at least in the United States) requires waiving one’s rights as a consumer and agreeing to binding arbitration, including a class action waiver. I deleted the app immediately upon seeing this clause in the Terms of Service.",
+    "version": "2026.42.2",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Sucks",
+    "text": "This sucks so bad",
+    "version": "2026.42.2",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "I understand but still disappointed",
+    "text": "I bought a brick only to realize that two of my iPad devices are not compatible with this technology. Somehow I totally missed this when researching your product. Im not disappointed that I spent the money, Im disappointed that I won’t get the benefits that I desire from your product. Plans busted. Maybe somehow other devices could link to the iPhones settings? Just a thought.",
+    "version": "2026.42.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Disappointed",
+    "text": "The app always logs me out. Then I can’t see I have an active session. And I can’t unbrick my apps.",
+    "version": "2026.41.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Limited options for timers/app glitches",
+    "text": "I really love the physicality of the brick system, but I have a couple complaints.\n\nFirst, I really dislike how limited the options are for scheduled brick times. I really want the option to set one-time brick timers (ie brick for 1 hr starting now) in addition to the recurring schedule. I’d also really benefit from the option to brick after X amount of time spent on specific apps.\n\nAlso, the app is kinda glitchy. I have an older phone, and when I was setting up my brick (selecting apps for different settings), the app crashed several times. Now that it’s set up, it generally works pretty well, but it doesn’t always unbrick on its own when the scheduled brick times end.\n\nOverall, I don’t really regret my purchase, but for $50, I feel like we should be getting way more functionality and a more seamless app.",
+    "version": "2026.41.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Works Great, Cudtomer Support Nonexistent",
+    "text": "Ive had my Brick for over a year now and it works wonderfully. My only issue is that I have tried contacting customer support about getting my Emergency Bricks back for the past 6 months and have heard nothing. Their customer support I don’t think even exists. So if you run into any issues, good luck contacting them.",
+    "version": "2026.41.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Emergency Unbricks",
+    "text": "Requiring me to use up all emergency unbricks before requesting more is awful. Some of us are taking long vacations and notice we have one emergency unbrick left and now have to use that up first? And THEN wait a business day why can’t we ask for more knowing that need is coming. This isn’t what you advertised when we bought the brick. All control was to be on our side. I’ve got various reasons this happens mostly with my kids. I the owner/facilitator should be allowed to control. Regretting all the people I advised to buy this product.",
+    "version": "2026.41.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Over Blocking Apps",
+    "text": "The app has been blocking apps that are not in the list when bricked. I have Instagram, Twitter, Facebook and Threads listed to be blocked. Muse is being blocked although it is not on the list. Almost feel like brick is blocking based on the developer.",
+    "version": "2026.41.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Was great, now not so much",
+    "text": "When I started bricking I loved it. I would go to work, set how many hours to be bricked for and then I would be released from jail on a schedule. Then they removed the timed feature from the app and the only way to time it is to set up a recurring schedule so you have to repeat the schedule at least one day a week. Which means I can brick on a schedule and then forget about it and automatically brick on a business trip, a vacation, or something else where I don’t want to be bricked. And you know what I don’t carry with me? A brick to unlock my phone. Their customer service was unnecessarily condescending when I provided feedback. This product doesn’t work for me anymore - hopefully it does for others.",
+    "version": "2026.40.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Cool at First",
+    "text": "The idea is great, but a true addict finds her way around the brick block pretty easily. Spoiler, you just have to delete the app. Feeling a little dumb for spending the money on the brick:/ Should’ve bough a flip phone instead",
+    "version": "2026.37.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Auto log out issues",
+    "text": "Great when it works but every couple weeks the app auto logs out. It stops auto-bricking on my schedules and if I am bricked when it logs out I have to delete and reinstall the app to unbrick.",
+    "version": "2026.37.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Not Helpful Without Timer Feature",
+    "text": "This is a complete waste of money without the timer feature, but I doubt the company cares since they already got the $$$ out of people.",
+    "version": "2026.37.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Bring Back Timer Feature",
+    "text": "I love this device and I love how it’s just a one time purchase. It has really helped to make a difference when I’m trying to get school done. However, one of the best features they added was the timer feature but it got taken away. They said that it was because they were planning on adding new features, but they haven’t really added anything since then so I would love that feature to come back.",
+    "version": "2026.36.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Great for a while",
+    "text": "After like a year I think the app stopped working. As in. It says I’m ‘bricked’ but it’s not blocking the apps at all.",
+    "version": "2026.36.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Does not work as advertised",
+    "text": "The concept of the Brick is great, but the app does not work as advertised. The “only allow” setting does not block all apps other than those that you allow. When I reached out to the developer, they suggested several work arounds that did not work and were more complicated that just not selecting the features in the app. Since that feature is not useable as advertised, I only block a select list as it is easier. But even that feature doesn’t work as advertised. Despite not blocking podcasts, select podcasts won’t play when the device is bricked due to “device settings.” The physical feature of the brick is helpful, but other app developers seem to know how to make this technology work more effectively than Brick as they can’t seem to fix the bugs.",
+    "version": "2026.36.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Don’t buy if you lose things",
+    "text": "This thing is tiny and easy to misplace. No possible way of tracking it. I lose my phone all the time but can just ping it. Not the brick. I was using the app without my brick for 6ish months and suddenly it won’t let me use it anymore. Customer support was useless and offered a 20% off code which is nothing since I’m already a student and can get 20% off. Would not recommend!",
+    "version": "2026.35.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Would be a 5 but….",
+    "text": "Simply restarting your phone turns off Brick. Major, major, flaw/downside.\n\nUpdate: latest restart didn’t kill my Brick session. Moved to a 3 star.",
+    "version": "2026.35.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Timer got removed, Lots of bugs, doesn’t work well",
+    "text": "Removed the best feature which was the timer, Schedules don’t work all the time like if you unbrick for some reason it does not go back to the  schedule, lots of bugs in the app, very frustrating",
+    "version": "2026.35.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Facetime blocked",
+    "text": "Ive used this for a a few months now. its ok. for the device being $50 it is insane that theres a limit on how many apps you can lock. also facetime does not work at all despite me not having it included in my blocked apps. anytime someone facetimes me my entire phone glitches out and stops working. Maybe lower the price of the device and figure out the actual logistics first. It has potential.",
+    "version": "2026.35.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Sunset Cornerstone Feature for Sloppy Alternative",
+    "text": "Back when I first got this they had a feature that would let you set a timer for how long you wanted to brick your phone for. Fantastic feature, cut my gym scrolling in half five stars (back then). I was getting back sleep and time in the day to do things. Truly livin like Larry because of this little chunk of plastic with an RFID chip in it.\n\nThen they removed the timer feature. They didn’t replace it with something else. They removed it entirely.\n\nWhen I went to their help chat I was advised to “simulate” the timer feature by creating a schedule set to be a few hours a day. Despite refuting this alternative as a viable replacement, I did try it. And it worked about as well as you’d imagine. Works for a one off, but if you forget to turn that schedule off then you’re stuck on a random Tuesday with the handful of apps you tell yourself are just “the essentials” (they’re not).\n\nAll in all, it’s now a decent bedtime enforcer. But reaaallllyyyyy took a lot of steps backwards by removing the timer feature without a viable replacement ready to go.",
+    "version": "2026.34.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Help - my iPad has been bricked but can’t unbrick",
+    "text": "The app works great on my iPhone so I downloaded it for my iPad. I was able set up a mode and brick the mode correctly but now it won’t unbrick because it doesn’t support NFC (don’t know what that is). If the app doesn’t work on iPads, it should be clearly stated before bricking! \nDo I have to use one of my emergency unbricks?",
+    "version": "2026.33.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "I Really Wish I Hadn’t Discovered A Workaround",
+    "text": "This is an incredible idea manifested in an incredible product. For months, I felt like I was getting my life back. And then one day, I accidentally discovered how to bypass the shortcut and get access to settings via the control panel. I could now turn off Brick, and it became just like Apple’s screen time feature - if I wanted access, I could have it.\n\nI reported the bug several months ago, but unfortunately there hasn’t been a fix yet, and as such, Brick has become irrelevant in my life because of the workaround. And this is my fault. If I had control, the workaround wouldn’t be an issue. But if I had control, I wouldn’t need Brick.",
+    "version": "2026.33.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Never Works",
+    "text": "This was great until the device just stopped working, leaving me to count on emergency unbricks instead and having to email customer service over and over to refill them. It just means when I get the app back, I’m much less inclined to block it knowing that to get on I’ll have to actually email someone. It’s super annoying and I’m frustrated with how customer service keeps telling me the same thing—restart your phone, take off your phone case, etc. if I tell you it’s broken it’s broken!",
+    "version": "2026.33.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Needs timer back",
+    "text": "Used to be a five star app. Great for productivity and study sessions. However a ton of functionality went out the window when they removed the option to brick your phone for a set amount of time (ie an hour to focus on one task). If a dev sees this please bring the feature back asap, the app is nowhere near as good as it was before \n(Plus the “marshmallow” 3D brick is ugly af. I preferred the clean version)",
+    "version": "2026.33.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Features Removed",
+    "text": "Time brick was incredibly useful for unlocking my phone after work and instead it was removed because apparently Brick’s dev team is incapable of supporting while also continuing to update the app to do nothing new. \nIf this wasn’t paid for with my FSA I’d probably be asking for a refund.",
+    "version": "2026.32.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Not iPad compatible",
+    "text": "Nowhere on the purchase site does it give info on compatibility. I read a review where the reviewer said she used it with her iPad. I bought one, and when I tapped it is the first time it said it wasn’t compatible. \n\nI use my phone for phone calls and all my socials are on the iPad, so back this device goes. But I would have liked to use it.",
+    "version": "2026.32.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "acc the worst for teens",
+    "text": "people think that the phone is the reason but this makes them antisocial if you don’t give them enough time. This app has made me work a lot less in school since i dont see a point in even trying. Please if you dont want your kid to be social feel free to get this app but just go over their time every weekend just dont get brick please for the kids sake",
+    "version": "2026.32.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "U app buns",
+    "text": "U app sucks",
+    "version": "2026.32.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Won’t brik!!!",
+    "text": "Won’t connect to screen time, useless!!!!",
+    "version": "2026.30.2",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Bring back the timer",
+    "text": "It was your best feature",
+    "version": "2026.30.2",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Why are you collecting so much Data from your customers!",
+    "text": "The fact that we pay for the Brick itself and you still collect so much data on us is gross and just shows how greedy you’re being as a company.",
+    "version": "2026.30.2",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Reducing functionality = poor UX",
+    "text": "Truly a shame to have discontinued timed brick without having anything to replace it. Find it very odd to have taken away a feature without a transparent cause. Bring it back!",
+    "version": "2026.30.2",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Hate the update",
+    "text": "Loved the app until they changed it to an open ended session.  Being able to select a chunk of time and then have it end on its own was so helpful. Now you either have to create a reoccurring schedule or be around the brick if you want to end it. Not convenient if you aren’t in the same location all the time or you don’t want to carry the brick around which to me defeats the purpose.",
+    "version": "2026.30.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "They got rid of the timer option ...",
+    "text": "People with ADHD are probably the main people that got this app to help with focus. \n\nIt is well known that planning out the week or scheduling out \"blocks of time\" to do tasks is Kryptonite for ADHD. \n\nWhen I got the app they had a timer option you could set whenever you needed. When time was up your phone was unbricked. It worked perfect for my chaotic schedule because I never knew exactly when I was going to need to use the Brick. \n\nWell they got rid of that feature so now you literally have to either manually unbrick your phone no matter what or have a time already scheduled ahead of time for the brick to work. \n\nDumbest thing ever so I'm gonna find something else and advise everyone do the same.",
+    "version": "2026.30.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Missing the timer",
+    "text": "Love the brick but was really disappointed when the timer feature was removed. The suggested work around with constantly changing the scheduled brick times is too complicated for me to actually use it regularly. Please bring the timer back.",
+    "version": "2026.29.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "One star till you bring back the timer feature",
+    "text": "I love brick and I LOVED the timer feature. Used it all the time. Pleaseeeee bring it back.",
+    "version": "2026.28.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Good. Not great.",
+    "text": "Good physical friction — way more effective than software blockers. Only wish: a timed unbrick that auto-rebricks after X minutes, so it’s harder to just unlock at the start of a session and stay unlocked all day. Would make this a 5-star app.",
+    "version": "2026.28.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Desperately missing the time feature",
+    "text": "I really loved my Brick over last year or so. I recommended it to a bunch of friends for many reasons but now I’m questioning whether or not is this the right device for me. They eliminated the Timer feature and it just doesn’t working as well for me anymore, so I’m wondering if there’s a cheaper and better competitor.",
+    "version": "2026.27.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Sham company that doesn't listen to its users.",
+    "text": "They had a really good thing going, but they took away one of the most useful features which was time to break. \n\nThey obviously don't care about their user base because they've had a huge response asking for the return of this feature. \n\nWhat's next, changing this to a subscription model? \n\nSeriously, this is a huge example of when a company just does not care about its user base or the responses that it gets. \n\nOh, and to the developers, your copy and paste responses are so tacky. Seriously, what the hell are you doing?\n\nNow I have to go look for alternatives, I'll be telling all my friends as well. I was a huge supporter of your platform, but the way you've treated users is just unacceptable.",
+    "version": "2026.27.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Love the app- want to set time limits",
+    "text": "I’ve been using Brick for a few months now and I really like it. I am saving time and more present while my phone is bricked. However, once I unbrick (for example to check a message on Instagram) there is nothing stopping me from scrolling for hours. It would be HUGE to add a feature with a time limit. For example, unbrick for 30 minutes, then it bricks automatically. Again, still love this app! But I do have some nights spent scrolling later than I want…",
+    "version": "2026.27.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Timer Feature",
+    "text": "Listen to the customers and bring back the timer feature. I don’t want to have to carry around a piece of plastic or try to make complicated schedules. Sometimes simple is better and getting rid of the timer is outright a mistake. Also the copy paste responses are tacky and come off inattentive. I wanna love the brick but feel robbed.",
+    "version": "2026.27.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Warning it does not work on tablets just phones",
+    "text": "Bought a brick to stop my doom scrolling. It works great on my phone but unable to brick a tablet with it. I am super disappointed.",
+    "version": "2026.27.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Functions Fine but Where’s the Timer Feature?",
+    "text": "The app recently updated and no longer includes a countdown timer. Instead, you now need to set a schedule if you want an impromptu brick session.",
+    "version": "2026.27.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Please bring back timed brick sessions!",
+    "text": "Brick quickly became my favorite tool for reconnecting to myself getting out of the doomscrolling habit. It rewired my brain in lots of helpful ways. I actually kept it in a safe, set schedules, and would time myself out anytime I scrolled too long. This way I could still pop on periodically. And be in control of timing myself out for 30 minutes when necessary. \n\nMy favorite part was NOT having to create the neuropath way of “unbricking” my phone. Now that the timed sessions are gone, it feels way less impactful.  Because I am forced to unbrick(instead of letting a timer run out) I am developing a bad habit of unbricking it at all times. I can’t keep my brick in a safe, It defeats the purpose I bought it for. \n\nI’ve talked to several friends who feel the exact same. So disappointed. I know so many customers feel this, please consider adding this feature back. It was life changing and my mental health was in peak condition when I had timed sessions🙏 \n\nI know you’ll probably respond to this with some explanation on how you’re here to serve what’s best or whatever. But PLEASE just CONSIDER adding it back. That’s all I ask. Thank you!",
+    "version": "2026.27.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "DO NOT BUY",
+    "text": "$50 for this thing and they deleted all my data + completely wiped my account and then decided to spend four months getting back to me. deleting this app and then giving it to someone else bc i’m not creating a new account every time they decide the app needs an update. there’s no point in buying this if they don’t know how to control their own app.",
+    "version": "2026.27.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "It’s sucks",
+    "text": "I hate it",
+    "version": "2026.27.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Not working",
+    "text": "I was really excited about this app, but the schedule isn’t working",
+    "version": "2026.27.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Bring back the timer",
+    "text": "I am not sure what the rationale was behind removing this feature but it has kind of killed my desire to even use the brick. The flexibility of that feature was the major reason I cut my screen time by hours. \n\nI’m sure there was some kind of development issue but I really just can’t see myself of my wife utilizing the app as much as we did without it",
+    "version": "2026.25.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Extremely unhelpful",
+    "text": "Version 2026.22.1 with iOS 26.5\n\nThe brick app was on for 19 hours. I NEED to unlock discord to see an amount I sent myself to not forget it’s there for a bank transaction.\n\nI got to brick app and it won’t unbrick. I have the brick with me. I tap the brick icon and nothing happens, no prompt. I tap the unbrick device button. No prompt. \n\nI google it and find out you can circumnavigate brick by turning off permissions, I did NOT want to know that and now that I do the brick has lost value here. \n\nI fully restarted my phone instead and the brick was turned off without me asking it to, nothing was bricked. $65 dollars for a stylized RFID chip is crazy when the product doesn’t even work and you can circumnavigate.",
+    "version": "2026.25.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Great until it blocks you",
+    "text": "I absolutely liked the Brick so much that I once recorded a promo video for them. That was then. This is now. I no longer use it all. After it began locking me out of important apps needed for work, I just couldn’t risk it any longer (emergency unbrick would not work nor would tapping the physical brick). Total bummer too when they removed the timer option. Found a comparable free option.",
+    "version": "2026.24.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Bring back timer mode.",
+    "text": "Took it away for no reason. Much more complicated now to set any sort of timed brick session.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Great until it wasn’t",
+    "text": "I loved using Brick. Then they deleted one of the better features of the app with no simple alternative. It was easy to just set a timer vs making a schedule. My screen time was down a ton but now back up that the feature is gone.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Unbrick button doesn’t work",
+    "text": "Recently my unbrick button has stopped working. I click it and it doesn’t come up with the option to tap the brick to unbrick. I have been having to do an emergency unbrick…. Not sure what to do when I’m out of those. Also there has been no help online and nothing on their support pages about this issue. Using iPhone 16 pro",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "OMG Bring back the timer",
+    "text": "Seriously. The timer was great when I needed focus and flexibility. The scheduling doesn’t work in the same way, so I’m using my brick less and less. Now I feel tethered to TWO devices. Wildly un-helpful.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Great app",
+    "text": "They removed one of my favorite features which was the ability to set a timed session from the Home Screen. Instead of having to “schedule” it.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Buggy app",
+    "text": "I do love my brick but the app seems to be super buggy lately",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Bad recent updates",
+    "text": "Brick drastically reduced the value of the app to me recently by removing some of their scheduling functionality. I no longer think this app is very useful.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "They remove key features with little warning",
+    "text": "The timer feature was removed so they could “work on other features”. Not sure what that means but I used the timer feature and now it’s gone for no good reason.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Significantly worse app without Timer",
+    "text": "I was traveling and didn’t bring my actual brick with me because I figured I could use the timer feature… wrong. Schedule glitches like crazy and I tried using it like timer and it never turned off? Forced me to use an emergency unbrick",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "What is going on?!?",
+    "text": "Why are my apps bricked when the schedule bricked session ended 45 minutes ago?\n\nAnd why did you take away the timed brick option?",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Great when it works",
+    "text": "I do love that this app works from blocking my distracting apps. The only problem is that as of today whether my phone is bricked or not, my distracting apps seem to still think they are bricked. I’m not sure when they will be available for use. Not sure if a recent update did this or not.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Almost perfect, missing one key feature",
+    "text": "I love Brick and what it’s done for my screen time, but I’m holding back stars until one feature gets added: a timed unbrick. Right now if I need to use a blocked app for something quick, I have to unbrick fully and remember to rebrick myself, which defeats the purpose. Give us the option to unbrick for a set amount of time (10 min, 30 min, whatever we choose) and have it automatically rebrick when that time is up. This would make Brick airtight. Add this and I’m at 5 stars without hesitation.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Lately really inconsistent",
+    "text": "Was working very well for awhile but recently I’ve had to redo my account and modes/schedule and it doesn’t work half the time so I have to manually turn it on and off. Love it but wish it would consistently behave as expected",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Timer??",
+    "text": "It has not been adequately explained as to why they got rid of the timer feature. Vague platitudes about it “getting in the way of future features” — what future features could possibly be more useful than a *timer*?\n\nIt’s completely ridiculous and makes the brick *significantly* less useful than it used to be. In 3-4 months when they apologize and bring back the feature, maybe the star rating will go up, but I do not trust this team’s priorities or its values at this point.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Unfortunately not a fan",
+    "text": "More of an inconvenience than anything. Was not for me",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Glitchy",
+    "text": "BRING BACK TIMERS… the schedule feature does not work and it keeps apps blocked past the time I have set or doesn’t brick them at all. Super frustrating it was working really good and now it doesn’t",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "So buggy",
+    "text": "The schedule feature does not work well. It sometimes keeps your apps bricked when the schedule is done and there’s no way to unbrick them. Not sure how they fail at that. Also, app is unusable without signal or WiFi which is hilarious",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Mostly great, but the “Allow” feature doesn’t work",
+    "text": "If you’re looking to block specific apps and websites, Brick is perfect. It works better than anything else I’ve tried. \n\nHowever, Brick’s advertised “Allow” mode falls short. It has a glitch where it is unable to block Safari and web traffic. \nThis was the main selling point for me - the ability to only allow a 5-10 apps and websites, and block everything else - but this doesn’t work.\n\nCustomer support was quick and friendly, but unfortunately I don’t know of any solutions yet. Hoping to see an update soon!",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "timed feature gone",
+    "text": "i really liked the timed feature. the schedule feature is finicky and doesn’t really work (that’s the solution they tried to offer to make up for taking away the timed feature). i can’t imagine the UI is so limited that taking away the timed feature was really necessary. disappointing",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Doesn’t work periodically",
+    "text": "Pretty frustrating.  Love the concept, helps with decreasing phone usage, BUT if you set a schedule, it won’t work and will keep you blocked from your chosen apps.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Please bring back the timer",
+    "text": "Please please please bring back the timer feature. It was so useful when I wasn’t home and I needed to brick up for a period of time!",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Great idea, poor execution",
+    "text": "The idea of the app is great: you can schedule your phone to brick during certain hours, and it can only be unbricked with a physical device. In practice, scheduling on the app is buggy as hell. Some times it doesn’t lock on schedule, sometimes it doesn’t unlock. Sometimes it locks but still allows apps to open. If you unlock it and then relock, it won’t unlock on schedule — only locks are guaranteed to happen on time.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Can’t even do the most basic job",
+    "text": "Fails to unbrick itself often. It literally has one job that it fails to do quite often",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Issues with Schedules",
+    "text": "It worked well the first time I tried it, but recently my phone did not unbrick the apps I selected for my schedule when the time was up. It seemed like it was in “unbrick mode” in the Brick app itself but my apps were still locked. This really needs to be fixed",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Why did we get rid of the timer!?",
+    "text": "The timer function of this app was one of the most useful parts of it. Then they send an email basically saying no one is using it so we’re getting rid of this for better features and introduce no better features. This was perfect for work or getting things done around the house. Now I feel like the entire thing was a waste of money and I could have gone with something different and been much happier.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Bring back the timer function",
+    "text": "Whenever I caught myself binging on reels, but didn’t want to render my phone useless until I am in the vicinity of a physical brick, I could easily press the timer function. It was a quick and easy way to hit the emergency break, rather than scheduling a break, which is unnecessarily complicated, or totally bricking your device, which feels much more daunting.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Timed sessions!",
+    "text": "I loved this app and it did help me get things done. I would set when the lock out time would be removed and go about my day.  They timed sessions have been removed and replaced with “create a schedule”. What?  I don’t want to create 2 dozens schedules.  Doubt this company will bring this feature back since they know more than the customers.   Save your money and buy another form brand.   Disappointed.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Removed Timer Function?",
+    "text": "I use the app in two ways\n\n1) lock down my phone for editing sprints in one hour increments multiple times in a row during my working hours. (Timer)\n\n2) blocking social media in the evenings (schedule)\n\nRemoving the timer function has been an unfortunate loss for me, as this was an easy and reliable tool for me to complete my work. The workaround is a hassle and does not provide the same functionality and ease of use. \n\nI hope that they replace the timer option with something similar in the future or bring it back.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Removed Timed Brick",
+    "text": "Extremely disappointed that they’ve chosen to remove the Timed Brick feature. Schedules are too rigid and a clunky workaround suggestion for those of us that heavily relied on timed brick. Why do I need to now set and manage schedules when previously I could just set a brick session for 2 hours. They’re being vague about how this feature got in the way of future enhancements. You can see from the reviews that users heavily relied on this feature. I can’t imagine what new features make this impossible to retain?? The worst part is I didn’t even update my app but they’re removed the feature on the backend it seems.",
+    "version": "2026.22.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Bring back the Timer",
+    "text": "I’ve been loving using this app since I got it, the timer was by far the best feature. To be able to brick my phone for a couple hours while out and about doing homework on the go was so nice. I get you can set up a schedule but it’s not as good as the timer.",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Took away useful functions",
+    "text": "I was beginning to use it more and they took away one of the best added functions which is the timer. Schedule function is much worse and inconvenient. They gave no concrete explanation as to why they took this tool away from us. It sucks !!!!\n\nStill no concrete explanation.. There are cheaper Brick alternatives with more features. Confused why they made their device much less useful.",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "The latest update ruined it",
+    "text": "It used to be a great app. Was really helping my screen time. I noticed I didn’t actually use it because phone addiction which is why I got it so I used schedules to lock it down even if I didn’t want to use it. And then they go and severely cut back schedules so now it doesn’t automatically relock as much as it used to. So now my screen time is back up to levels before I got it. Thanks for nerfing your app. Look I got it to stop using my phone because I can’t stop. I didn’t want to use your product to keep using my phone so it force locking was a life changer. And then you make your product worse. I want my life back dammit. Bring back a way to force lock! Went from average 4 hours to 2 with brick to now 5-7 since the update.",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Constantly logs out",
+    "text": "Wanted to love this, but every time I go to the app, I’ve been logged out, meaning I have to get an email verification code to get back in. Total pain in the rear. App is updated, too",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Delivers But Is Buggy",
+    "text": "Can you brick your phone ? Yes. Is it buggy making it unreliable? Also yes. I have a schedule that my phone is supposed to follow. It isn’t consistently in the mode I want it in, at the time I want it in. Sometimes it’s no phone time, and the apps are open. Other times the opposite. Please fix",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "No Timed Brick Anymore?",
+    "text": "They had the perfect app for this sort of thing once they added the timed brick feature. And then…they removed it. Doesn’t make sense to me.\n\nSupport got back to me and said that the timed feature gets in the way of features they’re eager to build - I guess we’ll have to hope the new features are decent and, until they’re ready, use the app at its worst?",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Bring back the timer",
+    "text": "Unfortunately, the feature I used the most has been sunset so I don’t see myself using this app any longer. Using the timer was perfect for those stretches of focus to lock in and get work accomplished.",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Removed timer with recent update",
+    "text": "Timed Brick was the primary reason I used Brick. I have an irregular schedule and cannot rely on recurring schedules. The ability to brick for a fixed duration and automatically unbrick was substantially more useful than scheduled blocks. The schedule workaround adds friction and doesn’t solve the same problem. Please consider restoring Timed Brick or adding a one-tap “Brick for X minutes” session.",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Schedule not working",
+    "text": "First you remove the timer then force us to use schedule which doesn’t even work 😐",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Logs you out!",
+    "text": "I’m really disappointed because I loved this so much at the beginning. But after being logged out and losing all my data, and then having to go thru so much just to get back in, I’m feeling scammed. Yes my app is updated. Also, sometimes it doesn’t automatically brick or unbrick despite having a schedule that I have never turned off. This is very irritating bc I spent good money on this and genuinely want to continue using it. :(",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Loved until it changed",
+    "text": "I loved the feature to set an amount of time to brick my phone. I work very early and kept forgetting to unbrick when going to work. I know that’s on me but the time setting feature helped bridge this gap and I could manually decide when to brick and know it would unbrick before I needed my work apps. Maybe I’ll adjust to using the schedule but my schedule isn’t that regimented or the same everyday which is why I liked this feature.",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Great except, bring back timed brick",
+    "text": "The app is great at blocking those apps that distract you. However, it used to have a feature to “brick” those apps for a few hours that you could set. This disappeared with the last update. Please bring it back.",
+    "version": "2026.22.0",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Don’t remove the timer feature",
+    "text": "Figure out how to do both. I don’t believe you can’t do both",
+    "version": "2026.20.1",
+    "country": "us"
+  },
+  {
+    "rating": 1,
+    "title": "Bring back timer",
+    "text": "Bring back the timer. That was the best function. I am much less likely to use this app, and will not be recommending it to anybody else now that the timer is gone.\n\n \n The workaround of using a schedule is clunky and annoying.",
+    "version": "2026.20.1",
+    "country": "us"
+  },
+  {
+    "rating": 3,
+    "title": "Great app, but excessively signs you out",
+    "text": "This is the best product for screen time hands down. However, it is extremely annoying to wake up in the morning to see that your phone has been magically unbricked, only to go into the app to see it logged you out and you must sign back into your account. That kind of defeats the entire purpose of the whole brick device if the app won’t keep you signed in thereby unbricking your phone.",
+    "version": "2026.20.1",
+    "country": "us"
+  },
+  {
+    "rating": 2,
+    "title": "Great but taking away the best feature",
+    "text": "It’s a great product but they’re “sunsetting” the best feature - timed brick. This feature is so useful and I use it more than any other feature in the app. The reasons given for taking it away seem disingenuous and dishonest, but it’s their app! Hope others will voice as well because I’ll use it a lot less and turn to other apps. (The schedule feature is a huge pain to get the same outcome, lame)",
+    "version": "2026.20.1",
+    "country": "us"
+  }
+]
