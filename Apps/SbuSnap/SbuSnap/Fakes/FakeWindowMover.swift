@@ -1,7 +1,7 @@
+#if DEBUG
 import CoreGraphics
-@testable import SbuSnap
 
-/// A mover with one window in front and no system behind it.
+/// A mover with one window in front and no system behind it, for tests and previews.
 final class FakeWindowMover: WindowMoving {
     var isTrusted = true
     var window: SnapWindow?
@@ -11,6 +11,17 @@ final class FakeWindowMover: WindowMoving {
 
     init(window: SnapWindow? = SnapWindow(id: 1, frame: CGRect(x: 100, y: 100, width: 800, height: 600), appID: "dev.example.editor")) {
         self.window = window
+    }
+
+    private(set) var accessRequests = 0
+    var app: SnapApp? = SnapApp(id: "dev.example.editor", name: "Editor")
+
+    func requestAccess() {
+        accessRequests += 1
+    }
+
+    func frontApp() -> SnapApp? {
+        app
     }
 
     func frontWindow() -> SnapWindow? {
@@ -28,3 +39,4 @@ final class FakeWindowMover: WindowMoving {
         return taken
     }
 }
+#endif

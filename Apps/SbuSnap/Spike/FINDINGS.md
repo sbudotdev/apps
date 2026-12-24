@@ -16,7 +16,7 @@ Only documented API: `AXIsProcessTrusted`, `AXUIElementCreateApplication`, `AXUI
 
 ## What ran
 
-macOS 27.2.1 (26B131), Xcode 27.2, one display. No Mac with macOS 15 was available: the deployment target stays 15, the answer was measured on 27.
+macOS 27.2.1 (26B131), Xcode 27.2, two 1920×1080 displays. No Mac with macOS 15 was available: the deployment target stays 15, the answer was measured on 27.
 
 ```
 == SnapSpikeSandboxed
