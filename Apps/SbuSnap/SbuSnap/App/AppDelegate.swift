@@ -9,7 +9,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     /// The app is only the host of the unit tests, or runs a debug tool: it must not take shortcuts or watch the mouse.
     static let isQuiet: Bool = {
         let process = ProcessInfo.processInfo
-        return process.environment["XCTestConfigurationFilePath"] != nil || process.arguments.contains { $0.hasPrefix("--debug-") }
+        #if DEBUG
+        if process.arguments.contains(where: { $0.hasPrefix("--debug-") }) { return true }
+        #endif
+        return process.environment["XCTestConfigurationFilePath"] != nil
     }()
 
     private var dragMonitor: DragMonitor?

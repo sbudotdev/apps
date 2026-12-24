@@ -65,17 +65,13 @@ struct SnapPanel: View {
     @ViewBuilder private var figureZone: some View {
         if model.isTrusted {
             let count = model.countToday()
-            VStack(alignment: .leading, spacing: SbuTheme.space3) {
-                SbuFigure(
-                    value: count.formatted(),
-                    fullStop: count > 0 ? .set : .waiting,
-                    context: Text(count == 1 ? "finestra sistemata oggi" : "finestre sistemate oggi"))
-                if model.foundNoWindow {
-                    Text("Nessuna finestra davanti")
-                        .font(SbuTheme.body)
-                        .foregroundStyle(SbuTheme.ink)
-                }
-            }
+            // The notice takes the place of the line under the figure, so the panel never changes height.
+            SbuFigure(
+                value: count.formatted(),
+                fullStop: count > 0 ? .set : .waiting,
+                context: model.foundNoWindow
+                    ? Text("Nessuna finestra davanti").foregroundStyle(SbuTheme.ink)
+                    : Text(count == 1 ? "finestra sistemata oggi" : "finestre sistemate oggi"))
         } else {
             SbuEmpty(sentence: "Per spostare le finestre delle altre app serve Accessibilità.") {
                 Button("Consenti", action: model.requestAccess)

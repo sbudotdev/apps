@@ -270,5 +270,10 @@
       "it": "Raccoglitore di carte",
       "en": "Card binder"
     }
+  },
+  "snap": {
+    "accent": "accent-authenticator",
+    "subject": "a wooden four-pane window frame, seen from the front",
+    "name": { "it": "Finestra a quattro riquadri", "en": "Four-pane window" }
   }
 }
