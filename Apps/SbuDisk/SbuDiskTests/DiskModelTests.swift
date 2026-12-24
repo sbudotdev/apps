@@ -64,6 +64,16 @@ final class DiskModelTests {
         #expect(model.map?.items.contains { $0.kind == .hiddenSpace } == false)
     }
 
+    @Test func pickingAnotherFolderInThePanelMapsThatFolder() async throws {
+        let model = makeModel(access: FakeFolderAccess(picksAnotherFolder: true))
+        model.analyze(FakeVolumes.startup.url)
+        try await wait { model.map != nil }
+
+        #expect(model.scans[FakeVolumes.startup.url] == nil)
+        #expect(model.folders.map { $0.path(percentEncoded: false) } == ["/Users/giulia/Movies"])
+        #expect(model.map?.items.contains { $0.kind == .hiddenSpace } == false)
+    }
+
     @Test func sayingNoInThePanelStartsNothing() async throws {
         let model = makeModel(access: FakeFolderAccess(allows: false))
         model.analyze(FakeVolumes.startup.url)

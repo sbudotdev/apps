@@ -72,6 +72,8 @@ final class DiskModel {
         tasks[target] = Task {
             let name = volumes.first { $0.url == target }?.name ?? target.lastPathComponent
             guard let url = await access.access(to: target, named: name) else { return }
+            // The panel opens on the volume, but the user may pick another folder: then that is what gets a map.
+            guard SandboxFolderAccess.key(for: url) == SandboxFolderAccess.key(for: target) else { return start(folder: url) }
             await scan(url, as: target)
         }
     }
