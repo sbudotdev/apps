@@ -44,3 +44,14 @@ struct ItemRow: View {
         }
     }
 }
+
+#Preview("Light") {
+    ItemRow(node: FakeTree.home().children[0], size: "72,9 GB", share: 0.43)
+        .padding()
+}
+
+#Preview("Dark") {
+    ItemRow(node: FakeTree.home().children[0], size: "72,9 GB", share: 0.43)
+        .padding()
+        .preferredColorScheme(.dark)
+}

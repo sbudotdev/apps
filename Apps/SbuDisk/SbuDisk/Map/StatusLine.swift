@@ -42,3 +42,16 @@ struct StatusLine: View {
         .accessibilityElement(children: .combine)
     }
 }
+
+#Preview("Light") {
+    StatusLine(map: .preview())
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+}
+
+#Preview("Dark") {
+    StatusLine(map: .preview())
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .preferredColorScheme(.dark)
+}

@@ -126,3 +126,18 @@ struct SunburstView: View {
         return path
     }
 }
+
+#Preview("Light") {
+    SunburstView(map: .preview())
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .padding()
+}
+
+#Preview("Dark") {
+    SunburstView(map: .preview())
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .padding()
+        .preferredColorScheme(.dark)
+}

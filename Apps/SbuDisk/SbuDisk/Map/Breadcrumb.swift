@@ -42,3 +42,12 @@ struct Breadcrumb: View {
         .accessibilityLabel("Percorso")
     }
 }
+
+#Preview("Light") {
+    Breadcrumb(map: .preview())
+}
+
+#Preview("Dark") {
+    Breadcrumb(map: .preview())
+        .preferredColorScheme(.dark)
+}

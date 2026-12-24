@@ -10,3 +10,14 @@ struct Hairline: View {
             .accessibilityHidden(true)
     }
 }
+
+#Preview("Light") {
+    Hairline()
+        .padding()
+}
+
+#Preview("Dark") {
+    Hairline()
+        .padding()
+        .preferredColorScheme(.dark)
+}

@@ -76,3 +76,16 @@ struct CollectorStrip: View {
 
     private static let prefix = "sbudisk:"
 }
+
+#Preview("Light") {
+    CollectorStrip(map: .preview(collected: true), showsCollector: .constant(false))
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+}
+
+#Preview("Dark") {
+    CollectorStrip(map: .preview(collected: true), showsCollector: .constant(false))
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .preferredColorScheme(.dark)
+}

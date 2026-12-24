@@ -23,3 +23,18 @@ struct FreeSpaceFigure: View {
         }
     }
 }
+
+#Preview("Light") {
+    FreeSpaceFigure()
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .sbuPaper(grid: true)
+}
+
+#Preview("Dark") {
+    FreeSpaceFigure()
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .sbuPaper(grid: true)
+        .preferredColorScheme(.dark)
+}

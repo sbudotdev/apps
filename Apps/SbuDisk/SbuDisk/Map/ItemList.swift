@@ -49,3 +49,16 @@ struct ItemList: View {
         NSWorkspace.shared.activateFileViewerSelecting([url])
     }
 }
+
+#Preview("Light") {
+    ItemList(map: .preview())
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+}
+
+#Preview("Dark") {
+    ItemList(map: .preview())
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .preferredColorScheme(.dark)
+}

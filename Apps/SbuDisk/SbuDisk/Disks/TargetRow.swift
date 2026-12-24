@@ -39,3 +39,18 @@ struct TargetRow: View {
         .accessibilityElement(children: .contain)
     }
 }
+
+#Preview("Light") {
+    TargetRow(target: ScanTarget(url: FakeVolumes.startup.url, name: FakeVolumes.startup.name, volume: FakeVolumes.startup))
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .padding()
+}
+
+#Preview("Dark") {
+    TargetRow(target: ScanTarget(url: FakeVolumes.startup.url, name: FakeVolumes.startup.name, volume: FakeVolumes.startup))
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .padding()
+        .preferredColorScheme(.dark)
+}

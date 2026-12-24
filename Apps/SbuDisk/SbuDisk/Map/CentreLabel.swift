@@ -28,3 +28,14 @@ struct CentreLabel: View {
         .minimumScaleFactor(0.7)
     }
 }
+
+#Preview("Light") {
+    CentreLabel(name: "giulia", size: "169,96 GB", canGoUp: true)
+        .padding()
+}
+
+#Preview("Dark") {
+    CentreLabel(name: "giulia", size: "169,96 GB", canGoUp: true)
+        .padding()
+        .preferredColorScheme(.dark)
+}

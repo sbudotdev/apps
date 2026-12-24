@@ -28,3 +28,16 @@ struct AccessNotice: View {
         .background(SbuTheme.surfaceRaised)
     }
 }
+
+#Preview("Light") {
+    AccessNotice()
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+}
+
+#Preview("Dark") {
+    AccessNotice()
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .preferredColorScheme(.dark)
+}

@@ -31,3 +31,16 @@ struct RootView: View {
         model.analyzeDropped(url)
     }
 }
+
+#Preview("Light") {
+    RootView()
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+}
+
+#Preview("Dark") {
+    RootView()
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .preferredColorScheme(.dark)
+}

@@ -30,3 +30,18 @@ struct ScanControls: View {
         .font(SbuTheme.body)
     }
 }
+
+#Preview("Light") {
+    ScanControls(target: FakeVolumes.startup.url)
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .padding()
+}
+
+#Preview("Dark") {
+    ScanControls(target: FakeVolumes.startup.url)
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .padding()
+        .preferredColorScheme(.dark)
+}

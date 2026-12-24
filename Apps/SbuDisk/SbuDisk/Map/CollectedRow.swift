@@ -34,3 +34,14 @@ struct CollectedRow: View {
         .padding(.vertical, SbuTheme.space1)
     }
 }
+
+#Preview("Light") {
+    CollectedRow(item: DiskMap.preview(collected: true).collector.items[0], size: "21 GB") {}
+        .padding()
+}
+
+#Preview("Dark") {
+    CollectedRow(item: DiskMap.preview(collected: true).collector.items[0], size: "21 GB") {}
+        .padding()
+        .preferredColorScheme(.dark)
+}

@@ -21,3 +21,16 @@ struct SunburstPane: View {
         }
     }
 }
+
+#Preview("Light") {
+    SunburstPane(map: .preview())
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+}
+
+#Preview("Dark") {
+    SunburstPane(map: .preview())
+        .environment(DiskModel.preview())
+        .environment(DiskSettings())
+        .preferredColorScheme(.dark)
+}
