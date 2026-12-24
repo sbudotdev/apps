@@ -1,0 +1,92 @@
+name: SbuCleanMac
+options:
+  bundleIdPrefix: dev.sbu
+  deploymentTarget:
+    macOS: "15.0"
+  developmentLanguage: it
+  createIntermediateGroups: true
+packages:
+  SbuKit:
+    path: ../../Packages/SbuKit
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: $(SBU_TEAM_ID)
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    SWIFT_STRICT_CONCURRENCY: complete
+# The Mac version of Sbu Clean: same name and bundle id as the iPhone app, for universal purchase (ADR-0024).
+# Sandboxed: it reads only the folders the user picks or drops and, when asked, the Photos library.
+# The comparison engine is compiled from Apps/SbuClean as shared sources and is never edited from here.
+targets:
+  SbuCleanMac:
+    type: application
+    platform: macOS
+    sources:
+      - SbuCleanMac
+      - path: ../SbuClean/SbuClean/Similar
+        includes:
+          - BestShot.swift
+          - ShotCandidate.swift
+          - FeatureDistance.swift
+          - ImageAnalysis.swift
+          - ImageAnalyzer.swift
+          - Sharpness.swift
+          - TinyImageDescriptor.swift
+          - UnionFind.swift
+      - path: ../SbuClean/SbuClean/Clean
+        includes:
+          - Int64+SizeText.swift
+          - SpaceFigure.swift
+      - path: ../SbuClean/SbuClean/Store
+        includes:
+          - AnalysisStore.swift
+    dependencies:
+      - package: SbuKit
+    entitlements:
+      path: SbuCleanMac/SbuCleanMac.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        # The folders the user picks or drops: read to compare, write to move files to the Trash.
+        com.apple.security.files.user-selected.read-write: true
+        # Security-scoped bookmarks, so a source survives a relaunch.
+        com.apple.security.files.bookmarks.app-scope: true
+        # The Photos library, asked only when the user adds it.
+        com.apple.security.personal-information.photos-library: true
+    settings:
+      base:
+        # The app is SbuClean.app, shown as Sbu Clean; the folder says Mac only to sit beside the iPhone app.
+        PRODUCT_NAME: SbuClean
+        PRODUCT_BUNDLE_IDENTIFIER: dev.sbu.clean
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Sbu Clean
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.photography
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        # English in InfoPlist.xcstrings.
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "Sbu Clean legge la tua libreria Foto per trovare le foto doppie e simili. Le foto restano sul Mac."
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+  SbuCleanMacTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [SbuCleanMacTests]
+    dependencies:
+      - target: SbuCleanMac
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        BUNDLE_LOADER: $(TEST_HOST)
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/SbuClean.app/Contents/MacOS/SbuClean
+schemes:
+  SbuCleanMac:
+    build:
+      targets:
+        SbuCleanMac: all
+    test:
+      targets: [SbuCleanMacTests]

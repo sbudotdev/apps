@@ -19,7 +19,26 @@
     { "name": "Duplicate Manager Pro", "app_store_id": null, "role": "concorrente", "price_model": "5.99 USD", "note": "US and IT Business" },
     { "name": "Duplicate Cleaner Pro", "app_store_id": null, "role": "concorrente", "price_model": "2.99 USD", "note": "IT Business 6" }
   ],
-  "reference_outside_app_store": "overmacs.com (maker's manual), to read before coding for the behaviours the listing does not describe",
+  "reference_outside_app_store": "Maker's public manual, read on 24/12/2026: see manual_notes",
+  "manual_notes": {
+    "read": "2026-12-24",
+    "source": "Maker's public user manual (38 pages, PDF on the maker's site; the Spanish edition was the one reachable, the site answered 429 on the HTML help). Behaviours only, no code, no binary (ADR-0003, ADR-0025).",
+    "behaviours": [
+      "Three searches: identical files, similar photos (time interval from zero seconds to infinity; matching level changed live in the results), series of shots (grouped by time interval alone). Sbu: identical and similar in one scan, the series is the time gap.",
+      "Auto Mark is a cascade: rule 1 compares all photos of the group, the losers are marked, the tied ones go to rule 2, and so on until one is left. A rule is skipped by unchecking it; the order is set by dragging. Default: keep the largest image. Sbu: same cascade (AutoMark), last tie broken by the stable order of the group.",
+      "Two Auto Mark modes: keep one photo per group, or mark only the worst. Sbu v1: keep one per group only.",
+      "Marking by hand: Return or double click in the list, one click in the two face-to-face modes. Menu: auto mark only this group, mark all but the selected ones, unmark all. Sbu: Return, double click, M in the comparison; 'Togli i segni'.",
+      "Locked photos take part in the comparison but can never be marked (Command-L). Option to skip groups made only of locked photos; a folder can be locked when added. Sbu: lock per photo with L or Command-L; in a group with locked photos Auto Mark keeps the locked ones and marks the others.",
+      "Videos are matched only when the files are identical, whatever the settings. Sbu: same.",
+      "Photos library items are moved to an album the user must then empty by hand in Photos. Sbu: PhotoKit deletion with the system dialog, 30 days in Recently Deleted: one step less.",
+      "A cache keeps loaded images so the next comparison of the same photos is fast. Sbu: descriptor cache (P1).",
+      "Filters at add time: skip small images and chosen formats. Sbu: formats in Settings; no minimum size in v1.",
+      "Sidecars (same base name, other extension) are off by default; when on, every file operation is repeated on them. Sbu v1: not processed, listed in the review as left behind (already in skipped).",
+      "Side to side: duplicates across two groups, ignoring those inside each; one side can be locked. Sbu: P1.",
+      "A 'marked photos' mode lists only what is marked. Sbu: 'Rivedi e togli'.",
+      "Comparison methods (bitmaps with a bitmap size, histograms, subjects) and blur radius are settings of the original. Sbu: one method, Vision feature prints, no setting."
+    ]
+  },
   "one_thing": "Find the duplicate and similar photos in the folders you choose and in your Photos library, and keep the best one of each group.",
   "features": [
     { "name": "Sources: folders and drives", "description": "Drop folders or volumes on the window, or 'Aggiungi cartella' (NSOpenPanel). Subfolders included. Access kept with security-scoped bookmarks so a source survives a relaunch. A source can be removed from the list at any time.", "priority": "P0", "reason": "Listing: scans any folder or external drive without reorganising files first.", "source": "original" },
