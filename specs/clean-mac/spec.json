@@ -1,0 +1,111 @@
+{
+  "name": "Sbu Clean for Mac (provisional)",
+  "slug": "clean-mac",
+  "in_repo": null,
+  "platform": "macOS 15, SbuKit (ADR-0024)",
+  "replaces": [
+    {
+      "name": "PhotoSweeper",
+      "app_store_id": "463362050",
+      "role": "originale",
+      "price_model": "paid once: 14.99 USD (US), 17,99 EUR (DE); no subscription",
+      "version": "5.5.6",
+      "rating": null,
+      "rating_count": null,
+      "note": "US Photo and Video 2, IT 5 in the Mac top-paid charts of 24/11/2026 (research/mac-top-paid-2026-11-24.md). The Mac lookup API does not return rating counts."
+    },
+    { "name": "Duplicate Photos Fixer Pro", "app_store_id": null, "role": "concorrente", "price_model": "14.99 USD", "note": "IT Photo 23; id to read with iTunes Lookup entity=macSoftware" },
+    { "name": "Duplicate File Finder Pro", "app_store_id": null, "role": "concorrente", "price_model": "27.99 USD", "note": "US Utilities 17" },
+    { "name": "Duplicate Manager Pro", "app_store_id": null, "role": "concorrente", "price_model": "5.99 USD", "note": "US and IT Business" },
+    { "name": "Duplicate Cleaner Pro", "app_store_id": null, "role": "concorrente", "price_model": "2.99 USD", "note": "IT Business 6" }
+  ],
+  "reference_outside_app_store": "overmacs.com (maker's manual), to read before coding for the behaviours the listing does not describe",
+  "one_thing": "Find the duplicate and similar photos in the folders you choose and in your Photos library, and keep the best one of each group.",
+  "features": [
+    { "name": "Sources: folders and drives", "description": "Drop folders or volumes on the window, or 'Aggiungi cartella' (NSOpenPanel). Subfolders included. Access kept with security-scoped bookmarks so a source survives a relaunch. A source can be removed from the list at any time.", "priority": "P0", "reason": "Listing: scans any folder or external drive without reorganising files first.", "source": "original" },
+    { "name": "Source: Photos library", "description": "The system Photos library through PhotoKit, asked only when the user adds it. Items not downloaded from iCloud are compared with the thumbnail the system has and marked as such.", "priority": "P0", "reason": "Listing: works with Apple Photos. Sbu Clean on iPhone already has the PhotoKit code (Library/, Similar/).", "source": "original" },
+    { "name": "Exact duplicates", "description": "Same content whatever the name, date or folder: first by size, then by SHA-256 of the file. For images, also the same pixels with different metadata. Videos are compared only this way.", "priority": "P0", "reason": "Listing: detects exact duplicates beyond file names.", "source": "original" },
+    { "name": "Similar photos", "description": "Visually similar images (resized, rotated, edited, bursts) grouped with Vision feature prints, reusing the grouping of Sbu Clean (SimilarityGrouper, TinyImageDescriptor, UnionFind).", "priority": "P0", "reason": "Listing: visually similar images, judged on content, composition and capture time.", "source": "original" },
+    { "name": "Matching level", "description": "A slider from 'identiche' to 'simili'. Moving it regroups the results from the distances already computed, without comparing again.", "priority": "P0", "reason": "Listing: a matching level slider; regrouping without re-comparing.", "source": "original" },
+    { "name": "Time gap", "description": "Optional limit in seconds between capture times for two photos to count as a series. Off = any time apart. On by default for screenshots, so that different screenshots are not grouped.", "priority": "P0", "reason": "A review reports iPhone screenshots marked for deletion without exact match and a maximum time gap.", "source": "reviews" },
+    { "name": "Groups and comparison", "description": "Results as a list of groups with thumbnails, size, dimensions and date under each photo. A group opens face to face: two large photos side by side, synchronised zoom, arrows to walk the group, one click or one key to mark or unmark.", "priority": "P0", "reason": "Listing: three review modes, with zoom in two of them.", "source": "original" },
+    { "name": "Auto Mark with visible rules", "description": "In every group the app proposes what to remove, by an ordered list of rules the user can reorder and switch off: keep the highest resolution, the largest file, RAW over JPEG, the oldest, the name without '(1)' or 'copia', the favourite or edited one in Photos, the sharpest (Sharpness and BestShot from Sbu Clean). The rules sit beside the results, and changing them re-marks at once without a new scan. Preset 'Tieni gli originali'.", "priority": "P0", "reason": "Listing: Auto Mark with reorderable rules. Review: rules buried in Preferences, every change needed a rescan, the wrong copy was kept.", "source": "original + reviews" },
+    { "name": "Lock a photo", "description": "A locked photo is never marked, by Auto Mark or by hand.", "priority": "P0", "reason": "Listing: lock photos.", "source": "original" },
+    { "name": "Quick Look and Finder", "description": "Space opens Quick Look on the selected photo; a context menu shows it in the Finder or in Photos.", "priority": "P0", "reason": "Listing: Quick Look preview.", "source": "original" },
+    { "name": "Review and remove", "description": "A last screen lists everything marked with the total size. 'Sposta nel Cestino' moves folder files to the Trash; Photos items are deleted through PhotoKit, which shows the system dialog and keeps them 30 days in Recently Deleted. Nothing is erased for good by the app. One group must always keep at least one photo: the app refuses to mark the last one.", "priority": "P0", "reason": "Listing: review before deleting, nothing permanently erased.", "source": "original" },
+    { "name": "Scan that uses the Mac", "description": "Descriptors computed in parallel on all performance cores, with progress (photos read, groups found), pause and cancel. Results appear while the scan runs.", "priority": "P0", "reason": "A review measured about 2% CPU during scans.", "source": "reviews" },
+    { "name": "Cache", "description": "Descriptors cached in Application Support by path, size and modification date, so a second scan of the same folder is fast. 'Svuota la cache' in Settings.", "priority": "P1", "reason": "Listing of earlier versions: caches make the next comparison faster.", "source": "original" },
+    { "name": "Side to side", "description": "Compare a group of sources against another: only pairs across the two sides are reported (a new import against the archive).", "priority": "P1", "reason": "Listing: side to side comparison of two groups of photos.", "source": "original" },
+    { "name": "Photo info", "description": "An inspector with EXIF data: dimensions, camera, lens, date, place coordinates as numbers (no reverse geocoding: that is network).", "priority": "P1", "reason": "Listing: view EXIF data.", "source": "original" },
+    { "name": "Exact duplicates of any file", "description": "The same hash comparison for every file type, not only images and videos.", "priority": "P1", "reason": "Four competitors in the charts are file duplicate finders (research/mac-top-paid-2026-11-24.md).", "source": "competitor" }
+  ],
+  "screens": [
+    { "name": "Finestra principale: Sorgenti (tool screen)", "purpose": "On paper with the grid. SbuScreenTitle 'Clean' with the cartiglio. One SbuFigure: the space you can free (marked size), full stop waiting before a scan and .set after a removal. Empty state: SbuEmpty '0', 'Trascina qui una cartella di foto.', button 'Aggiungi cartella'.", "elements": ["SbuFigure spazio liberabile", "source list in SbuListCard: name, path, photo count, remove", "'Aggiungi cartella', 'Aggiungi la libreria Foto'", "matching level slider, time gap", "button 'Cerca i doppioni'"] },
+    { "name": "Ricerca in corso", "purpose": "Same window, progress in place of the button.", "elements": ["photos read / total", "groups found so far", "'Pausa', 'Annulla'"] },
+    { "name": "Risultati", "purpose": "Management screen: groups, no grid under user photos.", "elements": ["sidebar or segmented filter: Identiche, Simili", "group rows with thumbnails; marked ones carry SbuRowMark and the word 'Da togliere'", "rules panel beside the list: ordered toggles, drag to reorder, preset menu", "matching level slider (regroups live)", "toolbar: 'Segna in automatico', 'Togli i segni', 'Rivedi'"] },
+    { "name": "Confronto (face to face)", "purpose": "Two large photos of one group.", "elements": ["two image panes with synchronised zoom and pan", "under each: file name, folder, dimensions, size, date, lock toggle", "keys: left and right walk the group, M marks, L locks, space Quick Look"] },
+    { "name": "Rivedi e togli", "purpose": "Everything marked before it goes.", "elements": ["list by source", "total size", "SbuButton destructive 'Sposta nel Cestino'", "sentence: 'I file vanno nel Cestino. Le foto della libreria restano 30 giorni in Eliminati di recente.'", "Closure 'Liberati.' once, then the figure shows the space freed"] },
+    { "name": "Impostazioni (finestra Settings di SwiftUI)", "purpose": "No shell on the Mac (ADR-0024).", "elements": ["default rules and preset", "formats to include", "cache size and 'Svuota la cache'", "promises, licences, link to sbu.dev in the browser"] }
+  ],
+  "flows": [
+    { "name": "First run", "steps": ["Empty window with one sentence and one button", "Drop a folder", "'Cerca i doppioni'", "No permission asked until Photos is added"] },
+    { "name": "Clean a folder", "steps": ["Add folder", "Scan", "Risultati with Auto Mark already applied", "Open a doubtful group face to face and change the mark", "Rivedi", "Sposta nel Cestino", "Closure, figure shows the space freed"] },
+    { "name": "Change a rule", "steps": ["In Risultati drag 'RAW prima di JPEG' to the top", "Marks change at once in every group", "No new scan"] },
+    { "name": "Photos library", "steps": ["'Aggiungi la libreria Foto'", "System permission", "Scan", "Remove: system dialog of Photos", "Sentence about Recently Deleted"] },
+    { "name": "Permission denied or folder gone", "steps": ["Photos denied: one sentence and a button that opens System Settings", "A source whose bookmark no longer resolves shows 'Non trovata' and can be removed or chosen again"] },
+    { "name": "Edge cases", "steps": ["A group never loses its last photo", "A file changed or deleted since the scan is skipped at removal and listed", "Volumes without a Trash: the app says it and does not delete", "Cancel during a scan keeps the groups already found"] }
+  ],
+  "data_model": {
+    "entities": [
+      { "name": "Source", "fields": [ { "name": "kind", "type": "folder | photosLibrary", "note": "" }, { "name": "bookmark", "type": "Data?", "note": "security-scoped, folders only" } ] },
+      { "name": "Item", "fields": [ { "name": "location", "type": "file URL | PHAsset local identifier", "note": "" }, { "name": "byteSize, pixelSize, captureDate, isRAW, isFavorite, isEdited", "type": "values", "note": "what the rules read" }, { "name": "isLocked", "type": "Bool", "note": "" } ] },
+      { "name": "Group", "fields": [ { "name": "kind", "type": "identical | similar", "note": "GroupKind exists in Sbu Clean" }, { "name": "items, marked", "type": "sets", "note": "marked is never the whole group" } ] },
+      { "name": "MarkRule", "fields": [ { "name": "id, isOn, order", "type": "values", "note": "pure, parameterised tests: every rule, every order, ties" } ] }
+    ],
+    "storage": "Sources, rules, locks and the matching level in a versioned JSON file in Application Support; the descriptor cache beside it. No SwiftData needed. Results live in memory for the session."
+  },
+  "monetization": {
+    "model": "Free, no IAP, no subscription, no ads, no account.",
+    "price": "0",
+    "paywalled_features": ["Original: the whole app, 14.99 USD", "Competitors: up to 27.99 USD"],
+    "notes": "One-time prices, not a weekly subscription: the story is the cluster of five paid apps on one need, not outrage at one price."
+  },
+  "pains": [
+    { "pain": "Auto Mark rules buried in Preferences, and each change needs a rescan", "evidence": "App Store AU listing, review of 06/09/2018", "mentions": 1, "answer": "Rules beside the results, re-mark without scanning" },
+    { "pain": "The wrong copy kept: a good photo marked over a damaged original, 'name (1)' kept over the original", "evidence": "same review", "mentions": 1, "answer": "Rule 'nome senza (1)' on by default, preset 'Tieni gli originali', face to face before removing" },
+    { "pain": "Different screenshots grouped as duplicates", "evidence": "same review", "mentions": 1, "answer": "Time gap on by default for screenshots" },
+    { "pain": "Scan slower than the Mac allows", "evidence": "same review, about 2% CPU", "mentions": 1, "answer": "Parallel descriptors on all performance cores" }
+  ],
+  "pains_note": "The review feed returns nothing for Mac apps (research/apps/klack.md): the pains come from the four reviews visible on the listing page on 23/12/2026. Read the maker's manual for the rest.",
+  "skipped": [
+    { "feature": "Lightroom Classic and Capture One catalogues", "reason": "Third-party catalogue formats; far beyond 12 days. Folders on disk are scanned like any other folder." },
+    { "feature": "AI Quality Score badge", "reason": "The sharpness and best-shot scoring of Sbu Clean covers the rule 'la più nitida' on the device; no score badge on every photo." },
+    { "feature": "XMP sidecars", "reason": "Not in v1; a sidecar next to a removed RAW is listed in the review screen as left behind." },
+    { "feature": "Permanent deletion", "reason": "Always the Trash or Recently Deleted." },
+    { "feature": "Reverse geocoding of the photo place", "reason": "Network." }
+  ],
+  "system_frameworks": ["SwiftUI on macOS 15", "Vision (VNGenerateImageFeaturePrintRequest)", "ImageIO and Core Image (decode, RAW, thumbnails)", "PhotoKit on macOS", "CryptoKit (SHA256)", "Quick Look (QLPreviewPanel)", "AppKit where SwiftUI has no API: NSOpenPanel, NSWorkspace, FileManager.trashItem"],
+  "dependencies": [],
+  "dependencies_note": "Apple frameworks and SbuKit only. The comparison engine is Apps/SbuClean/SbuClean/Similar and the pure parts of Clean/: compile them as shared sources from the Mac project (as Sbu Prompter does with Core) if they build on macOS without changes; if a file needs UIKit, copy the logic into the Mac app and list it in the report as a SbuKit candidate. Do not edit Apps/SbuClean.",
+  "review_risks": [
+    { "rule": "Distribution", "risk": "The app fits the sandbox (user-selected files, Photos library), so ADR-0024 allows the Mac App Store, where one review slot a week is shared with iPhone.", "mitigation": "Default: notarised .dmg from sbu.dev first, sandbox on, so the Store stays possible without code changes." },
+    { "rule": "4.3 and universal purchase", "risk": "As a Mac version of Sbu Clean it should share the bundle id and the App Store Connect record of the iPhone app (ADR-0024).", "mitigation": "Bundle id dev.sbu.clean from the start; the record and the submission are Matteo's steps." },
+    { "rule": "Data loss", "risk": "A duplicate finder that removes the wrong photo.", "mitigation": "Trash only, last-photo guard, review screen, tests on every rule and on removal of changed files." }
+  ],
+  "decisions_needed": [
+    { "question": "Name", "default": "Sbu Clean (the Mac version of the iPhone app), folder Apps/SbuCleanMac, bundle id dev.sbu.clean", "owner": "Matteo" },
+    { "question": "Distribution", "default": ".dmg first, Mac App Store later as universal purchase", "owner": "Matteo" },
+    { "question": "Scope of v1", "default": "Photos and videos; exact duplicates of any file as P1", "owner": "Matteo" },
+    { "question": "Accent", "default": "accent-clean, same app", "owner": "decided in spec, reversible" },
+    { "question": "Figure", "default": "Space you can free (marked size), then space freed", "owner": "decided in spec, reversible" }
+  ],
+  "estimate_days": "6-9",
+  "estimate_note": "Sources, bookmarks and scan pipeline 1.5; shared engine building on macOS, hashes, cache 1.5; results, rules and face to face 2; review and removal for files and Photos 1; settings, strings, accessibility, tests and testbook 1.5. P1 items add 2-3 days.",
+  "source": {
+    "collected": "2026-12-24",
+    "ticket": "da creare",
+    "tools": "Public pages read on 24/12/2026: App Store listings of 463362050 (AU, UK, US, DE pages). Tools/discover.py does not read Mac apps (research/apps/klack.md). Charts and competitor prices from research/mac-top-paid-2026-11-24.md, not re-read.",
+    "research": "research/mac-top-paid-2026-11-24.md, research/apps/clean.md"
+  },
+  "accent": { "token": "accent-clean", "note": "same app as on iPhone" }
+}

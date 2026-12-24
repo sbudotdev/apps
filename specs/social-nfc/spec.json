@@ -1,0 +1,414 @@
+{
+  "name": "Sbu Social: Chiave (an NFC tag that locks the Shield)",
+  "slug": "social-nfc",
+  "in_repo": "Apps/SbuSocial",
+  "kind": "Feature of an existing Sbu app, not a new app. A second app blocker would be a second app in Sbu Social's niche (ADR-0004).",
+  "replaces": [
+    {
+      "name": "Brick - Ditch Distractions",
+      "app_store_id": "6448794069",
+      "role": "riferimento della funzione",
+      "price_model": "free app that only works with the Brick device: 59 USD one-time; Brick Night 129 USD (getbrick.com, read 24/12/2026)",
+      "version": "2026.1220.0",
+      "rating": 4.9,
+      "rating_count": 64000,
+      "note": "iOS 18+. Listing features: block apps (not Phone) and chosen Safari sites, custom modes, schedules, focus timer, 5 emergency unbricks, usage history."
+    },
+    {
+      "name": "Foqos",
+      "app_store_id": "6736793117",
+      "role": "alternativa gratis pulita già esistente",
+      "price_model": "free, open source (MIT), optional tips 1.99-9.99 USD, Data Not Collected",
+      "version": "2.5.2",
+      "rating": 4.9,
+      "rating_count": 6400,
+      "note": "Why this is not a standalone Sbu app: rule 4 of the filter fails even with a 500-rating threshold."
+    }
+  ],
+  "one_thing": "Unchanged: Sbu Social lets you use Instagram, TikTok and YouTube without short videos. The Chiave makes its Shield hold: once you lock it with a physical NFC tag, only that tag lifts it.",
+  "features": [
+    {
+      "name": "Pair a key",
+      "description": "Any NFC tag becomes the key: a sticker, a card, a key fob. The user scans it twice in a row; the two identifiers must match, otherwise the tag is refused (payment cards and phones answer with a random identifier each time). Only a salted SHA-256 of the identifier is stored, in the app group. One key at a time in v1; pairing a new one replaces the old one and is possible only while unlocked.",
+      "priority": "P0",
+      "reason": "Brick pairs phone and device once; using any tag removes the 59 USD device.",
+      "source": "getbrick.com setup; Foqos listing"
+    },
+    {
+      "name": "Lock with the key",
+      "description": "Button 'Chiudi a chiave' in Blocco. It opens the system NFC sheet; the paired tag turns the Shield on and marks it key-locked. A second way without the tag at hand: 'Chiudi senza chiave', after a confirmation that says the tag will be needed to open.",
+      "priority": "P0",
+      "reason": "Brick: tap to brick, or hold the Brick button 5 seconds to brick from anywhere (getbrick.app FAQ).",
+      "source": "original"
+    },
+    {
+      "name": "Unlock only with the key",
+      "description": "While key-locked the 'Schermo attivo' toggle, 'Cambia le app', Modalità post and the Focus card are replaced by one status row, 'Chiuso a chiave', and one button, 'Apri con la chiave'. Only a scan of the paired tag lifts the Shield. No disabled controls on screen: what cannot be used is not shown.",
+      "priority": "P0",
+      "reason": "Brick: no overrides, settings cannot be changed during a session, only the time is visible (Tom's Guide review).",
+      "source": "original"
+    },
+    {
+      "name": "Wrong tag",
+      "description": "A tag that is not the key ends the NFC session with 'Non è la tua chiave.' and the Shield stays locked. Nothing is counted or penalised.",
+      "priority": "P0",
+      "reason": "Edge case of the unlock flow.",
+      "source": "spec"
+    },
+    {
+      "name": "Emergency unlocks",
+      "description": "Five emergency unlocks per paired key. 'Sblocco di emergenza' sits in the Chiave screen, asks for a destructive confirmation, lifts the Shield and shows how many are left. They return to five only when a new key is paired. With zero left and the tag lost, the screen says plainly that deleting the app lifts the Shield.",
+      "priority": "P0",
+      "reason": "Brick gives five emergency unbricks; when they are gone, deleting the app unbricks unless Strict Mode is on (getbrick.app FAQ).",
+      "source": "original"
+    },
+    {
+      "name": "Always a way out",
+      "description": "The feature never uses denyAppRemoval or any setting that stops the user from deleting Sbu Social. Deleting the app removes its ManagedSettings shields.",
+      "priority": "P0",
+      "reason": "Safety: a lost tag must never leave a phone locked. This is why Brick's Strict Mode is skipped.",
+      "source": "spec"
+    },
+    {
+      "name": "Screen Time permission revoked while locked",
+      "description": "If the user turns off Screen Time access in Settings, the shields are gone anyway. On the next refresh the app clears the key lock and uses one emergency unlock, without a dialog.",
+      "priority": "P1",
+      "reason": "Brick detects this and counts it as an emergency unbrick (getbrick.app FAQ).",
+      "source": "original"
+    },
+    {
+      "name": "Locked since",
+      "description": "Under the figure of Blocco, the context line reads 'chiuso a chiave da 2 h 14 min' while locked. It is context text, not a second figure.",
+      "priority": "P1",
+      "reason": "Brick starts a focus timer for each session.",
+      "source": "original"
+    },
+    {
+      "name": "Lock from Shortcuts",
+      "description": "An App Intent 'Chiudi a chiave' that only locks. With the system NFC automation in Shortcuts the user can lock by touching a tag without opening the app. There is never an intent that unlocks.",
+      "priority": "P1",
+      "reason": "Foqos documents the same pattern; unlock stays physical.",
+      "source": "competitor"
+    },
+    {
+      "name": "No NFC on this device or permission missing",
+      "description": "When NFCReaderSession.readingAvailable is false the Chiave row is not shown. The purpose string is asked by the system on the first scan, never earlier.",
+      "priority": "P0",
+      "reason": "CLAUDE.md: no early permission prompts, no dead controls.",
+      "source": "spec"
+    }
+  ],
+  "screens": [
+    {
+      "name": "Blocco (existing tool screen)",
+      "purpose": "Unchanged figure: number of shielded apps, full stop .set while the Shield is up. The card under it changes with the state.",
+      "elements": [
+        "No key paired: existing card, plus a row 'Chiave' with the word 'Nessuna' that opens the Chiave screen",
+        "Key paired, unlocked: existing card, plus button 'Chiudi a chiave'",
+        "Key-locked: SbuRowMark filled + 'Chiuso a chiave', context 'da <durata>', one button 'Apri con la chiave', and the row 'Chiave' to reach the emergency unlock; toggle, Modalità post, Cambia le app and FocusCard not shown",
+        "Closure 'Chiuso.' once when a lock succeeds; no Closure on unlock"
+      ]
+    },
+    {
+      "name": "Chiave (management screen, native List on paper, no grid)",
+      "purpose": "Pair, replace or remove the key; emergency unlocks; the plain explanation.",
+      "elements": [
+        "Row 'Abbina una chiave' or 'Cambia chiave' (only while unlocked)",
+        "Row 'Togli la chiave' (danger, confirm; only while unlocked)",
+        "Row 'Chiudi senza chiave' (only while unlocked, with a key paired)",
+        "Row 'Sblocchi di emergenza' with the number left; button 'Usa uno sblocco di emergenza' only while locked and with at least one left",
+        "Footer text: 'Va bene qualsiasi tag NFC, anche un adesivo. Lascialo dove non arrivi dal divano.'",
+        "Footer text when zero left: 'Senza chiave e senza sblocchi, elimina Sbu Social: lo Schermo si toglie.'"
+      ]
+    },
+    {
+      "name": "System NFC sheet (CoreNFC)",
+      "purpose": "The only scanning UI; the app sets the alert message.",
+      "elements": [
+        "Pair, first scan: 'Avvicina il tag che vuoi usare come chiave.'",
+        "Pair, second scan: 'Avvicinalo ancora, per conferma.'",
+        "Lock or unlock: 'Avvicina la tua chiave.'",
+        "Errors: 'Non è la tua chiave.' / 'Questo tag cambia a ogni lettura: usane un altro.'"
+      ]
+    },
+    {
+      "name": "Confirmations",
+      "purpose": "Native confirmationDialog.",
+      "elements": [
+        "Chiudi senza chiave: 'Per aprire servirà la chiave.' + 'Chiudi' / 'Annulla'",
+        "Sblocco di emergenza: 'Te ne restano <n>.' + destructive 'Sblocca' / 'Annulla'"
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "name": "Pair",
+      "steps": [
+        "Blocco > Chiave > Abbina una chiave",
+        "Scan the tag",
+        "Scan it again",
+        "Identifiers match: key saved, emergency unlocks set to 5",
+        "They differ: refused with the random-tag sentence, nothing saved"
+      ]
+    },
+    {
+      "name": "Lock with the tag",
+      "steps": [
+        "Blocco > Chiudi a chiave",
+        "Scan the paired tag",
+        "Shield on, key-locked, Closure 'Chiuso.'",
+        "Leave the tag somewhere else"
+      ]
+    },
+    {
+      "name": "Lock without the tag",
+      "steps": [
+        "Blocco > Chiave > Chiudi senza chiave",
+        "Confirm",
+        "Shield on, key-locked"
+      ]
+    },
+    {
+      "name": "Unlock",
+      "steps": [
+        "Blocco > Apri con la chiave",
+        "Scan the paired tag",
+        "Shield off, key lock cleared, the existing card is back"
+      ]
+    },
+    {
+      "name": "Wrong tag",
+      "steps": [
+        "Apri con la chiave",
+        "Scan another tag",
+        "'Non è la tua chiave.', still locked"
+      ]
+    },
+    {
+      "name": "Emergency",
+      "steps": [
+        "Blocco > Chiave > Usa uno sblocco di emergenza",
+        "Confirm",
+        "Shield off, counter minus one"
+      ]
+    },
+    {
+      "name": "Tag lost, no emergency left",
+      "steps": [
+        "Chiave shows the delete-the-app sentence",
+        "User deletes Sbu Social",
+        "iOS removes the shields"
+      ]
+    },
+    {
+      "name": "Focus or Limite while key-locked",
+      "steps": [
+        "A focus session or the Limite di tempo may end",
+        "The Shield stays up because the key lock holds it",
+        "After unlock the usual rules of ShieldSettings.isShielding apply"
+      ]
+    }
+  ],
+  "data_model": {
+    "entities": [
+      {
+        "name": "ShieldSettings (existing, Shared/ShieldSettings.swift)",
+        "fields": [
+          {
+            "name": "keyHash",
+            "type": "Data?",
+            "note": "SHA-256 of salt + tag identifier; nil = no key"
+          },
+          {
+            "name": "keySalt",
+            "type": "Data?",
+            "note": "16 random bytes made at pairing"
+          },
+          {
+            "name": "keyLockedSince",
+            "type": "Date?",
+            "note": "non-nil = key-locked. isShielding returns true while it is set, and Modalità post cannot start while it is set"
+          },
+          {
+            "name": "emergencyLeft",
+            "type": "Int?",
+            "note": "nil reads as 5; optional so that a 1.0 store without the key still decodes"
+          }
+        ]
+      },
+      {
+        "name": "KeyLock (new pure type, nonisolated)",
+        "fields": [
+          {
+            "name": "pair(first:second:salt:)",
+            "type": "func",
+            "note": "returns the hash or .unstableTag"
+          },
+          {
+            "name": "matches(identifier:)",
+            "type": "func",
+            "note": "constant-time compare of hashes"
+          },
+          {
+            "name": "lock / unlock / useEmergency",
+            "type": "func",
+            "note": "state transitions on ShieldSettings, all tested"
+          }
+        ]
+      },
+      {
+        "name": "KeyReading (protocol) + NFCKeyReader + FakeKeyReader",
+        "fields": [
+          {
+            "name": "read(message:)",
+            "type": "async throws -> Data",
+            "note": "CoreNFC behind a protocol; the fake is used by unit tests and, with a launch argument, by UI tests and the simulator"
+          }
+        ]
+      }
+    ],
+    "storage": "The existing JSON of ShieldSettings in the app group UserDefaults. New fields are optional: a test decodes a store written by the current build. The tag identifier itself is never stored or logged."
+  },
+  "monetization": {
+    "model": "Free, no IAP, no subscription, no ads, no account. Sbu sells no tags and links to no shop.",
+    "price": "0",
+    "paywalled_features": [
+      "Reference: the Brick app does nothing without the 59 USD device"
+    ],
+    "notes": "The video number is 59 USD against a tag that costs well under one euro."
+  },
+  "pains": [
+    {
+      "pain": "The price of the device for an app blocker",
+      "evidence": "Reviews of the device call it 'over $50' and a hard sell with shipping (aol.com, whistleout.com.au, 2026)",
+      "mentions": 2,
+      "answer": "Any NFC tag works"
+    },
+    {
+      "pain": "Other blockers can be turned off in the app",
+      "evidence": "Tom's Guide review of Brick",
+      "mentions": 1,
+      "answer": "While key-locked there is no off control on screen"
+    },
+    {
+      "pain": "Fear of being locked out when the device is lost",
+      "evidence": "getbrick.app FAQ on lost Bricks and emergency unbricks",
+      "mentions": 1,
+      "answer": "Five emergency unlocks and deleting the app always works"
+    }
+  ],
+  "pains_note": "Low-star reviews of Brick were not downloaded: the session that wrote this spec had no network from the Mac. Run Tools/spec.py's low_star_reviews for 6448794069 before coding and add what is missing.",
+  "skipped": [
+    {
+      "feature": "Up to 10 custom modes",
+      "reason": "Sbu Social has one selection of apps. Modes would turn it into a general app blocker, outside its one thing."
+    },
+    {
+      "feature": "Schedules",
+      "reason": "Routine and Sonno are out of Sbu Social 1.0 (ADR-0017, update of 3/12)."
+    },
+    {
+      "feature": "Strict Mode (no app deletion)",
+      "reason": "Safety: the user must always be able to delete the app. See 'Always a way out'."
+    },
+    {
+      "feature": "Website blocking, block app installs, in-app purchases and mature content",
+      "reason": "Parental-control features, outside the one thing."
+    },
+    {
+      "feature": "Brick Night (Bluetooth, automatic by room)",
+      "reason": "Hardware product."
+    },
+    {
+      "feature": "Account, email, usage history on a server",
+      "reason": "Promises: no account, data only on the device."
+    },
+    {
+      "feature": "Unlocking by tapping the tag with the app closed (background tag reading)",
+      "reason": "Needs an NDEF URL on the tag and an associated domain, that is network; and an unlock without opening the app is easier to defeat."
+    },
+    {
+      "feature": "QR code as key",
+      "reason": "A photo of the code defeats it. Foqos offers it; not in v1."
+    }
+  ],
+  "system_frameworks": [
+    "CoreNFC: NFCTagReaderSession, polling ISO 14443 (verify on Apple's documentation which tag types expose a stable identifier)",
+    "CryptoKit: SHA256",
+    "FamilyControls, ManagedSettings, DeviceActivity (already in the app)",
+    "AppIntents (P1, skill app-intents)"
+  ],
+  "dependencies": [],
+  "dependencies_note": "Apple frameworks and SbuKit only. project.yml: entitlement com.apple.developer.nfc.readersession.formats [TAG] on the app target only, and NFCReaderUsageDescription in Italian with English in InfoPlist.xcstrings: 'Sbu Social legge il tag NFC che hai scelto come chiave dello Schermo. Del tag resta solo un'impronta, sul telefono.'",
+  "review_risks": [
+    {
+      "rule": "Family Controls distribution entitlement",
+      "risk": "Requested on 3/12/2026 (Request ID 4JQ9G88FPQ), no answer recorded in the repo. Without it no TestFlight build of Sbu Social exists, with or without this feature.",
+      "mitigation": "Build and test in Debug on Matteo's iPhone; fastlane beta only when docs/social-family-controls-entitlement.md says the capability is active."
+    },
+    {
+      "rule": "NFC Tag Reading capability",
+      "risk": "The App ID needs the capability and the profiles must be regenerated.",
+      "mitigation": "Automatic signing; the entitlement is in project.yml; no request to Apple is needed for it."
+    },
+    {
+      "rule": "5.2 and 2.3.7",
+      "risk": "Naming the reference product.",
+      "mitigation": "No third-party product name in strings, metadata, screenshots or review notes. The comparison lives only on the site, in alternatives/."
+    },
+    {
+      "rule": "5.1.1",
+      "risk": "Purpose of the NFC read.",
+      "mitigation": "Purpose string above; only a salted hash is stored; label stays Data Not Collected."
+    },
+    {
+      "rule": "4.3",
+      "risk": "None added: this is a feature of an existing app.",
+      "mitigation": "Review notes: one line on the Chiave."
+    }
+  ],
+  "decisions_needed": [
+    {
+      "question": "Name of the feature",
+      "default": "Chiave / Key",
+      "owner": "Matteo"
+    },
+    {
+      "question": "Emergency unlocks",
+      "default": "5 per paired key, back to 5 only when a new key is paired",
+      "owner": "Matteo"
+    },
+    {
+      "question": "Lock without the tag at hand",
+      "default": "Allowed, with a confirmation",
+      "owner": "decided in spec, reversible"
+    },
+    {
+      "question": "Strict Mode",
+      "default": "No",
+      "owner": "decided in spec; changing it needs Matteo"
+    },
+    {
+      "question": "Modalità post while key-locked",
+      "default": "Not available",
+      "owner": "decided in spec, reversible"
+    },
+    {
+      "question": "More than one key",
+      "default": "One in v1",
+      "owner": "decided in spec, reversible"
+    }
+  ],
+  "estimate_days": "2-3",
+  "estimate_note": "KeyLock and ShieldSettings with tests 0.5, CoreNFC reader behind the protocol 0.5, Blocco and Chiave screens with strings and accessibility 1, testbook and a pass on a real iPhone with two different tags 0.5. P1 items add about one day.",
+  "source": {
+    "collected": "2026-12-24",
+    "ticket": "da creare",
+    "tools": "Public pages read on 24/12/2026: App Store listing 6448794069, getbrick.com and its FAQ, support.getbrick.com, Tom's Guide review, App Store listing 6736793117. Tools/discover.py and Tools/spec.py were not run (no network in the session that wrote this). Code read: Apps/SbuSocial/Shared/ShieldSettings.swift, Block/ShieldModel.swift, Block/BlockView.swift, Block/ShieldControls.swift, project.yml.",
+    "research": "docs/social-family-controls-entitlement.md; ADR-0004, ADR-0017"
+  },
+  "accent": {
+    "token": "accent-social",
+    "note": "unchanged"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Sbu Snap (provisional)",
+  "slug": "snap",
+  "in_repo": null,
+  "platform": "macOS 15, SbuKit (ADR-0024), menu bar app",
+  "replaces": [
+    {
+      "name": "Magnet",
+      "app_store_id": "441258766",
+      "role": "originale",
+      "price_model": "paid once: 4.99 USD (US), 4.99 GBP (UK); no subscription, no in-app purchases",
+      "version": "3.0.7 (12/04/2025)",
+      "rating": null,
+      "rating_count": null,
+      "note": "Productivity 2 in the US and IT Mac top-paid charts of 24/11/2026. macOS 13+. The Mac lookup API does not return rating counts."
+    },
+    { "name": "BetterSnapTool", "app_store_id": null, "role": "concorrente", "price_model": "1.99 USD", "note": "US Productivity 10" },
+    { "name": "Moom Classic", "app_store_id": null, "role": "concorrente", "price_model": "6.99 USD", "note": "US Utilities 25" }
+  ],
+  "reference_outside_app_store": "Rectangle is free and open source outside the Store; macOS 15 tiles halves and quarters by itself. Both were known when the niche was approved on 24/11 (research/mac-top-paid-2026-11-24.md). Do not read Rectangle's source: clean room, as for Sbu Bar (ADR-0025).",
+  "one_thing": "Put a window on a half, a third or a quarter of the screen with one key, or by dragging it to the edge.",
+  "features": [
+    { "name": "Commands", "description": "Left, right, top and bottom half; the four quarters; left, centre and right third; left and right two thirds; the six sixths (three columns by two rows); maximise; centre; restore the frame the window had before the first command; next and previous display. Frames are computed on the display's visible area, so the Dock and the menu bar are never covered.", "priority": "P0", "reason": "Listing and press: halves, quarters, thirds, two thirds, sixths on ultra-wide displays, maximise, centre, restore, next and previous display.", "source": "original" },
+    { "name": "Keyboard shortcuts", "description": "A default for every command, on the original's layout so that who arrives finds them: Control-Option with the arrows for the halves; U I J K for the quarters; D F G for the thirds; E T for the two thirds; 1 to 6 for the sixths; Control-Option-Command with left and right for the displays. Maximise, centre and restore get a default too. Each shortcut can be changed, cleared or switched off; a clash with another command is refused with a sentence.", "priority": "P0", "reason": "Listing: activated by keyboard shortcuts, customisable. A review asks to switch off single sizes.", "source": "original + reviews" },
+    { "name": "Drag to the edge", "description": "Dragging a window by its title bar to the left or right edge proposes that half; to a corner, the quarter; to the top edge, maximise; to the bottom edge, a third, and sliding along the bottom edge two thirds. A preview rectangle shows the frame before the drop; dropping outside cancels. On ultra-wide displays the bottom edge proposes sixths. The whole behaviour can be switched off.", "priority": "P0", "reason": "Listing: one drag to the edge for halves, corners for quarters, bottom edge for thirds, sliding for two thirds, sixths on ultra-wide.", "source": "original" },
+    { "name": "Menu bar panel", "description": "The app lives in the menu bar. The panel lists the commands with their shortcuts, each one a button that acts on the window in front, plus the switch 'Trascina ai bordi' and Settings. The icon can be hidden; the app then answers only to shortcuts and reopens its panel when launched again.", "priority": "P0", "reason": "Listing: operated via menu bar icon, optional and hidable.", "source": "original" },
+    { "name": "Displays", "description": "Any number of displays, vertical ones included. Next and previous display keep the same position (a left half stays a left half) and fit the new visible area. A drag onto an edge shared by two displays snaps only after a short pause on the edge, so the window can still cross.", "priority": "P0", "reason": "Listing: external and vertical displays. A review calls the shared edge between two displays finicky.", "source": "original + reviews" },
+    { "name": "Open at login", "description": "On by choice in the first-run window and in Settings, with SMAppService. A test checks the setting survives a relaunch.", "priority": "P0", "reason": "Two reviews: the app does not start again after a restart even with the option on.", "source": "reviews" },
+    { "name": "Windows that do not obey", "description": "A window with a minimum size larger than the frame is placed at the frame's origin and keeps its own size. Full-screen windows, sheets and windows without a title bar are ignored. With no window in front, the command does nothing and the panel says 'Nessuna finestra davanti'.", "priority": "P0", "reason": "Review: some apps have limited window scaling.", "source": "reviews" },
+    { "name": "Gap between windows", "description": "A setting from none to a few points, applied between windows and at the screen edges.", "priority": "P1", "reason": "Review of 2017: a configurable gap, because windows touch.", "source": "reviews" },
+    { "name": "Ignored apps", "description": "A list of apps where shortcuts and dragging do nothing; 'Ignora questa app' in the panel adds the app in front.", "priority": "P1", "reason": "Changelog of the original: a user-defined Ignore command.", "source": "original" },
+    { "name": "Custom commands", "description": "The user defines a frame as fractions of the screen and gives it a shortcut.", "priority": "P1", "reason": "Listing of version 3: unlimited custom commands. Review: a window slightly larger than a quarter.", "source": "original + reviews" }
+  ],
+  "screens": [
+    { "name": "Pannello della barra dei menu (tool screen)", "purpose": "On paper with the grid in the figure zone. One SbuFigure: windows placed today, full stop waiting at zero and .set after the first one of the day. Below, the commands.", "elements": ["SbuFigure 'finestre sistemate oggi'", "commands in groups (Metà, Quarti, Terzi, Sesti, Schermo) with their shortcut in Plex Mono", "Toggle 'Trascina ai bordi'", "'Impostazioni', 'Esci'"] },
+    { "name": "Primo avvio", "purpose": "A window alla SbuEmpty: what the app does in one sentence and the one permission.", "elements": ["'Per spostare le finestre delle altre app serve Accessibilità.'", "button 'Consenti' that opens System Settings at the right pane", "the app checks every second and closes the window when the permission arrives", "Toggle 'Apri al login'"] },
+    { "name": "Anteprima del trascinamento", "purpose": "A borderless overlay window on the target display.", "elements": ["rectangle in ink at a token opacity with radiusCard, no colour", "appears after the pointer rests on the edge zone, disappears when it leaves", "Reduce Motion: opacity only"] },
+    { "name": "Impostazioni (finestra Settings di SwiftUI)", "purpose": "Management screen.", "elements": ["Scorciatoie: one recorder per command, 'Ripristina i predefiniti'", "Bordi: drag on or off, which edges, pause on shared edges", "Generale: open at login, show the menu bar icon, gap (P1), ignored apps (P1)", "promises, licences, link to sbu.dev in the browser"] }
+  ],
+  "flows": [
+    { "name": "First run", "steps": ["Window with the sentence and 'Consenti'", "System Settings > Privacy and Security > Accessibility", "Permission granted: the window closes, the icon is in the menu bar", "No other permission is asked"] },
+    { "name": "Shortcut", "steps": ["A window is in front", "Control-Option-Left", "The window takes the left half of its display", "Control-Option-Left again on the same window: nothing changes", "Restore brings back the frame it had before"] },
+    { "name": "Drag", "steps": ["Drag a window by the title bar to the right edge", "The preview shows the right half", "Drop: the window takes it", "Move away before dropping: the preview goes, the window stays where it is dropped"] },
+    { "name": "Two displays", "steps": ["Window on the left half of display 1", "Next display", "Window on the left half of display 2, sized for its visible area"] },
+    { "name": "Permission removed", "steps": ["The user removes Accessibility in System Settings", "Commands do nothing; the panel shows the sentence and 'Consenti' again", "Nothing crashes, shortcuts stay registered"] },
+    { "name": "Quit", "steps": ["'Esci' leaves every window where it is", "No window is moved back"] }
+  ],
+  "data_model": {
+    "entities": [
+      { "name": "SnapCommand", "fields": [ { "name": "kind", "type": "enum", "note": "pure: frame(in visibleFrame:, gap:) -> CGRect, parameterised tests on landscape, portrait and ultra-wide sizes and on rounding to whole points" } ] },
+      { "name": "Shortcut", "fields": [ { "name": "keyCode, modifiers, isOn", "type": "values", "note": "clash detection tested" } ] },
+      { "name": "EdgeZone", "fields": [ { "name": "zone(for point:, in displays:)", "type": "func", "note": "pure: which command a pointer position proposes, shared edges included" } ] },
+      { "name": "PlacedTally", "fields": [ { "name": "count, day", "type": "values", "note": "restarts at midnight, as KeystrokeTally in Sbu Keys" } ] },
+      { "name": "WindowMoving (protocol)", "fields": [ { "name": "frontWindow(), frame, setFrame", "type": "funcs", "note": "Accessibility API behind a protocol, with a fake in tests" } ] }
+    ],
+    "storage": "UserDefaults for shortcuts, edges, gap and the tally; a JSON file in Application Support only if custom commands (P1) are built. The previous frame for Restore lives in memory, per window, for the session."
+  },
+  "monetization": {
+    "model": "Free, no IAP, no subscription, no ads, no account.",
+    "price": "0",
+    "paywalled_features": ["Original: the whole app, 4.99 USD"],
+    "notes": "A fair one-time price: no outrage number. The story is three paid apps on one need and Magnet second in Productivity in both countries."
+  },
+  "pains": [
+    { "pain": "Does not start again after a restart", "evidence": "App Store listings MY and CZ, reviews", "mentions": 2, "answer": "SMAppService with a test" },
+    { "pain": "Windows touch; no gap", "evidence": "App Store UK listing, review of 2017", "mentions": 1, "answer": "Gap setting (P1)" },
+    { "pain": "Cannot switch off single sizes or shortcuts", "evidence": "App Store HU listing, review", "mentions": 1, "answer": "Every shortcut can be switched off" },
+    { "pain": "Shared edge between two displays is finicky", "evidence": "App Store ZA listing, review", "mentions": 1, "answer": "Pause on shared edges, adjustable" },
+    { "pain": "Snap without animation, and a wish to save a window layout", "evidence": "App Store MY and SG listings, reviews", "mentions": 2, "answer": "Not in v1: the first is the system's behaviour through Accessibility, the second is another app" }
+  ],
+  "pains_note": "The review feed returns nothing for Mac apps; the pains come from reviews visible on the listing pages of several countries on 24/12/2026.",
+  "skipped": [
+    { "feature": "Menu on the green button", "reason": "macOS 15 shows its own tiling menu there; adding ours means drawing over other apps' windows." },
+    { "feature": "iCloud sync of settings", "reason": "Not in v1; ADR-0008 would allow it off by default." },
+    { "feature": "Saved window layouts", "reason": "A different app (a review asks for it)." },
+    { "feature": "Automatic update check", "reason": "Network; updates are downloaded by hand from sbu.dev, as for Sbu Bar." }
+  ],
+  "system_frameworks": ["SwiftUI MenuBarExtra and Settings", "ApplicationServices: AXUIElement to read and set the position and size of the front window, AXIsProcessTrustedWithOptions for the permission", "Carbon RegisterEventHotKey for global shortcuts (public, no permission)", "AppKit: NSEvent global monitor for mouse drag and mouse up, NSScreen visibleFrame, NSPanel for the preview", "ServiceManagement: SMAppService.mainApp"],
+  "dependencies": [],
+  "dependencies_note": "Apple frameworks and SbuKit only. Only documented API: if a behaviour would need an undocumented one, leave it out and list it in the report.",
+  "review_risks": [
+    { "rule": "Sandbox", "risk": "ADR-0022 says an app that uses Accessibility on other apps cannot stay in the sandbox; yet the three paid originals are sold on the Mac App Store.", "mitigation": "Day-one spike, as Apps/SbuBar/Spike: can a sandboxed build with the Accessibility permission move another app's window on macOS 15? Yes: keep the sandbox and both ways stay open (ADR-0024). No: sandbox off, hardened runtime, Developer ID .dmg (ADR-0022). Write the answer in the app's README." },
+    { "rule": "The system does it", "risk": "macOS 15 tiles halves and quarters by drag and from the green button.", "mitigation": "The page on the site says what is added: thirds, two thirds, sixths, one key per position, next display, restore." },
+    { "rule": "Name", "risk": "'Snap' is also the name of the same function on Windows.", "mitigation": "Decision for Matteo; alternative names in decisions_needed." }
+  ],
+  "decisions_needed": [
+    { "question": "Name", "default": "Sbu Snap, folder Apps/SbuSnap, bundle id dev.sbu.snap. Alternatives: Sbu Halves, Sbu Panes. Not Tiles: it is the name of a planned game.", "owner": "Matteo" },
+    { "question": "Accent", "default": "Until a token accent-snap exists, SbuAccent.authenticator (#5a6986 / #a1b1d2): Sbu Auth is archived, as Padel took the accent of Steps. The agent does not edit Design/tokens.json.", "owner": "Matteo" },
+    { "question": "Distribution", "default": "Notarised .dmg from sbu.dev; the Mac App Store only if the spike says the sandbox works", "owner": "Matteo" },
+    { "question": "Default shortcuts for maximise, centre and restore", "default": "Control-Option-Return, Control-Option-C, Control-Option-Delete; check them against the screenshots of the listing before fixing them", "owner": "decided in spec, reversible" },
+    { "question": "Figure", "default": "Windows placed today", "owner": "decided in spec, reversible" },
+    { "question": "Engraving for the icon", "default": "a brass horseshoe magnet is the original's own mark: avoid it. Proposal: 'a wooden four-pane window frame, seen from the front'", "owner": "Matteo" }
+  ],
+  "estimate_days": "4-6",
+  "estimate_note": "Spike on the sandbox 0.5; commands and frames with tests 1; Accessibility mover, shortcuts and tally 1; drag detection and preview 1.5; first run, settings, strings, accessibility and testbook 1. P1 items add 1.5-2 days.",
+  "source": {
+    "collected": "2026-12-24",
+    "ticket": "da creare",
+    "tools": "Public pages read on 24/12/2026: App Store listing 441258766 (UK page in full; review excerpts from other countries' pages), The Sweet Setup's articles on the app for the command list and default shortcuts, the public changelog for thirds, sixths and the Ignore command. Tools/discover.py does not read Mac apps. Charts and competitor prices from research/mac-top-paid-2026-11-24.md, not re-read.",
+    "research": "research/mac-top-paid-2026-11-24.md; ADR-0022, ADR-0024, ADR-0025"
+  },
+  "accent": { "token": "accent-snap (to add)", "note": "see decisions_needed" }
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Sbu Disk (provisional)",
+  "slug": "disk",
+  "in_repo": null,
+  "platform": "macOS 15, SbuKit (ADR-0024), window app",
+  "replaces": [
+    {
+      "name": "DaisyDisk",
+      "app_store_id": "411643860",
+      "role": "originale",
+      "price_model": "paid once: 9.99 USD (US), 9,99 EUR; no subscription",
+      "version": null,
+      "rating": null,
+      "rating_count": null,
+      "note": "US Utilities 4, IT Utilities 14 in the Mac top-paid charts of 24/11/2026. macOS 10.13+. The listing page shows no version; the Mac lookup API returns no rating count."
+    },
+    { "name": "GrandPerspective", "app_store_id": null, "role": "concorrente", "price_model": "2.99 USD on the Store, free from SourceForge", "note": "US Utilities 7, IT Utilities 18" }
+  ],
+  "reference_outside_app_store": "The maker also sells a stand-alone version with an administrator scan; the Store version cannot show hidden space (review on the AU listing). Read the maker's guide before coding for navigation details.",
+  "one_thing": "Show what fills your disk and let you free space starting from the biggest things.",
+  "features": [
+    { "name": "Disks", "description": "The opening screen lists every mounted volume with name, capacity and free space, updated live when a volume is mounted, ejected or changes. Each has 'Analizza'. 'Analizza una cartella' and dropping a folder on the window scan just that folder.", "priority": "P0", "reason": "Listing: real-time information about mounted disks; built-in and external drives, memory cards.", "source": "original" },
+    { "name": "Scan", "description": "Reads allocated sizes for the whole tree, in the background, with progress (items read, size so far) and 'Annulla'. More than one volume can be scanned at the same time. Hard links are counted once; packages (apps, photo libraries) are one item that can be opened; symbolic links are not followed; other volumes mounted inside the tree are not entered.", "priority": "P0", "reason": "Listing: fast scanning, typically a few seconds for a startup disk; parallel scanning of multiple disks.", "source": "original" },
+    { "name": "Map", "description": "A sunburst: the centre is the current folder, each ring a level below, each segment as wide as its share of space. Items too small to draw are gathered in one segment 'elementi più piccoli'. Pointing at a segment shows its name and size and highlights it in the list; a click enters it; a click on the centre or Command-Up goes back; the path is shown above as a breadcrumb.", "priority": "P0", "reason": "Listing and Apple's editorial story: an interactive sunburst map, click to drill down; Command-Up to go back (listing review).", "source": "original" },
+    { "name": "List", "description": "Beside the map, the contents of the current folder sorted by size, largest first: name, size, share. Selection is shared with the map. Fully usable from the keyboard and with VoiceOver, where the map is one element that points to the list.", "priority": "P0", "reason": "Apple's editorial story: there is also a text-only list.", "source": "original" },
+    { "name": "Preview and Finder", "description": "Space opens Quick Look on the selected item; the context menu shows it in the Finder.", "priority": "P0", "reason": "Listing: integrated Quick Look previews.", "source": "original" },
+    { "name": "Collector", "description": "A strip at the bottom of the window. Dragging an item there, or Command-Delete, puts it aside and takes it out of the map; the strip shows how many items and their total size. The collector opens as a list where each item can be put back. Nothing is touched on disk until 'Sposta nel Cestino'.", "priority": "P0", "reason": "Apple's editorial story: drag clutter to the Collector or press Command-Delete; it tallies the space you will recover; nothing is erased until Delete.", "source": "original" },
+    { "name": "Remove", "description": "'Sposta nel Cestino' with a destructive confirmation moves the collected items to the Trash and then shows the space freed. An item that cannot be moved (in use, no permission, volume without a Trash) stays in the collector with the reason. The figure updates from the volume's real free space.", "priority": "P0", "reason": "Listing: in-app file deletion. Sbu choice: the Trash, never a direct delete.", "source": "original" },
+    { "name": "Hidden space", "description": "When the sizes read are less than the space the volume says is used, the difference is one segment and one row, 'Spazio che non posso leggere', with a sentence: folders without permission, local snapshots, other users. No administrator scan.", "priority": "P0", "reason": "Listing 'what's new': hidden space estimation. Reviews: the Store version could not say what the hidden space was.", "source": "original + reviews" },
+    { "name": "Folders that need permission", "description": "A folder the system refuses is shown as 'Non leggibile' with its size unknown. One sentence explains Full Disk Access and a button opens that pane of System Settings; after the permission, 'Analizza di nuovo'.", "priority": "P0", "reason": "CLAUDE.md test-together checklist: a denied permission is explained and never blocks the app.", "source": "spec" },
+    { "name": "Rescan one folder", "description": "After changes made outside the app, 'Aggiorna' on the current folder reads only that subtree.", "priority": "P1", "reason": "The original's map reflects only changes made inside the app (Wikipedia).", "source": "original" },
+    { "name": "Network volumes", "description": "A mounted network volume is scanned like a local one, with a note that it may be slow.", "priority": "P1", "reason": "Listing: network storage.", "source": "original" },
+    { "name": "Purgeable space", "description": "On the startup volume, show how much of the free space is purgeable according to the system, as information only.", "priority": "P1", "reason": "Review on the UK listing: purgeable space after an administrator scan.", "source": "reviews" }
+  ],
+  "screens": [
+    { "name": "Dischi (tool screen)", "purpose": "On paper with the grid. SbuScreenTitle 'Disk' with the cartiglio. One SbuFigure: free gigabytes on the startup volume, full stop waiting; .set after a removal frees space.", "elements": ["SbuFigure GB liberi", "volumes in SbuListCard: name, 'liberi X di Y', 'Analizza'", "'Analizza una cartella'", "drop target on the whole window"] },
+    { "name": "Analisi in corso", "purpose": "Per volume, in its row.", "elements": ["items read, size so far", "'Annulla'", "other volumes stay usable"] },
+    { "name": "Mappa", "purpose": "Management screen with user content: no grid under the map.", "elements": ["breadcrumb of the path", "sunburst on the left, list on the right, resizable split", "rings drawn in ink at decreasing token opacities with a 1 px paper line between segments; the selected segment in full ink; no colours", "status line: name and size of the item under the pointer", "collector strip at the bottom: count, total, 'Apri', 'Sposta nel Cestino'"] },
+    { "name": "Raccolta", "purpose": "A sheet with what was put aside.", "elements": ["rows: name, original folder, size, 'Rimetti'", "total", "SbuButton destructive 'Sposta nel Cestino'", "after: Closure 'Liberati.' once and the space freed as the sentence under the figure"] },
+    { "name": "Impostazioni (finestra Settings di SwiftUI)", "purpose": "Few settings.", "elements": ["show hidden files in the list", "units: decimal as the Finder (default) or binary", "promises, licences, link to sbu.dev in the browser"] }
+  ],
+  "flows": [
+    { "name": "First run", "steps": ["Dischi with the figure and the volumes", "No permission asked", "'Analizza' on the startup volume: the system asks for the folders it protects, one by one, only when the scan reaches them"] },
+    { "name": "Find and free", "steps": ["Analizza", "Click the widest segment, then the next", "Space for Quick Look on a large file", "Command-Delete: it goes to the collector, the map closes the gap", "Repeat", "Apri > Sposta nel Cestino > confirm", "Closure, figure with the new free space"] },
+    { "name": "Change of mind", "steps": ["Open the collector", "'Rimetti' on a row", "The item is back in the map; nothing on disk has changed"] },
+    { "name": "Protected folders", "steps": ["Scan ends with 'Spazio che non posso leggere'", "The row explains Full Disk Access", "Button opens System Settings", "Analizza di nuovo"] },
+    { "name": "Edge cases", "steps": ["Volume ejected during a scan: the scan stops with a sentence, the app goes on", "Item deleted outside the app before removal: skipped and listed", "Empty folder or empty volume: SbuEmpty with one sentence", "A million items: the window stays responsive, the list is lazy, the map draws only segments above one point of arc"] }
+  ],
+  "data_model": {
+    "entities": [
+      { "name": "DiskNode", "fields": [ { "name": "name, allocatedSize, kind, children", "type": "tree", "note": "compact, Sendable; sizes sum up the tree; tests on hard links, packages, unreadable folders" } ] },
+      { "name": "SunburstLayout", "fields": [ { "name": "segments(for node:, depth:, minArc:)", "type": "func", "note": "pure geometry: angles and radii, grouping of small items; parameterised tests, angles always sum to the parent's arc" } ] },
+      { "name": "Collector", "fields": [ { "name": "items, totalSize", "type": "values", "note": "adding a folder absorbs its children already collected; putting back restores the tree sizes" } ] },
+      { "name": "VolumeInfo", "fields": [ { "name": "capacity, free, purgeable", "type": "values", "note": "from URL resource values, behind a protocol with a fake" } ] },
+      { "name": "FileScanning, FileTrashing (protocols)", "fields": [ { "name": "scan(url:), trash(url:)", "type": "funcs", "note": "the file system behind protocols; tests run on a temporary directory built by the test and on fakes" } ] }
+    ],
+    "storage": "Nothing saved but settings and security-scoped bookmarks of scanned folders in UserDefaults. A scan lives in memory for the session."
+  },
+  "monetization": {
+    "model": "Free, no IAP, no subscription, no ads, no account.",
+    "price": "0",
+    "paywalled_features": ["Original: the whole app, 9.99 USD"],
+    "notes": "One-time price. The figure is the most natural of the three Mac apps: the gigabytes free."
+  },
+  "pains": [
+    { "pain": "The Store version cannot show or explain hidden space", "evidence": "App Store AU listing, reviews", "mentions": 2, "answer": "The difference is always shown, with what it can be and how to give access" },
+    { "pain": "No explanation of the colours, no search", "evidence": "App Store DK listing, review", "mentions": 1, "answer": "No colours to explain: ink and a list with names. Search is not in v1" },
+    { "pain": "After an update the scan buttons disappeared until a disk was dropped on the window", "evidence": "App Store IE listing, review", "mentions": 1, "answer": "Volumes always listed with 'Analizza'; drop is an extra" }
+  ],
+  "pains_note": "The review feed returns nothing for Mac apps; the pains come from reviews visible on the listing pages of several countries on 24/12/2026.",
+  "skipped": [
+    { "feature": "Cloud storage (Dropbox, Google Drive, OneDrive, Box)", "reason": "Accounts and network." },
+    { "feature": "Administrator scan", "reason": "Needs a privileged helper; outside the sandbox and outside 12 days." },
+    { "feature": "Deleting without the Trash", "reason": "Safety." },
+    { "feature": "Sharing achievements on social networks", "reason": "Not a function for the user." },
+    { "feature": "Coloured map", "reason": "Design system: the only colour on a screen is the .set full stop." }
+  ],
+  "system_frameworks": ["SwiftUI on macOS 15 (Canvas for the map)", "Foundation: FileManager enumerator with URL resource keys (totalFileAllocatedSize, isPackage, isSymbolicLink, volume identifier), FileManager.trashItem", "AppKit: NSOpenPanel, NSWorkspace notifications for mounts, QLPreviewPanel", "Swift concurrency: one task per volume, results streamed to the model"],
+  "dependencies": [],
+  "dependencies_note": "Apple frameworks and SbuKit only.",
+  "review_risks": [
+    { "rule": "Distribution", "risk": "The app fits the sandbox with folders the user picks, so ADR-0024 allows the Mac App Store, in the shared weekly slot.", "mitigation": "Default: notarised .dmg from sbu.dev first, sandbox on. Verify in the first day that a sandboxed build can scan a whole volume picked in the open panel; if not, sandbox off and .dmg only, written in the README (ADR-0022)." },
+    { "rule": "Data loss", "risk": "Removing the wrong thing.", "mitigation": "Collector first, Trash only, system folders never offered for collection (/System, /Library, the running app), confirmation with the total." },
+    { "rule": "Design system", "risk": "A map without colours may be harder to read.", "mitigation": "Token opacities by depth, paper lines between segments, selection in full ink, the list always beside it. If it does not read well in the first screenshots, stop and ask: a coloured surface needs a new ADR." }
+  ],
+  "decisions_needed": [
+    { "question": "Name", "default": "Sbu Disk, folder Apps/SbuDisk, bundle id dev.sbu.disk", "owner": "Matteo" },
+    { "question": "Accent", "default": "Until a token accent-disk exists, SbuAccent.docs (#097974 / #0dcbc3): Sbu Docs is archived. The agent does not edit Design/tokens.json.", "owner": "Matteo" },
+    { "question": "Map without colours", "default": "Yes, ink only", "owner": "Matteo" },
+    { "question": "Distribution", "default": ".dmg first, sandbox on if it can scan a volume", "owner": "Matteo" },
+    { "question": "Figure", "default": "Free gigabytes on the startup volume", "owner": "decided in spec, reversible" },
+    { "question": "Engraving for the icon", "default": "'a platter hard disk drive, cover off, seen from above'", "owner": "Matteo" }
+  ],
+  "estimate_days": "6-9",
+  "estimate_note": "Scanner with tests and the sandbox check 2; tree model, collector and volumes 1; sunburst layout and Canvas with pointer and keyboard 2.5; list, Quick Look, removal 1; first run, settings, strings, accessibility and testbook 1.5.",
+  "source": {
+    "collected": "2026-12-24",
+    "ticket": "da creare",
+    "tools": "Public pages read on 24/12/2026: App Store listing 411643860 (US page; review excerpts from other countries' pages), Apple's editorial story about the app, its Wikipedia page. Tools/discover.py does not read Mac apps. Charts and competitor prices from research/mac-top-paid-2026-11-24.md, not re-read.",
+    "research": "research/mac-top-paid-2026-11-24.md; ADR-0022, ADR-0024"
+  },
+  "accent": { "token": "accent-disk (to add)", "note": "see decisions_needed" }
+}
